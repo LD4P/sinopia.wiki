@@ -10,6 +10,10 @@ Welcome to the ld4p-sandbox wiki!
 * Pres team + new hire join en force after Pres wraps & there is maintenance work cycle;
 * Tech Lead & New Hire join prep meetings (along with Josh) earlier
 
+## SLA
+* Medium: MF, 9-5 Pacific, dev support is available for what counts as a "Production outage" during the testing period (Jan-??). 
+* 2 work cycles currently associated with this, one that is for original development, one that is to follow after some months of usage to deal with new bugs + feature requests.
+
 ## Other Involvement
 - Cornell + Iowa (Lynette + Dave) building the QA service we would tap into for the editor lookups ([open ticket](https://github.com/LD4P/ld4p-sandbox/issues/1)).
 - If using the LC Editor, we need to interact with IndexData and/or LC (Kirk) ([open ticket](https://github.com/LD4P/ld4p-sandbox/issues/2)).
