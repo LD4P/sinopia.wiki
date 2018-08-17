@@ -1,16 +1,40 @@
-Welcome to the ld4p-sandbox wiki!
+Welcome to Sinopia, the LD4P2 Sandbox Environment, Tech Wiki.
 
-# Logistical information for the work cycle
+This is primarily a place to store information related to the technical work and logistics for Sinopia, including architecture, development, and work cycles documentation.
 
-## Stanford DLSS Team Resourcing
-* PO is Michelle. Darsi is scrum master.
-* Tentatively committing dev team to feature-based work cycle for the MVP;
-* Based on grant, this work cycle should have the sandbox MVP released by January 2019
-* Proposed dev team is the current Preservation team, new hire, and Josh G.
-* Pres team + new hire join en force after Pres wraps & there is maintenance work cycle;
-* Tech Lead & New Hire join prep meetings (along with Josh) earlier
+# Sinopia Work Cycle 1 Logistics
 
-## SLA
+## Work Cycle Team
+* Technical Lead is Jeremy Nelson.
+* Scrum master is Darsi Rueda.
+* Product Owner is Michelle Futornick.
+* Developers:
+  * Josh Greben
+  * Naomi Dushay
+  * John Martin
+  * Joe Atzburger
+  * Sarav Shah
+* UX Designers:
+  * Astrid Usong
+  * (tentative) Huda Khan from Cornell
+* Ops Liaison: TBD
+* Direct liaison is Vivian Wong.
+* Architect (consulting) is Christina Harlow.
+
+## Work Cycle timeframe
+* Work Cycle kick-off scheduled for first week of September.
+* Time-boxed work cycle to 6 months.
+* Certain milestones (including skeleton of MVP deployed to production) by January 2019.
+
+## Work Cycle Logistics
+* Kick off deck TBD
+* Stand-ups TBD
+* Planning meetings TBD
+* Story time TBD
+* Retrospectives & Demo recordings TBD
+* DLSS #ld4p-dev slack channel for work cycle communications
+
+## Sinopia SLA
 * Medium: MF, 9-5 Pacific, dev support is available for what counts as a "Production outage" during the testing period (Jan-??). 
 * 2 work cycles currently associated with this, one that is for original development, one that is to follow after some months of usage to deal with new bugs + feature requests.
 
