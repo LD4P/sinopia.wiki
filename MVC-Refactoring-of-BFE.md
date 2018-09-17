@@ -74,12 +74,12 @@ controller logic will use functionality found in the Javascript [Express][EXPRS]
 web framework.
 
 ## Environment Automation and Deployment
-As [BFE][BFE] already supports the Javascript [Grunt][GRNT] task management and can be 
+As [BFE][BFE] already supports the Javascript [Grunt][GRUNT] task management and can be 
 used in a similar fashion as Stanford uses [Rake](https://github.com/ruby/rake) in their 
 infrastructure.
 
 ### Package Management using NPM
-[Grunt][GRT] tasks and [npm][NPM] can also function in a similar role as Ruby's Bundler library 
+[Grunt][GRUNT] tasks and [npm][NPM] can also function in a similar role as Ruby's Bundler library 
 or using functions directly 
 
 ### Grunt Tasks
