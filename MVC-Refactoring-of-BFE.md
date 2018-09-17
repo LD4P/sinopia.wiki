@@ -47,7 +47,9 @@ defined in the **Controllers**.
 by Facebook, offers a level of state management for complex user interface interactions
 that position Sinopia's Linked Data Editor for future development and support for mobile 
 and native applications and integration with other library systems in subsequent 
-Sinopia development cycles.
+Sinopia development cycles. Siniopia has specific requirements for [user management of 
+profiles](https://github.com/LD4P/sinopia/issues/30) that [BFE][BFF] does not support 
+that must be new software development.
 
 #### Profiles as a View Template
 To generate the HTML form elements and supporting client-side Javascript, the
@@ -57,17 +59,32 @@ generated from a different [project](https://github.com/lcnetdev/profile-edit). 
 BIBFRAME Profiles will continue with the current BFE design of generating HTML 
 views for BIBFRAME RDF for this work cycle. 
 
-Conceptually BIBFRAME Profiles could be 
-refactored as React Components and the would be able to leverage the training and deep 
-User interface expertise and adoption by a wide-range cataloger-driven user interfaces 
-for personal and institutional workflows.
+Conceptually BIBFRAME Profiles could be refactored as React Components. The Sinopia community 
+would then be able to leverage the [React][REACT] ecosystem for training, developer knowledge,
+and deep user interface expertise. [React][REACT]-based Profiles would support a wide-range of
+cataloger-driven user interfaces for personal and institutional workflows. 
 
 ### Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
 with the presentation in the user interface defined in the **Views**.  Controllers in
 [Rails][RAILS] by convention, direct program flow through subclasses in ActiveController.
 The current monolithic `src/bfe.js` contains code that will decompose to controllers
-specifically related ib the current [BFE][BFE]. 
+specifically related ib the current [BFE][BFE]. In addition, the routing logic and core 
+controller logic will use functionality found in the Javascript [Express][EXPRS] minimalist
+web framework.
+
+## Testing and Continuous Integration
+At Stanford and the general Blacklight development community, uses [RSpec][RSPEC] behaviour-based
+tests source code logic, structure, and program flow, including error states in all of their 
+[Rails][RAILS] based projects. Unfortunately, [BFE][BFE] lacks any type of testing, Sinopia
+will use a similar behaviorial testing library for Javascript called [Jest][JEST], that is 
+structured in a similar fashion to [RSpec][RSPEC] tests of Ruby and Rails code.     
+
+Checking Javascript code for syntax errors, bugs, stylistic, and other problems, Sinopia
+will use [EsLint][ESLINT], a linter utility similar to [Rubocop](https://github.com/rubocop-hq/rubocop)
+analyzer. 
+
+## Program Depolyment and
 
 ## Javascript-based Tools
 *   [Node js][NODE] Runtime javascript environment that the
@@ -93,5 +110,6 @@ specifically related ib the current [BFE][BFE].
 [NPM]: https://www.npmjs.com/
 [RAILS]: https://rubyonrails.org/
 [REACT]: https://reactjs.org/
+[RSPEC]: http://rspec.info/
 [RUBY]: https://www.ruby-lang.org/en/
 [TERRA]: https://www.terraform.io/
