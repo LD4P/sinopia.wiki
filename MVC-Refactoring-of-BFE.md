@@ -1,0 +1,97 @@
+Sinopia BIBFRAME Editor Model-View-Controller Refactoring
+
+## Summary
+This working document outlines a refactoring narrative of the Library of Congress
+BIBFRAME editor([BFE][BFE]) to meet the requirements of the Linked Data
+for Production (LD4P) Sinopia Project. Following Stanford University Library
+operational and technological expertise, the refactoring of the BFE environment
+uses equivalent Javascript tools and processes to the [Ruby][RUBY] programming
+environment and more importantly the Model-View-Controller (MVC) software
+architecture pattern that is used with great success in the [Ruby-on-Rails][RAILS]
+ecosystem. This MVP refactoring enables other successfully operations practices
+like unit and behavioral tests, continuous integration, and for enabling coherent 
+cloud management through [Terraform][TERRA] development, staging, and deployments on  
+
+Our intention and operational practice should provide increasing confidence for 
+operational expectations of the expert catalogers and metatdata professionals using 
+the Sinopia Linked Data Editing environment, 
+
+## MVC Patterns and Supporting Technology
+
+### Models 
+In the MVC pattern, **Models** are used to define the data structures and the
+operations like updating or deleting the data. In [Rails][RAILS], models are
+defined in software classes in [ActiveRecord][AR] an Object-Relational Model
+(ORM) while in Sinopia, various RDF vocabularies like [BIBFRAME][BF] provide the
+data models with a backend graph storage of the data. For the first release of
+Sinopia, a middleware API that could use SPARQL for create-update-read-delete 
+operations on a both imported and native RDF Work, Instance, Item and local authorities
+in a triplestore, likely Amazon's [Neptune](https://aws.amazon.com/neptune/).
+Generally, changes in the **Models** are updated in the user interface represented
+as **Views**.
+
+### Views
+**Views** in the MVC pattern, are the user interface elements that define the
+application's display to the end user. When the application's data changes in
+the **Model**, the user interface changes to reflect those changes. In
+[Rails][RAILS], [ActiveRecord][AR] data is presented to the end user through the
+use of templates constructed in embedded [Ruby][RUBY] (erb). For the SINOPIA
+refactoring of [BFE][BFE], HTML currently embedded in the source code will be
+extracted into templates with new **Views** built in the [React][REACT] user
+interface library. User actions presented through the **Views** that manipulate
+the data represented in the **Models** flow through the conditional logic
+defined in the **Controllers**.
+
+#### Users and Profile Management in React
+[React][REACT], an open-source javascript-based user interface library sponsored
+by Facebook, offers a level of state management for complex user interface interactions
+that position Sinopia's Linked Data Editor for future development and support for mobile 
+and native applications and integration with other library systems in subsequent 
+Sinopia development cycles.
+
+#### Profiles as a View Template
+To generate the HTML form elements and supporting client-side Javascript, the
+current [BFE][BFE] Editor uses a JSON-based a domain-specific language (DSL) 
+[Profiles](https://www.loc.gov/bibframe/docs/bibframe-profiles.html) that are 
+generated from a different [project](https://github.com/lcnetdev/profile-edit). The Sinopia Editor adds new Profile management React views and controller logic. The core use of the
+BIBFRAME Profiles will continue with the current BFE design of generating HTML 
+views for BIBFRAME RDF for this work cycle. 
+
+Conceptually BIBFRAME Profiles could be 
+refactored as React Components and the would be able to leverage the training and deep 
+User interface expertise and adoption by a wide-range cataloger-driven user interfaces 
+for personal and institutional workflows.
+
+### Controllers
+As the final third in MVC pattern, **Controllers** connect the data in the **Models**
+with the presentation in the user interface defined in the **Views**.  Controllers in
+[Rails][RAILS] by convention, direct program flow through subclasses in ActiveController.
+The current monolithic `src/bfe.js` contains code that will decompose to controllers
+specifically related ib the current [BFE][BFE]. 
+
+## Javascript-based Tools
+*   [Node js][NODE] Runtime javascript environment that the
+     editor runs.
+*   [npm][NPM] - Node Package Manager for Javascript, similar
+*     to Ruby gems ecosystem, that allow developers and operations to install and   
+* *   [Express][EXPRS] is a minimal web framework
+* *   [ESlint][ELINT] a javascript code analyzer that flags syntax errors, bugs,
+*     stylistic, and other problematic code blocks.   
+* *   [Grunt][GRUNT]
+* *   [Jest][JEST]
+* *   [Joi][JOI]
+
+* [AR]: https://guides.rubyonrails.org/active_record_basics.html
+* [BF]: https://www.loc.gov/bibframe/
+* [BFE]: https://github.com/lcnetdev/bfe
+* [ELINT]: https://eslint.org/
+* [EXPRS]: https://expressjs.com/
+* [GRUNT]: https://gruntjs.com/
+* [JEST]: https://jestjs.io/
+* [JOI]: https://github.com/hapijs/joi
+* [NODE]: https://nodejs.org/en/
+* [NPM]: https://www.npmjs.com/
+* [RAILS]: https://rubyonrails.org/
+* [REACT]: https://reactjs.org/
+* [RUBY]: https://www.ruby-lang.org/en/
+* [TERRA]: https://www.terraform.io/
