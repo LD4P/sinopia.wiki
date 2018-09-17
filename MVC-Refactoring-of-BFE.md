@@ -74,24 +74,24 @@ specifically related ib the current [BFE][BFE].
      editor runs.
 *   [npm][NPM] - Node Package Manager for Javascript, similar
 *     to Ruby gems ecosystem, that allow developers and operations to install and   
-* *   [Express][EXPRS] is a minimal web framework
-* *   [ESlint][ELINT] a javascript code analyzer that flags syntax errors, bugs,
-*     stylistic, and other problematic code blocks.   
-* *   [Grunt][GRUNT]
-* *   [Jest][JEST]
-* *   [Joi][JOI]
+*   [Express][EXPRS] is a minimal web framework
+*   [ESlint][ELINT] a javascript code analyzer that flags syntax errors, bugs,
+    stylistic, and other problematic code blocks.   
+*   [Grunt][GRUNT]
+*   [Jest][JEST]
+*   [Joi][JOI]
 
-* [AR]: https://guides.rubyonrails.org/active_record_basics.html
-* [BF]: https://www.loc.gov/bibframe/
-* [BFE]: https://github.com/lcnetdev/bfe
-* [ELINT]: https://eslint.org/
-* [EXPRS]: https://expressjs.com/
-* [GRUNT]: https://gruntjs.com/
-* [JEST]: https://jestjs.io/
-* [JOI]: https://github.com/hapijs/joi
-* [NODE]: https://nodejs.org/en/
-* [NPM]: https://www.npmjs.com/
-* [RAILS]: https://rubyonrails.org/
-* [REACT]: https://reactjs.org/
-* [RUBY]: https://www.ruby-lang.org/en/
-* [TERRA]: https://www.terraform.io/
+[AR]: https://guides.rubyonrails.org/active_record_basics.html
+[BF]: https://www.loc.gov/bibframe/
+[BFE]: https://github.com/lcnetdev/bfe
+[ELINT]: https://eslint.org/
+[EXPRS]: https://expressjs.com/
+[GRUNT]: https://gruntjs.com/
+[JEST]: https://jestjs.io/
+[JOI]: https://github.com/hapijs/joi
+[NODE]: https://nodejs.org/en/
+[NPM]: https://www.npmjs.com/
+[RAILS]: https://rubyonrails.org/
+[REACT]: https://reactjs.org/
+[RUBY]: https://www.ruby-lang.org/en/
+[TERRA]: https://www.terraform.io/
