@@ -73,29 +73,65 @@ specifically related ib the current [BFE][BFE]. In addition, the routing logic a
 controller logic will use functionality found in the Javascript [Express][EXPRS] minimalist
 web framework.
 
+## Environment Automation and Deployment
+As [BFE][BFE] already supports the Javascript [Grunt][GRNT] task management and can be 
+used in a similar fashion as Stanford uses [Rake](https://github.com/ruby/rake) in their 
+infrastructure.
+
+### Package Management using NPM
+[Grunt][GRT] tasks and [npm][NPM] can also function in a similar role as Ruby's Bundler library 
+or using functions directly 
+
+### Grunt Tasks
+The default Grunt task can be run by just typing in `$ grunt` in a Mac/Linux terminal. The default
+task runs the following processes on the code base to process for running on the client. 
+
+#### Grunt Plugins in default task
+1.  'concat'
+    This plugin pulls Javascript from the `src/` directory and builds a production Javascript file for 
+    client use at `builds/bfe.js` and pulls CSS Stylesheets into a single build at `builds/bfe.css`. 
+
+    These directories are located in the 
+    [Gruntfile.js](https://github.com/LD4P/bfe/blob/master/Gruntfile.js) file.
+
+1.  'uglify'
+    This plugin creates a minified Javascript file from the `builds/bfe.js` into a 
+    `builds/bfe.min.js`. 
+
+1.  'cssmin'
+    Using the verbose CSS Stylesheet located in `builds/bfe.css` file, this step creates a minified 
+    version located at `builds/bfe.min.css`. 
+
+1.  'eslint' 
+    Runs Javascript linter code analyizer on the existing Javascript source code and includes specific
+    liners for the [node.js][NODE] and jest specific syntax.      
+
+
 ## Testing and Continuous Integration
 At Stanford and the general Blacklight development community, uses [RSpec][RSPEC] behaviour-based
 tests source code logic, structure, and program flow, including error states in all of their 
 [Rails][RAILS] based projects. Unfortunately, [BFE][BFE] lacks any type of testing, Sinopia
-will use a similar behaviorial testing library for Javascript called [Jest][JEST], that is 
+will use a similar behavioral testing library for Javascript called [Jest][JEST], that is 
 structured in a similar fashion to [RSpec][RSPEC] tests of Ruby and Rails code.     
 
 Checking Javascript code for syntax errors, bugs, stylistic, and other problems, Sinopia
 will use [EsLint][ESLINT], a linter utility similar to [Rubocop](https://github.com/rubocop-hq/rubocop)
-analyzer. 
+analyzer which will run the Grunt `default` and `test` tasks. 
 
-## Program Depolyment and
+```javascript
+$ grunt test
+```
 
 ## Javascript-based Tools
-*   [Node js][NODE] Runtime javascript environment that the
+*   Node js][NODE] Runtime javascript environment that the
      editor runs.
 *   [npm][NPM] - Node Package Manager for Javascript, similar
 *     to Ruby gems ecosystem, that allow developers and operations to install and   
-*   [Express][EXPRS] is a minimal web framework
+*   [Express][EXPRS] is a minimal web framework for routing support.
 *   [ESlint][ELINT] a javascript code analyzer that flags syntax errors, bugs,
     stylistic, and other problematic code blocks.   
 *   [Grunt][GRUNT]
-*   [Jest][JEST]
+*   [Jest][JEST] 
 *   [Joi][JOI]
 
 [AR]: https://guides.rubyonrails.org/active_record_basics.html
@@ -108,6 +144,7 @@ analyzer.
 [JOI]: https://github.com/hapijs/joi
 [NODE]: https://nodejs.org/en/
 [NPM]: https://www.npmjs.com/
+[RACK]: https://github.com/ruby/rake
 [RAILS]: https://rubyonrails.org/
 [REACT]: https://reactjs.org/
 [RSPEC]: http://rspec.info/
