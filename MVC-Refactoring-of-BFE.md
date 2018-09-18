@@ -74,7 +74,6 @@ Editor.
 - [ ] [#98 Discogs Use Case][S98]
 
 
-
 ## Views
 **Views** in the MVC pattern, are the user interface elements that define the
 application's display to the end user. When the application's data changes in
@@ -166,7 +165,7 @@ Using the equivalent of [Rails[RAILS] `/app/helpers`, the Sinpoia Editor will ne
 shared functional that should be accessible across the Models, Views, and Controllers code 
 base.
 
-### History Middlewhare
+### History Helper 
 
 ### Questioning Authority Lookup Helper 
 
@@ -250,7 +249,8 @@ $ grunt test
 *   [Jest][JEST] A Javascript Behavioral testing library, 
     [React testing support](https://git.io/react-testing-library).
 *   [Joi][JOI] Object Schema Validation for Javascript Objects.
-
+*   [Loopback][LOOPBK] a [node.js][NODE] API Framework, used in LOC's [Verso][VERSO], has 
+    useful connectors for Models and Controllers. 
 
 ## Resources
 
@@ -268,6 +268,7 @@ $ grunt test
 [GRUNT]: https://gruntjs.com/
 [JEST]: https://jestjs.io/
 [JOI]: https://github.com/hapijs/joi
+[LOOPBK]: https://loopback.io/ 
 [NODE]: https://nodejs.org/en/
 [NPM]: https://www.npmjs.com/
 [POSTGS]: https://www.postgresql.org/
@@ -276,6 +277,7 @@ $ grunt test
 [REACT]: https://reactjs.org/
 [RSPEC]: http://rspec.info/
 [RUBY]: https://www.ruby-lang.org/en/
+[VERSO]: https://github.com/lcnetdev/verso
 [TERRA]: https://www.terraform.io/
 
 [S01]: https://github.com/LD4P/sinopia/issues/01
