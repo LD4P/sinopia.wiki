@@ -19,7 +19,7 @@ Amazon Web Services and other cloud providers.
 
 ## MVC Patterns and Supporting Technology
 
-### Models 
+## Models 
 In the MVC pattern, **Models** are used to define the data structures and the
 operations like updating or deleting the data. In [Rails][RAILS], models are
 defined in software classes in [ActiveRecord][AR] an Object-Relational Model
@@ -34,19 +34,20 @@ as **Views**. Validation of user interface entered data could be handled through
 [React][REACT] framework for components built using React or more custom Object schema
 description language for Javascript called [Joi][JOI].
 
-Models in the Sinopia Editor must interface with Local 
+Models in the Sinopia Editor must interface with  
 
 #### Sinopia Requirements related to Models
 
-- [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid](https://github.com/LD4P/sinopia/issues/62)
-- [ ] [#66 Use your proposed entity right away as a provisional entity](https://github.com/LD4P/sinopia/issues/66)
-- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
-- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
-- [ ] [#72 Do not litter in triplestore](https://github.com/LD4P/sinopia/issues/72) What actionable 
-   metrics must Sinopia Models to fulfill this requirement?
-- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
-- [ ] [#75 Actually store the RDF created](https://github.com/LD4P/sinopia/issues/75)
-- [ ] [#78 Data store must scale](https://github.com/LD4P/sinopia/issues/78) actionable
+- [ ] [#61 Import Metadata into Editor][S61]
+- [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid][S62]
+- [ ] [#66 Use your proposed entity right away as a provisional entity][S66]
+- [ ] [#68 Allow SameAs][S68]
+- [ ] [#69 Has a plug-in framework or modular design][S69]
+- [ ] [#72 Do not litter in triplestore][S72] What actionable 
+   metrics must Sinopia Editor Models do to fulfill this requirement?
+- [ ] [#74 Works with "non-Latin" characters][S74]
+- [ ] [#75 Actually store the RDF created][S75]
+- [ ] [#78 Data store must scale][S78] actionable
     metric mentioned in the ticket is "10 Million collections and 1 billion triples".
 - [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
 - [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
@@ -58,7 +59,7 @@ Models in the Sinopia Editor must interface with Local
 
 
 
-### Views
+## Views
 **Views** in the MVC pattern, are the user interface elements that define the
 application's display to the end user. When the application's data changes in
 the **Model**, the user interface changes to reflect those changes. In
@@ -70,7 +71,7 @@ interface library. User actions presented through the **Views** that manipulate
 the data represented in the **Models** flow through the conditional logic
 defined in the **Controllers**.
 
-#### Users and Profile Management in React
+### Users and Profile Management in React
 [React][REACT], an open-source javascript-based user interface library sponsored
 by Facebook, offers a level of state management for complex user interface interactions
 that position Sinopia's Linked Data Editor for future development and support for mobile 
@@ -79,7 +80,7 @@ Sinopia development cycles. Siniopia has specific requirements like [#30 user ma
 profiles](https://github.com/LD4P/sinopia/issues/30) that [BFE][BFE] does not support 
 that must be new software development.
 
-#### Sinopia Requirements Related to User Views
+### Sinopia Requirements Related to User Views
 
 - [ ] [#73 Notify user data has changed during their editor session](https://github.com/LD4P/sinopia/issues/73) 
 
@@ -99,19 +100,20 @@ cataloger-driven user interfaces for personal and institutional workflows.
 #### Sinopia Requirements Related to Profile Management
 
 - [ ] [#9: Profiles support basic metadata](https://github.com/LD4P/sinopia/issues/9)
-- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
-- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
-- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
+- [ ] [#68 Allow SameAs][S68]
+- [ ] [#69 Has a plug-in framework or modular design][S69]
+- [ ] [#74 Works with "non-Latin" characters][S74]
+- [ ] [#89 Create and share profiles (aka forms or templates) for cataloging][S89]
 
 #### Sinopia Requirements related to Views 
 
 - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
 - [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid](https://github.com/LD4P/sinopia/issues/62)
-- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
-- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
-- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
-- [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
-- [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines](https://github.com/LD4P/sinopia/issues/91)
+- [ ] [#68 Allow SameAs][S68]
+- [ ] [#69 Has a plug-in framework or modular design][S69]
+- [ ] [#74 Works with "non-Latin" characters][S74]
+- [ ] [#79 Support CR*D for resources][S79]
+- [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines][S91]
 
 ### Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
@@ -127,24 +129,28 @@ An important controller for BIBFRAME is the Entity Lookup Controller that ties t
 Entity Views, including the various basic and advanced search, as well as using the 
 QA Lookup Helper.
 
+#### Profile Controller
+
+
+
 #### Sinopia Requirements Related to Controllers
 
-- [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
-- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
-- [ ] [#65 Entity Creation Support Locally if Look-up Fails](https://github.com/LD4P/sinopia/issues/65)
-- [ ] [#66 Use your proposed entity right away as a provisional entity](https://github.com/LD4P/sinopia/issues/66)
-- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
-- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
-- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
-- [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
-- [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
+- [ ] [#58 Work Lookups for Linking / Referencing][S58]
+- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)][S59]
+- [ ] [#65 Entity Creation Support Locally if Look-up Fails][S65]
+- [ ] [#66 Use your proposed entity right away as a provisional entity][S66]
+- [ ] [#68 Allow SameAs][S68]
+- [ ] [#69 Has a plug-in framework or modular design][S69]
+- [ ] [#74 Works with "non-Latin" characters][S74]
+- [ ] [#79 Support CR*D for resources][S79]
+- [ ] [#80 How to support Update][S80]
 
 ## Middleware and Helpers
 Using the equivalent of [Rails[RAILS] `/app/helpers`, the Sinpoia Editor will need
 shared functional that should be accessible across the Models, Views, and Controllers code 
 base.
 
-### History Middleware
+### History Middlewhare
 
 ### Questioning Authority Lookup Helper 
 
@@ -157,7 +163,7 @@ base.
 
 ### Sinopia Requirements related to Middleware and Helpers
 
-- [ ] [#67 Bare bones provenance](https://github.com/LD4P/sinopia/issues/67)
+- [ ] [#67 Bare bones provenance][S67]
 
 ## Environment Automation and Deployment
 As [BFE][BFE] already supports the Javascript [Grunt][GRUNT] task management and can be 
@@ -212,7 +218,7 @@ $ grunt test
 
 ### Sinopia Requirements related to Terraform
 
-- [ ] [#82 Replication plan for data](https://github.com/LD4P/sinopia/issues/82)
+- [ ] [#82 Replication plan for data][S82]
 
 ## Javascript-based Tools
 *   [Node.js][NODE] Runtime javascript environment that the
@@ -225,13 +231,17 @@ $ grunt test
     stylistic, and other problematic code blocks.   
 *   [Grunt][GRUNT] a Javascript task manager, used to run tests, generated client
     Javascript, HTML, and CSS.
-*   [Jest][JEST] A Javascript Behavioral testing library
+*   [Jest][JEST] A Javascript Behavioral testing library, 
+    [React testing support](https://git.io/react-testing-library).
 *   [Joi][JOI] Object Schema Validation for Javascript Objects.
 
 
 ## Resources
 
 1.  [BIBFRAME Framework Initiative][BF] at https://www.loc.gov/bibframe/
+1.  [MVC architecture](https://developer.mozilla.org/en-US/docs/Web/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture) article on Mozilla Developer Network.
+1.  [Advanced Node.js Project Structure](https://blog.codeship.com/advanced-node-js-project-structure-tutorial/) by András Tóth
+1.  [Best practices for Express app structure](https://www.terlici.com/2014/08/25/best-practices-express-structure.html) by Stefan.
 
 [AR]: https://guides.rubyonrails.org/active_record_basics.html
 [BF]: https://www.loc.gov/bibframe/
@@ -250,3 +260,101 @@ $ grunt test
 [RSPEC]: http://rspec.info/
 [RUBY]: https://www.ruby-lang.org/en/
 [TERRA]: https://www.terraform.io/
+
+[S01]: https://github.com/LD4P/sinopia/issues/01
+[S02]: https://github.com/LD4P/sinopia/issues/2
+[S03]: https://github.com/LD4P/sinopia/issues/3
+[S04]: https://github.com/LD4P/sinopia/issues/4
+[S05]: https://github.com/LD4P/sinopia/issues/5
+[S06]: https://github.com/LD4P/sinopia/issues/6
+[S07]: https://github.com/LD4P/sinopia/issues/7
+[S08]: https://github.com/LD4P/sinopia/issues/8
+[S09]: https://github.com/LD4P/sinopia/issues/9
+[S10]: https://github.com/LD4P/sinopia/issues/10
+[S11]: https://github.com/LD4P/sinopia/issues/11
+[S12]: https://github.com/LD4P/sinopia/issues/12
+[S13]: https://github.com/LD4P/sinopia/issues/13
+[S14]: https://github.com/LD4P/sinopia/issues/14
+[S15]: https://github.com/LD4P/sinopia/issues/15
+[S16]: https://github.com/LD4P/sinopia/issues/16
+[S17]: https://github.com/LD4P/sinopia/issues/17
+[S18]: https://github.com/LD4P/sinopia/issues/18
+[S19]: https://github.com/LD4P/sinopia/issues/19
+[S20]: https://github.com/LD4P/sinopia/issues/20
+[S21]: https://github.com/LD4P/sinopia/issues/21
+[S22]: https://github.com/LD4P/sinopia/issues/22
+[S23]: https://github.com/LD4P/sinopia/issues/23
+[S24]: https://github.com/LD4P/sinopia/issues/24
+[S25]: https://github.com/LD4P/sinopia/issues/25
+[S26]: https://github.com/LD4P/sinopia/issues/26
+[S27]: https://github.com/LD4P/sinopia/issues/27
+[S28]: https://github.com/LD4P/sinopia/issues/28
+[S29]: https://github.com/LD4P/sinopia/issues/29
+[S30]: https://github.com/LD4P/sinopia/issues/30
+[S31]: https://github.com/LD4P/sinopia/issues/31
+[S32]: https://github.com/LD4P/sinopia/issues/32
+[S33]: https://github.com/LD4P/sinopia/issues/33
+[S34]: https://github.com/LD4P/sinopia/issues/34
+[S35]: https://github.com/LD4P/sinopia/issues/35
+[S36]: https://github.com/LD4P/sinopia/issues/36
+[S37]: https://github.com/LD4P/sinopia/issues/37
+[S38]: https://github.com/LD4P/sinopia/issues/38
+[S39]: https://github.com/LD4P/sinopia/issues/39
+[S40]: https://github.com/LD4P/sinopia/issues/40
+[S41]: https://github.com/LD4P/sinopia/issues/41
+[S42]: https://github.com/LD4P/sinopia/issues/42
+[S43]: https://github.com/LD4P/sinopia/issues/43
+[S44]: https://github.com/LD4P/sinopia/issues/44
+[S45]: https://github.com/LD4P/sinopia/issues/45
+[S46]: https://github.com/LD4P/sinopia/issues/46
+[S47]: https://github.com/LD4P/sinopia/issues/47
+[S48]: https://github.com/LD4P/sinopia/issues/48
+[S49]: https://github.com/LD4P/sinopia/issues/49
+[S50]: https://github.com/LD4P/sinopia/issues/50
+[S51]: https://github.com/LD4P/sinopia/issues/51
+[S52]: https://github.com/LD4P/sinopia/issues/52
+[S53]: https://github.com/LD4P/sinopia/issues/53
+[S54]: https://github.com/LD4P/sinopia/issues/54
+[S55]: https://github.com/LD4P/sinopia/issues/55
+[S56]: https://github.com/LD4P/sinopia/issues/56
+[S57]: https://github.com/LD4P/sinopia/issues/57
+[S58]: https://github.com/LD4P/sinopia/issues/58
+[S59]: https://github.com/LD4P/sinopia/issues/59
+[S60]: https://github.com/LD4P/sinopia/issues/60
+[S61]: https://github.com/LD4P/sinopia/issues/61
+[S62]: https://github.com/LD4P/sinopia/issues/62
+[S63]: https://github.com/LD4P/sinopia/issues/63
+[S64]: https://github.com/LD4P/sinopia/issues/64
+[S65]: https://github.com/LD4P/sinopia/issues/65
+[S66]: https://github.com/LD4P/sinopia/issues/66
+[S67]: https://github.com/LD4P/sinopia/issues/67
+[S68]: https://github.com/LD4P/sinopia/issues/68
+[S69]: https://github.com/LD4P/sinopia/issues/69
+[S70]: https://github.com/LD4P/sinopia/issues/70
+[S71]: https://github.com/LD4P/sinopia/issues/71
+[S72]: https://github.com/LD4P/sinopia/issues/72
+[S73]: https://github.com/LD4P/sinopia/issues/73
+[S74]: https://github.com/LD4P/sinopia/issues/74
+[S75]: https://github.com/LD4P/sinopia/issues/75
+[S76]: https://github.com/LD4P/sinopia/issues/76
+[S77]: https://github.com/LD4P/sinopia/issues/77
+[S78]: https://github.com/LD4P/sinopia/issues/78
+[S79]: https://github.com/LD4P/sinopia/issues/79
+[S80]: https://github.com/LD4P/sinopia/issues/80
+[S81]: https://github.com/LD4P/sinopia/issues/81
+[S82]: https://github.com/LD4P/sinopia/issues/82
+[S83]: https://github.com/LD4P/sinopia/issues/83
+[S84]: https://github.com/LD4P/sinopia/issues/84
+[S85]: https://github.com/LD4P/sinopia/issues/85
+[S86]: https://github.com/LD4P/sinopia/issues/86
+[S87]: https://github.com/LD4P/sinopia/issues/87
+[S88]: https://github.com/LD4P/sinopia/issues/88
+[S89]: https://github.com/LD4P/sinopia/issues/89
+[S90]: https://github.com/LD4P/sinopia/issues/90
+[S91]: https://github.com/LD4P/sinopia/issues/91
+[S92]: https://github.com/LD4P/sinopia/issues/92
+[S93]: https://github.com/LD4P/sinopia/issues/93
+[S94]: https://github.com/LD4P/sinopia/issues/94
+[S95]: https://github.com/LD4P/sinopia/issues/95
+[S96]: https://github.com/LD4P/sinopia/issues/96
+[S97]: https://github.com/LD4P/sinopia/issues/97
