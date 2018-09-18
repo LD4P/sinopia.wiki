@@ -34,12 +34,19 @@ as **Views**.
 
 #### Sinopia Requirements related to Models
 
+- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
 - [ ] [#75 Actually store the RDF created](https://github.com/LD4P/sinopia/issues/75)
 - [ ] [#78 Data store must scale](https://github.com/LD4P/sinopia/issues/78) actionable
     metric mentioned in the ticket is "10 Million collections and 1 billion triples".
 - [ ] [#90 Find entities described in the sandbox and refer to those entities](https://github.com/LD4P/sinopia/issues/90)
--- [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
--- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+ - [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
+ - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+- [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid](https://github.com/LD4P/sinopia/issues/62)
+- [ ] [#66 Use your proposed entity right away as a provisional entity](https://github.com/LD4P/sinopia/issues/66)
+- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
+- [ ] [#72 Do not litter in triplestore](https://github.com/LD4P/sinopia/issues/72) What actionable 
+   metrics must Sinopia Models to fulfill this requirement?
+- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
 - [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
 - [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
 - [ ] [#82 Replication plan for data](https://github.com/LD4P/sinopia/issues/82)
@@ -66,6 +73,10 @@ Sinopia development cycles. Siniopia has specific requirements like [#30 user ma
 profiles](https://github.com/LD4P/sinopia/issues/30) that [BFE][BFE] does not support 
 that must be new software development.
 
+#### Sinopia Requirements Related to User Views
+
+- [ ] [#73 Notify user data has changed during their editor session](https://github.com/LD4P/sinopia/issues/73) 
+
 #### Profiles as a View Template
 To generate the HTML form elements and supporting client-side Javascript, the
 current [BFE][BFE] Editor uses a JSON-based a domain-specific language (DSL) 
@@ -82,10 +93,17 @@ cataloger-driven user interfaces for personal and institutional workflows.
 #### Sinopia Requirements Related to Profile Management
 
 - [ ] [#9: Profiles support basic metadata](https://github.com/LD4P/sinopia/issues/9)
+- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
+- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
+- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
 
 #### Sinopia Requirements related to Views 
 
 - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+- [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid](https://github.com/LD4P/sinopia/issues/62)
+- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
+- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
+- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
 - [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
 - [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines](https://github.com/LD4P/sinopia/issues/91)
 
@@ -99,15 +117,34 @@ controller logic will use functionality found in the Javascript [Express][EXPRS]
 web framework.
 
 #### Entity Lookup Controller
-An important controller for BIBFRAME 
-
+An important controller for BIBFRAME is the Entity Lookup Controller that ties together the
+Entity Views, including the various basic and advanced search, as well as using the 
+QA Lookup Helper.
 
 #### Sinopia Requirements Related to Controllers
 
 - [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
 - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+- [ ] [#65 Entity Creation Support Locally if Look-up Fails](https://github.com/LD4P/sinopia/issues/65)
+- [ ] [#66 Use your proposed entity right away as a provisional entity](https://github.com/LD4P/sinopia/issues/66)
+- [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
+- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
+- [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
 - [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
 - [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
+
+## Middleware and Helpers
+Using the equivalent of [Rails[RAILS] `/app/helpers`, the Sinpoia Editor will need
+shared functional that should be accessible across the Models, Views, and Controllers code 
+base.
+
+### History Middleware
+
+### Questioning Authority Lookup Helper 
+
+### Sinopia Requirements related to Middleware and Helpers
+
+- [ ] [#67 Bare bones provenance](https://github.com/LD4P/sinopia/issues/67)
 
 ## Environment Automation and Deployment
 As [BFE][BFE] already supports the Javascript [Grunt][GRUNT] task management and can be 
@@ -123,22 +160,22 @@ The default Grunt task can be run by just typing in `$ grunt` in a Mac/Linux ter
 task runs the following processes on the code base to process for running on the client. 
 
 #### Grunt Plugins in default task
-1.  'concat'
+1.  **concat**
     This plugin pulls Javascript from the `src/` directory and builds a production Javascript file for 
     client use at `builds/bfe.js` and pulls CSS Stylesheets into a single build at `builds/bfe.css`. 
 
     These directories are located in the 
     [Gruntfile.js](https://github.com/LD4P/bfe/blob/master/Gruntfile.js) file.
 
-1.  'uglify'
+1.  **uglify**
     This plugin creates a minified Javascript file from the `builds/bfe.js` into a 
     `builds/bfe.min.js`. 
 
-1.  'cssmin'
+1.  **cssmin**
     Using the verbose CSS Stylesheet located in `builds/bfe.css` file, this step creates a minified 
     version located at `builds/bfe.min.css`. 
 
-1.  'eslint' 
+1.  **eslint** 
     Runs Javascript linter code analyizer on the existing Javascript source code and includes specific
     liners for the [node.js][NODE] and jest specific syntax.      
 
@@ -173,8 +210,9 @@ $ grunt test
 *   [Express][EXPRS] is a minimal web framework for routing support.
 *   [ESlint][ELINT] a javascript code analyzer that flags syntax errors, bugs,
     stylistic, and other problematic code blocks.   
-*   [Grunt][GRUNT]
-*   [Jest][JEST] 
+*   [Grunt][GRUNT] a Javascript task manager, used to run tests, generated client
+    Javascript, HTML, and CSS.
+*   [Jest][JEST] A Javascript Behavioral testing library
 *   [Joi][JOI]
 
 
