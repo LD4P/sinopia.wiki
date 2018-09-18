@@ -30,27 +30,33 @@ operations on a both imported and native RDF Work, Instance, Item and local auth
 in a triplestore, likely Amazon's [Neptune](https://aws.amazon.com/neptune/).
 
 Generally, changes in the **Models** are updated in the user interface represented
-as **Views**.
+as **Views**. Validation of user interface entered data could be handled through the 
+[React][REACT] framework for components built using React or more custom Object schema
+description language for Javascript called [Joi][JOI].
+
+Models in the Sinopia Editor must interface with Local 
 
 #### Sinopia Requirements related to Models
 
-- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
-- [ ] [#75 Actually store the RDF created](https://github.com/LD4P/sinopia/issues/75)
-- [ ] [#78 Data store must scale](https://github.com/LD4P/sinopia/issues/78) actionable
-    metric mentioned in the ticket is "10 Million collections and 1 billion triples".
-- [ ] [#90 Find entities described in the sandbox and refer to those entities](https://github.com/LD4P/sinopia/issues/90)
- - [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
- - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
 - [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid](https://github.com/LD4P/sinopia/issues/62)
 - [ ] [#66 Use your proposed entity right away as a provisional entity](https://github.com/LD4P/sinopia/issues/66)
 - [ ] [#68 Allow SameAs](https://github.com/LD4P/sinopia/issues/68)
+- [ ] [#69 Has a plug-in framework or modular design](https://github.com/LD4P/sinopia/issues/69)
 - [ ] [#72 Do not litter in triplestore](https://github.com/LD4P/sinopia/issues/72) What actionable 
    metrics must Sinopia Models to fulfill this requirement?
 - [ ] [#74 Works with "non-Latin" characters](https://github.com/LD4P/sinopia/issues/74)
+- [ ] [#75 Actually store the RDF created](https://github.com/LD4P/sinopia/issues/75)
+- [ ] [#78 Data store must scale](https://github.com/LD4P/sinopia/issues/78) actionable
+    metric mentioned in the ticket is "10 Million collections and 1 billion triples".
 - [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
 - [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
 - [ ] [#82 Replication plan for data](https://github.com/LD4P/sinopia/issues/82)
+- [ ] [#90 Find entities described in the sandbox and refer to those entities](https://github.com/LD4P/sinopia/issues/90)
+ - [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
+ - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
 - [ ] [#98 Discogs Use Case](https://github.com/LD4P/sinopia/issues/98)
+
+
 
 ### Views
 **Views** in the MVC pattern, are the user interface elements that define the
@@ -142,6 +148,13 @@ base.
 
 ### Questioning Authority Lookup Helper 
 
+### Library of Congress Local Lookup Helper
+
+## [BFE][BFE] References in Commit [#d645c26][BFE_REF_COMMIT]
+
+*  Library of Congress Lookup that will not be handled by QA. 
+   https://github.com/LD4P/bfe/blob/master/src/bfe.js#L64-L125
+
 ### Sinopia Requirements related to Middleware and Helpers
 
 - [ ] [#67 Bare bones provenance](https://github.com/LD4P/sinopia/issues/67)
@@ -213,14 +226,16 @@ $ grunt test
 *   [Grunt][GRUNT] a Javascript task manager, used to run tests, generated client
     Javascript, HTML, and CSS.
 *   [Jest][JEST] A Javascript Behavioral testing library
-*   [Joi][JOI]
+*   [Joi][JOI] Object Schema Validation for Javascript Objects.
 
 
 ## Resources
 
+1.  [BIBFRAME Framework Initiative][BF] at https://www.loc.gov/bibframe/
 
 [AR]: https://guides.rubyonrails.org/active_record_basics.html
 [BF]: https://www.loc.gov/bibframe/
+[BFE_REF_COMMIT]: https://github.com/LD4P/bfe/commit/d645c26dc7a22b94e8af7695839421c448b164b3
 [BFE]: https://github.com/lcnetdev/bfe
 [ELINT]: https://eslint.org/
 [EXPRS]: https://expressjs.com/
