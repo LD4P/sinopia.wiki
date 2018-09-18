@@ -34,7 +34,23 @@ as **Views**. Validation of user interface entered data could be handled through
 [React][REACT] framework for components built using React or more custom Object schema
 description language for Javascript called [Joi][JOI].
 
-Models in the Sinopia Editor must interface with  
+Models in the Sinopia Editor may interface with one more storage technologies. The exact
+structure of the Models to support each storage technology still unsettled but a possible
+source code could be `src/models/local`, `src/models/db`, and `src/models/quadstore`. 
+
+### Model Storage Technology
+
+#### Local 
+The local storage shared Model code will be based on current the [BFE][BFE] `src/bfstore.js` to 
+`src/models/local/storage.js` Javascript module. 
+ 
+#### Relational Database
+Sinopia Editor requires a relational database for the User and Profile models. For local development,
+a `sqlite` database can be used but in production, will likely use [Postgres][POSTGS]. 
+
+#### Quad-store
+The quad-store, based on AWS Neptune, will provide the SPARQL-based for RDF data in the Sinopia
+Editor.  
 
 #### Sinopia Requirements related to Models
 
@@ -49,13 +65,13 @@ Models in the Sinopia Editor must interface with
 - [ ] [#75 Actually store the RDF created][S75]
 - [ ] [#78 Data store must scale][S78] actionable
     metric mentioned in the ticket is "10 Million collections and 1 billion triples".
-- [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
-- [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
-- [ ] [#82 Replication plan for data](https://github.com/LD4P/sinopia/issues/82)
-- [ ] [#90 Find entities described in the sandbox and refer to those entities](https://github.com/LD4P/sinopia/issues/90)
- - [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
- - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
-- [ ] [#98 Discogs Use Case](https://github.com/LD4P/sinopia/issues/98)
+- [ ] [#79 Support CR*D for resources][S79]
+- [ ] [#80 How to support Update][S80]
+- [ ] [#82 Replication plan for data][S82]
+- [ ] [#90 Find entities described in the sandbox and refer to those entities][S90]
+ - [ ] [#58 Work Lookups for Linking / Referencing][S58]
+ - [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)][S59]
+- [ ] [#98 Discogs Use Case][S98]
 
 
 
@@ -99,7 +115,7 @@ cataloger-driven user interfaces for personal and institutional workflows.
 
 #### Sinopia Requirements Related to Profile Management
 
-- [ ] [#9: Profiles support basic metadata](https://github.com/LD4P/sinopia/issues/9)
+- [ ] [#9: Profiles support basic metadata][S09]
 - [ ] [#68 Allow SameAs][S68]
 - [ ] [#69 Has a plug-in framework or modular design][S69]
 - [ ] [#74 Works with "non-Latin" characters][S74]
@@ -107,8 +123,8 @@ cataloger-driven user interfaces for personal and institutional workflows.
 
 #### Sinopia Requirements related to Views 
 
-- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
-- [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid](https://github.com/LD4P/sinopia/issues/62)
+- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)][S59]
+- [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid][S62]
 - [ ] [#68 Allow SameAs][S68]
 - [ ] [#69 Has a plug-in framework or modular design][S69]
 - [ ] [#74 Works with "non-Latin" characters][S74]
@@ -254,6 +270,7 @@ $ grunt test
 [JOI]: https://github.com/hapijs/joi
 [NODE]: https://nodejs.org/en/
 [NPM]: https://www.npmjs.com/
+[POSTGS]: https://www.postgresql.org/
 [RACK]: https://github.com/ruby/rake
 [RAILS]: https://rubyonrails.org/
 [REACT]: https://reactjs.org/
