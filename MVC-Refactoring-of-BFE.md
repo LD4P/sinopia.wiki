@@ -10,11 +10,12 @@ environment and more importantly the Model-View-Controller (MVC) software
 architecture pattern that is used with great success in the [Ruby-on-Rails][RAILS]
 ecosystem. This MVP refactoring enables other successfully operations practices
 like unit and behavioral tests, continuous integration, and for enabling coherent 
-cloud management through [Terraform][TERRA] development, staging, and deployments on  
+cloud management through [Terraform][TERRA] development, staging, and deployments on 
+Amazon Web Services and other cloud providers. 
 
-Our intention and operational practice should provide increasing confidence for 
-operational expectations of the expert catalogers and metatdata professionals using 
-the Sinopia Linked Data Editing environment, 
+> Our intention and operational practice should provide increasing confidence for the
+> functional and user interface expectations of the expert catalogers and metadata 
+> professionals using the Sinopia Linked Data Editing environment. 
 
 ## MVC Patterns and Supporting Technology
 
@@ -27,8 +28,22 @@ data models with a backend graph storage of the data. For the first release of
 Sinopia, a middleware API that could use SPARQL for create-update-read-delete 
 operations on a both imported and native RDF Work, Instance, Item and local authorities
 in a triplestore, likely Amazon's [Neptune](https://aws.amazon.com/neptune/).
+
 Generally, changes in the **Models** are updated in the user interface represented
 as **Views**.
+
+#### Sinopia Requirements related to Models
+
+- [ ] [#75 Actually store the RDF created](https://github.com/LD4P/sinopia/issues/75)
+- [ ] [#78 Data store must scale](https://github.com/LD4P/sinopia/issues/78) actionable
+    metric mentioned in the ticket is "10 Million collections and 1 billion triples".
+- [ ] [#90 Find entities described in the sandbox and refer to those entities](https://github.com/LD4P/sinopia/issues/90)
+-- [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
+-- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+- [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
+- [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
+- [ ] [#82 Replication plan for data](https://github.com/LD4P/sinopia/issues/82)
+- [ ] [#98 Discogs Use Case](https://github.com/LD4P/sinopia/issues/98)
 
 ### Views
 **Views** in the MVC pattern, are the user interface elements that define the
@@ -46,9 +61,9 @@ defined in the **Controllers**.
 [React][REACT], an open-source javascript-based user interface library sponsored
 by Facebook, offers a level of state management for complex user interface interactions
 that position Sinopia's Linked Data Editor for future development and support for mobile 
-and native applications and integration with other library systems in subsequent 
-Sinopia development cycles. Siniopia has specific requirements for [user management of 
-profiles](https://github.com/LD4P/sinopia/issues/30) that [BFE][BFF] does not support 
+and native applications including integration with other library systems in subsequent 
+Sinopia development cycles. Siniopia has specific requirements like [#30 user management of 
+profiles](https://github.com/LD4P/sinopia/issues/30) that [BFE][BFE] does not support 
 that must be new software development.
 
 #### Profiles as a View Template
@@ -64,6 +79,16 @@ would then be able to leverage the [React][REACT] ecosystem for training, develo
 and deep user interface expertise. [React][REACT]-based Profiles would support a wide-range of
 cataloger-driven user interfaces for personal and institutional workflows. 
 
+#### Sinopia Requirements Related to Profile Management
+
+- [ ] [#9: Profiles support basic metadata](https://github.com/LD4P/sinopia/issues/9)
+
+#### Sinopia Requirements related to Views 
+
+- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+- [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
+- [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines](https://github.com/LD4P/sinopia/issues/91)
+
 ### Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
 with the presentation in the user interface defined in the **Views**.  Controllers in
@@ -72,6 +97,17 @@ The current monolithic `src/bfe.js` contains code that will decompose to control
 specifically related ib the current [BFE][BFE]. In addition, the routing logic and core 
 controller logic will use functionality found in the Javascript [Express][EXPRS] minimalist
 web framework.
+
+#### Entity Lookup Controller
+An important controller for BIBFRAME 
+
+
+#### Sinopia Requirements Related to Controllers
+
+- [ ] [#58 Work Lookups for Linking / Referencing](https://github.com/LD4P/sinopia/issues/58)
+- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)](https://github.com/LD4P/sinopia/issues/59)
+- [ ] [#79 Support CR*D for resources](https://github.com/LD4P/sinopia/issues/79)
+- [ ] [#80 How to support Update](https://github.com/LD4P/sinopia/issues/80)
 
 ## Environment Automation and Deployment
 As [BFE][BFE] already supports the Javascript [Grunt][GRUNT] task management and can be 
@@ -122,17 +158,28 @@ analyzer which will run the Grunt `default` and `test` tasks.
 $ grunt test
 ```
 
+## AWS Deployment Using Terraform
+
+### Sinopia Requirements related to Terraform
+
+- [ ] [#82 Replication plan for data](https://github.com/LD4P/sinopia/issues/82)
+
 ## Javascript-based Tools
-*   Node js][NODE] Runtime javascript environment that the
-     editor runs.
+*   [Node.js][NODE] Runtime javascript environment that the
+    editor runs.
 *   [npm][NPM] - Node Package Manager for Javascript, similar
-*     to Ruby gems ecosystem, that allow developers and operations to install and   
+    to Ruby gems ecosystem, that allow developers and operations to install and  
+    node.js and  
 *   [Express][EXPRS] is a minimal web framework for routing support.
 *   [ESlint][ELINT] a javascript code analyzer that flags syntax errors, bugs,
     stylistic, and other problematic code blocks.   
 *   [Grunt][GRUNT]
 *   [Jest][JEST] 
 *   [Joi][JOI]
+
+
+## Resources
+
 
 [AR]: https://guides.rubyonrails.org/active_record_basics.html
 [BF]: https://www.loc.gov/bibframe/
