@@ -17,6 +17,9 @@ Amazon Web Services and other cloud providers.
 > functional and user interface expectations of the expert catalogers and metadata 
 > professionals using the Sinopia Linked Data Editing environment. 
 
+Another important source for Sinopia requirements external to the project, are
+suggestions found in the [Node.js Best Practices][NBP] github repository.
+
 ## MVC Patterns and Supporting Technology
 
 ## Models 
@@ -38,11 +41,12 @@ Models in the Sinopia Editor may interface with one more storage technologies. T
 structure of the Models to support each storage technology still unsettled but a possible
 source code could be `src/models/local`, `src/models/db`, and `src/models/quadstore`. 
 
-### Model Storage Technology
+### Model Storage 
 
 #### Local 
 The local storage shared Model code will be based on current the [BFE][BFE] `src/bfstore.js` to 
-`src/models/local/storage.js` Javascript module. 
+`src/models/local/storage.js` Javascript module. [Jest][JEST] testing may result further 
+decomposition of the `storage.js` into smaller Javascript Modules.   
  
 #### Relational Database
 Sinopia Editor requires a relational database for the User and Profile models. For local development,
@@ -52,7 +56,19 @@ a `sqlite` database can be used but in production, will likely use [Postgres][PO
 The quad-store, based on AWS Neptune, will provide the SPARQL-based for RDF data in the Sinopia
 Editor.  
 
+### Profile Models
+The Profile models is required in the [Support & Use Profiles][SM01] Sinopia Milestone.
+
+
+### User Model
+The user model . 
+
+#### Sinopia Requirements related to Model
+
+- [ ] [#6 What Levels of Authentication][S06]
+
 #### Sinopia Requirements related to Models
+
 
 - [ ] [#61 Import Metadata into Editor][S61]
 - [ ] [#62 Validate entered info at time of entry at field-level; if invalid, get message about why it's invalid][S62]
@@ -97,7 +113,7 @@ that must be new software development.
 
 ### Sinopia Requirements Related to User Views
 
-- [ ] [#73 Notify user data has changed during their editor session](https://github.com/LD4P/sinopia/issues/73) 
+- [ ] [#73 Notify user data has changed during their editor session][S73] 
 
 #### Profiles as a View Template
 To generate the HTML form elements and supporting client-side Javascript, the
@@ -112,13 +128,29 @@ would then be able to leverage the [React][REACT] ecosystem for training, develo
 and deep user interface expertise. [React][REACT]-based Profiles would support a wide-range of
 cataloger-driven user interfaces for personal and institutional workflows. 
 
-#### Sinopia Requirements Related to Profile Management
+#### Sinopia Milestones and Requirements Related to Profile Views
 
+From [Support & Use Profiles][SM01] Sinopia Milestone, the following 
+requirements on Profiles. 
+
+- [ ] [#10 Ability to load profiles into editor][S10]
 - [ ] [#9: Profiles support basic metadata][S09]
+- [ ] [#8 Have repo or other space to store & share profiles][S09]
+- [ ] [# 7 Get sample BIBFRAME Profiles for dev usage ][S07]
+
+Other 
+
 - [ ] [#68 Allow SameAs][S68]
 - [ ] [#69 Has a plug-in framework or modular design][S69]
 - [ ] [#74 Works with "non-Latin" characters][S74]
 - [ ] [#89 Create and share profiles (aka forms or templates) for cataloging][S89]
+
+#### Sinopia Milestones and Requirements Related to a Home/Index View
+The [Communication][SM06] Milestone for additional links on the Sinopia's
+new home or landing page.
+
+- [ ] [#18 Add links to PCC docs, LD4P docs on Sandbox homepage][S18]
+
 
 #### Sinopia Requirements related to Views 
 
@@ -130,23 +162,56 @@ cataloger-driven user interfaces for personal and institutional workflows.
 - [ ] [#79 Support CR*D for resources][S79]
 - [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines][S91]
 
-### Controllers
+## Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
 with the presentation in the user interface defined in the **Views**.  Controllers in
 [Rails][RAILS] by convention, direct program flow through subclasses in ActiveController.
 The current monolithic `src/bfe.js` contains code that will decompose to controllers
 specifically related ib the current [BFE][BFE]. In addition, the routing logic and core 
 controller logic will use functionality found in the Javascript [Express][EXPRS] minimalist
-web framework.
+web and the [Loopback][LOOPBK] API frameworks.
 
-#### Entity Lookup Controller
+### Entity Search/Lookup Controller
 An important controller for BIBFRAME is the Entity Lookup Controller that ties together the
 Entity Views, including the various basic and advanced search, as well as using the 
 QA Lookup Helper.
 
-#### Profile Controller
+### Entity Search Controllers
+For the [Data Exposure][SM04] Sinopia Milestone, the Entity Search will need to meet these 
+requirements:
+
+- [ ] [#15 See sandbox metadata in a discovery environment][S15]
+- [ ] [#14 Clarify Data Export Use Cases][S14]
+
+The Sinopia Editor Controllers will use the API interface being defined at
+
+*  [Search for Available Data]
+#search-for-available-data--search-query--browse)
 
 
+### Home Page Controller
+
+
+### Profile Controller
+One or more Javascript Profile Controllers are necessary to meet the Sinopia 
+[Support & User Profiles][SM01] Milestone.   
+
+#### Sinopia Milestones and Requirements Related to Profile Controller
+
+From [Support & Use Profiles][SM01] Sinopia Milestone, the following 
+requirements on Profiles. 
+
+- [ ] [#10 Ability to load profiles into editor][S10]
+- [ ] [#9: Profiles support basic metadata][S09]
+- [ ] [#8 Have repo or other space to store & share profiles][S09]
+- [ ] [# 7 Get sample BIBFRAME Profiles for dev usage ][S07]
+ 
+### User Controller
+Multiple Sinopia Requirements relate to User management.
+
+#### Sinopia Requirements Related to User Controller
+
+- [ ] [#6 What Levels of Authentication][S06]
 
 #### Sinopia Requirements Related to Controllers
 
@@ -161,13 +226,47 @@ QA Lookup Helper.
 - [ ] [#80 How to support Update][S80]
 
 ## Middleware and Helpers
-Using the equivalent of [Rails[RAILS] `/app/helpers`, the Sinpoia Editor will need
-shared functional that should be accessible across the Models, Views, and Controllers code 
-base.
+Using the equivalent of [Rails][RAILS] `/app/helpers` project structure pattern, the Sinopia 
+Editor will need shared functional that should be accessible across the Models, Views, and 
+Controllers code base.
 
 ### History Helper 
+The History Helper Javascript modules would be necessary for [Sandbox Analytics][SM05] Sinopia
+Milestone with these requirements.
+
+- [ ] [#16 Editor usage analytics][S16]
 
 ### Questioning Authority Lookup Helper 
+The Helpers for QA Javascript modules will implement Sinopia's [External Data Expectations][SED]
+API along with accompanying [Jest][JEST] testing and will support the Following Search Lookup
+Interactions:
+
+#### [Search for available data][SED]#search-for-available-data--search-query--browse
+
+This interaction has the following lookup requirements:  
+
+- [ ] [Sinopia Lookup Client][SED]
+- [ ] [Select to View][SED]
+- [ ] [Select to Edit][SED]
+- [ ] [Select to Clone][SED]
+
+#### [Link to “External” URI via Type-ahead from Single Form Field to Single Field][SED]#link-to-external-uri-via-type-ahead-from-single-form-field-to-multiple-fields
+
+
+The [External Entity Lookups][SM03] Milestone requires at least these requirements.
+
+- [ ] [#13 Have link to creation page for external vocabs][S13]
+- [ ] [#12 QA lookups in editor][S12]
+
+Related requirements in the [Search & find metadata in sandbox][SM02] Milestone:
+
+- [ ] [#11 Sandbox editor has existing metadata lookup][S11]
+
+Other requirements not clustered in Milestones or Epics:
+
+- [ ] [#58 Work Lookups for Linking / Referencing][S58]
+- [ ] [#59 Offer multiple ways to look up a Work and Instance and Item (author, title, ISBN…)][S59]
+- [ ] [#74 Works with "non-Latin" characters][S74]
 
 ### Library of Congress Local Lookup Helper
 
@@ -183,7 +282,11 @@ base.
 ## Environment Automation and Deployment
 As [BFE][BFE] already supports the Javascript [Grunt][GRUNT] task management and can be 
 used in a similar fashion as Stanford uses [Rake](https://github.com/ruby/rake) in their 
-infrastructure.
+infrastructure. 
+
+[Additional Requirements](https://github.com/sul-dlss/DevOpsDocs/blob/master/sample_checklist.md) 
+specifically related to deployment of Sinopia to Stanford's production practices. 
+
 
 ### Package Management using NPM
 [Grunt][GRUNT] tasks and [npm][NPM] can also function in a similar role as Ruby's Bundler library 
@@ -229,6 +332,13 @@ analyzer which will run the Grunt `default` and `test` tasks.
 $ grunt test
 ```
 
+### Testing Profiles
+To provide a baseline for testing profiles in Sinopia, we will pick from the following 
+[Profiles](https://github.com/lcnetdev/verso/tree/master/data/profiles) that are part 
+of the [Verso][VERSO] project.
+
+### Travis CI 
+
 ## AWS Deployment Using Terraform
 
 ### Sinopia Requirements related to Terraform
@@ -270,6 +380,7 @@ $ grunt test
 [JOI]: https://github.com/hapijs/joi
 [LOOPBK]: https://loopback.io/ 
 [NODE]: https://nodejs.org/en/
+[NBP]: https://github.com/i0natan/nodebestpractices
 [NPM]: https://www.npmjs.com/
 [POSTGS]: https://www.postgresql.org/
 [RACK]: https://github.com/ruby/rake
@@ -280,6 +391,11 @@ $ grunt test
 [VERSO]: https://github.com/lcnetdev/verso
 [TERRA]: https://www.terraform.io/
 
+[NBP_1.1]: https://github.com/i0natan/nodebestpractices#-11-structure-your-solution-by-components
+[NBP_1.2]: https://github.com/i0natan/nodebestpractices#-12-layer-your-components-keep-express-within-its-boundaries
+[NBP_1.3]: https://github.com/i0natan/nodebestpractices#-13-wrap-common-utilities-as-npm-packages
+
+[SED]: https://github.com/LD4P/sinopia/blob/master/external-data.md
 [S01]: https://github.com/LD4P/sinopia/issues/01
 [S02]: https://github.com/LD4P/sinopia/issues/2
 [S03]: https://github.com/LD4P/sinopia/issues/3
@@ -377,3 +493,15 @@ $ grunt test
 [S95]: https://github.com/LD4P/sinopia/issues/95
 [S96]: https://github.com/LD4P/sinopia/issues/96
 [S97]: https://github.com/LD4P/sinopia/issues/97
+[S98]: https://github.com/LD4P/sinopia/issues/98
+
+[SM01]: https://github.com/LD4P/sinopia/milestone/1
+[SM02]: https://github.com/LD4P/sinopia/milestone/2
+[SM03]: https://github.com/LD4P/sinopia/milestone/3
+[SM04]: https://github.com/LD4P/sinopia/milestone/4
+[SM05]: https://github.com/LD4P/sinopia/milestone/5
+[SM06]: https://github.com/LD4P/sinopia/milestone/6
+
+
+
+
