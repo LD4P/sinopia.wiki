@@ -102,7 +102,22 @@ interface library. User actions presented through the **Views** that manipulate
 the data represented in the **Models** flow through the conditional logic
 defined in the **Controllers**.
 
-### Users and Profile Management in React
+### Entity Views
+
+Sinopia Requirements not in a Milestone:
+
+- [ ] [#40 Edit existing form(s)][S40]
+- [ ] [#41 Ability to CRUD Forms][S41]
+- [ ] [#42 Forms exist today (or can be quickly created) that are ready for use][S42]
+- [ ] [#43 Save metadata as draft][S43]
+- [ ] [#44 Collapsable editor sections][S44]
+- [ ] [#45 Ability to Import Metadata into Editor from already cataloged resources & use as base for new resource][S45]
+- [ ] [#46 Support entering of diacritics][S46]
+- [ ] [#47 Keyboard-based navigation (in addition to mouse)][S47]
+- [ ] [#48 Support non-Roman scripts][S48]
+- [ ] [#50 view more than one set of statements at a time in separate windows
+### Users and Profile Management in React][S50]
+
 [React][REACT], an open-source javascript-based user interface library sponsored
 by Facebook, offers a level of state management for complex user interface interactions
 that position Sinopia's Linked Data Editor for future development and support for mobile 
@@ -113,6 +128,8 @@ that must be new software development.
 
 ### Sinopia Requirements Related to User Views
 
+- [ ] [#46 Support entering of diacritics][S46]
+- [ ] [#49 Flexible editor workflow][S49]
 - [ ] [#73 Notify user data has changed during their editor session][S73] 
 
 #### Profiles as a View Template
@@ -136,10 +153,11 @@ requirements on Profiles.
 - [ ] [#10 Ability to load profiles into editor][S10]
 - [ ] [#9: Profiles support basic metadata][S09]
 - [ ] [#8 Have repo or other space to store & share profiles][S09]
-- [ ] [# 7 Get sample BIBFRAME Profiles for dev usage ][S07]
+- [ ] [#7 Get sample BIBFRAME Profiles for dev usage ][S07]
 
-Other 
-
+Other
+ 
+- [ ] [#46 Support entering of diacritics][S46]
 - [ ] [#68 Allow SameAs][S68]
 - [ ] [#69 Has a plug-in framework or modular design][S69]
 - [ ] [#74 Works with "non-Latin" characters][S74]
@@ -176,7 +194,7 @@ An important controller for BIBFRAME is the Entity Lookup Controller that ties t
 Entity Views, including the various basic and advanced search, as well as using the 
 QA Lookup Helper.
 
-### Entity Search Controllers
+### Entity Controllers
 For the [Data Exposure][SM04] Sinopia Milestone, the Entity Search will need to meet these 
 requirements:
 
@@ -185,8 +203,17 @@ requirements:
 
 The Sinopia Editor Controllers will use the API interface being defined at
 
-*  [Search for Available Data]
-#search-for-available-data--search-query--browse)
+*  [Search for Available Data][SED]#search-for-available-data--search-query--browse
+
+Sinopia requirements not in a Milestone:
+
+- [ ] [#40 Edit existing form(s)][S40]
+- [ ] [#41 Ability to CRUD Forms][S41]
+- [ ] [#42 Forms exist today (or can be quickly created) that are ready for use][S42]
+- [ ] [#43 Save metadata as draft][S43]
+- [ ] [#45 Ability to Import Metadata into Editor from already cataloged resources & use as base for new resource][S45]
+- [ ] [#46 Support entering of diacritics][S46]
+
 
 
 ### Home Page Controller
@@ -194,7 +221,7 @@ The Sinopia Editor Controllers will use the API interface being defined at
 
 ### Profile Controller
 One or more Javascript Profile Controllers are necessary to meet the Sinopia 
-[Support & User Profiles][SM01] Milestone.   
+[Support & User Profiles][SM01] Milestone. 
 
 #### Sinopia Milestones and Requirements Related to Profile Controller
 
@@ -204,7 +231,7 @@ requirements on Profiles.
 - [ ] [#10 Ability to load profiles into editor][S10]
 - [ ] [#9: Profiles support basic metadata][S09]
 - [ ] [#8 Have repo or other space to store & share profiles][S09]
-- [ ] [# 7 Get sample BIBFRAME Profiles for dev usage ][S07]
+- [ ] [#7 Get sample BIBFRAME Profiles for dev usage ][S07]
  
 ### User Controller
 Multiple Sinopia Requirements relate to User management.
@@ -287,7 +314,6 @@ infrastructure.
 [Additional Requirements](https://github.com/sul-dlss/DevOpsDocs/blob/master/sample_checklist.md) 
 specifically related to deployment of Sinopia to Stanford's production practices. 
 
-
 ### Package Management using NPM
 [Grunt][GRUNT] tasks and [npm][NPM] can also function in a similar role as Ruby's Bundler library 
 or using functions directly 
@@ -337,6 +363,8 @@ To provide a baseline for testing profiles in Sinopia, we will pick from the fol
 [Profiles](https://github.com/lcnetdev/verso/tree/master/data/profiles) that are part 
 of the [Verso][VERSO] project.
 
+- [ ] [#41 Ability to CRUD Forms][S41] 
+
 ### Travis CI 
 
 ## AWS Deployment Using Terraform
@@ -344,6 +372,7 @@ of the [Verso][VERSO] project.
 ### Sinopia Requirements related to Terraform
 
 - [ ] [#82 Replication plan for data][S82]
+- [ ] [#83 Clarify $$ for supports sandbox infrastructure][S83]
 
 ## Javascript-based Tools
 *   [Node.js][NODE] Runtime javascript environment that the
@@ -365,6 +394,8 @@ of the [Verso][VERSO] project.
 ## Resources
 
 1.  [BIBFRAME Framework Initiative][BF] at https://www.loc.gov/bibframe/
+1.  [ECMAFeatures.org](http://es6-features.org/) for es6 features
+1.  [JavaScript’s a mess – and that’s a good thing](http://2ality.com/2018/02/js-backward-compatibility.html)
 1.  [MVC architecture](https://developer.mozilla.org/en-US/docs/Web/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture) article on Mozilla Developer Network.
 1.  [Advanced Node.js Project Structure](https://blog.codeship.com/advanced-node-js-project-structure-tutorial/) by András Tóth
 1.  [Best practices for Express app structure](https://www.terlici.com/2014/08/25/best-practices-express-structure.html) by Stefan.
