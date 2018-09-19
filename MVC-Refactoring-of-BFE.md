@@ -115,8 +115,9 @@ Sinopia Requirements not in a Milestone:
 - [ ] [#46 Support entering of diacritics][S46]
 - [ ] [#47 Keyboard-based navigation (in addition to mouse)][S47]
 - [ ] [#48 Support non-Roman scripts][S48]
-- [ ] [#50 view more than one set of statements at a time in separate windows
-### Users and Profile Management in React][S50]
+- [ ] [#50 view more than one set of statements at a time in separate windows][S50]
+
+### Users and Profile Management in React
 
 [React][REACT], an open-source javascript-based user interface library sponsored
 by Facebook, offers a level of state management for complex user interface interactions
