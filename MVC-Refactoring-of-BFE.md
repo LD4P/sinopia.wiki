@@ -184,6 +184,8 @@ new home or landing page.
 - [ ] [#79 Support CR*D for resources][S79]
 - [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines][S91]
 
+
+
 ## Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
 with the presentation in the user interface defined in the **Views**.  Controllers in
@@ -217,7 +219,6 @@ Sinopia requirements not in a Milestone:
 - [ ] [#43 Save metadata as draft][S43]
 - [ ] [#45 Ability to Import Metadata into Editor from already cataloged resources & use as base for new resource][S45]
 - [ ] [#46 Support entering of diacritics][S46]
-
 
 
 ### Home Page Controller
