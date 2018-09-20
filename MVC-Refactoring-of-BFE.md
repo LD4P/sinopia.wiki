@@ -22,6 +22,10 @@ suggestions found in the [Node.js Best Practices][NBP] github repository.
 
 ## Sinopia Workflow
 [[/images/workflow-linked-data.png|Linked Data Workflow]]
+[[/images/UserinputanddataflowInstance.png|Create Instance Workflow]]
+[[/images/UserinputanddataflowClone.png|Clone and Derive Workflow]]
+[[/images/UserinputanddataflowEdit.png|Edit Workflow]]
+
 
 ## MVC Patterns and Supporting Technology
 
