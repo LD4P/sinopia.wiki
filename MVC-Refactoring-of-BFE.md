@@ -7,7 +7,7 @@ for Production (LD4P) Sinopia Project. Following Stanford University Library
 operational and technological expertise, the refactoring of the BFE environment
 uses equivalent Javascript tools and processes to the [Ruby][RUBY] programming
 environment and more importantly the Model-View-Controller (MVC) software
-architecture pattern that is used with great success in the [Ruby-on-Rails][RAILS]
+design pattern that is used with great success in the [Ruby-on-Rails][RAILS]
 ecosystem. This MVP refactoring enables other successfully operations practices
 like unit and behavioral tests, continuous integration, and for enabling coherent 
 cloud management through [Terraform][TERRA] development, staging, and deployments on 
@@ -19,6 +19,9 @@ Amazon Web Services and other cloud providers.
 
 Another important source for Sinopia requirements external to the project, are
 suggestions found in the [Node.js Best Practices][NBP] github repository.
+
+## Sinopia Workflow
+
 
 ## MVC Patterns and Supporting Technology
 
