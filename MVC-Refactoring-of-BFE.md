@@ -215,7 +215,6 @@ Sinopia requirements not in a Milestone:
 - [ ] [#45 Ability to Import Metadata into Editor from already cataloged resources & use as base for new resource][S45]
 - [ ] [#46 Support entering of diacritics][S46]
 
-![Create Instance Diagram](https://invis.io/5YNLDND63KF#/320388528_User_Input_And_Data_Flow_-_Instance)
 
 ### Home Page Controller
 
