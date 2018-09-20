@@ -21,7 +21,7 @@ Another important source for Sinopia requirements external to the project, are
 suggestions found in the [Node.js Best Practices][NBP] github repository.
 
 ## Sinopia Workflow
-
+[[/images/workflow-linked-data.png|Linked Data Workflow]]
 
 ## MVC Patterns and Supporting Technology
 
