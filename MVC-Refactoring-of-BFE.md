@@ -188,7 +188,14 @@ new home or landing page.
 - [ ] [#79 Support CR*D for resources][S79]
 - [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines][S91]
 
-
+[[/images/SearchSinopia.png|Search]]
+[[/images/Allresults.png|Results]]
+[[/images/Allresultshover.png|Results with Hover]]
+[[/images/Clone.png|Clone]]
+[[/images/Cloneexpanded.png|Clone with expanded edit fields]]
+[[/images/Profilepanel2.png|Profile Panel Expanded]]
+[[/images/Previewhumanview.png|Preview]]
+[[/images/Saveedit.png|Save Confirmation]]
 
 ## Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
