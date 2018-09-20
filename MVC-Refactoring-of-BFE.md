@@ -181,7 +181,7 @@ new home or landing page.
 - [ ] [#79 Support CR*D for resources][S79]
 - [ ] [#91 Filter metadata according to metadata creator or compliance with PCC guidelines][S91]
 
-![User flow diagram](https://drive.google.com/open?id=155_J4bluToLBwlZrU94ku2N8Gx7SyQUk)
+
 
 ## Controllers
 As the final third in MVC pattern, **Controllers** connect the data in the **Models**
