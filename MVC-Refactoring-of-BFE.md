@@ -248,7 +248,14 @@ requirements on Profiles.
 - [ ] [#9: Profiles support basic metadata][S09]
 - [ ] [#8 Have repo or other space to store & share profiles][S09]
 - [ ] [#7 Get sample BIBFRAME Profiles for dev usage ][S07]
- 
+
+Other Requirements not currently in Milestones
+- [ ] [#30 User provides List of Values for Profile Field][S30]
+
+Strech requirements; ie good candidates for next Sinopia Workcycle.
+
+- [ ] [#31 Filter external lookup][S31] 
+
 ### User Controller
 Multiple Sinopia Requirements relate to User management.
 
@@ -379,6 +386,7 @@ To provide a baseline for testing profiles in Sinopia, we will pick from the fol
 [Profiles](https://github.com/lcnetdev/verso/tree/master/data/profiles) that are part 
 of the [Verso][VERSO] project.
 
+- [ ] [#30 user provides list of values for profile field][s30]
 - [ ] [#41 Ability to CRUD Forms][S41] 
 
 ### Travis CI 
@@ -387,6 +395,7 @@ of the [Verso][VERSO] project.
 
 ### Sinopia Requirements related to Terraform
 
+- [ ] [#20 SLA for data itself?][S20]
 - [ ] [#82 Replication plan for data][S82]
 - [ ] [#83 Clarify $$ for supports sandbox infrastructure][S83]
 
@@ -405,7 +414,12 @@ of the [Verso][VERSO] project.
     [React testing support](https://git.io/react-testing-library).
 *   [Joi][JOI] Object Schema Validation for Javascript Objects.
 *   [Loopback][LOOPBK] a [node.js][NODE] API Framework, used in LOC's [Verso][VERSO], has 
-    useful connectors for Models and Controllers. 
+    useful connectors for Models and Controllers.
+*   [Mobx][MOBX]
+*   [React][REACT]
+*   [Redux][REDUX]
+*   [Webpack][WEBPCK] 
+*   [Yarn][YRN]
 
 ## Resources
 
@@ -425,7 +439,8 @@ of the [Verso][VERSO] project.
 [GRUNT]: https://gruntjs.com/
 [JEST]: https://jestjs.io/
 [JOI]: https://github.com/hapijs/joi
-[LOOPBK]: https://loopback.io/ 
+[LOOPBK]: https://loopback.io/
+[MOBX]: https://mobx.js.org/ 
 [NODE]: https://nodejs.org/en/
 [NBP]: https://github.com/i0natan/nodebestpractices
 [NPM]: https://www.npmjs.com/
@@ -437,6 +452,8 @@ of the [Verso][VERSO] project.
 [RUBY]: https://www.ruby-lang.org/en/
 [VERSO]: https://github.com/lcnetdev/verso
 [TERRA]: https://www.terraform.io/
+[WEBPCK]: https://webpack.js.org/
+[YRN]: https://yarnpkg.com/en/
 
 [NBP_1.1]: https://github.com/i0natan/nodebestpractices#-11-structure-your-solution-by-components
 [NBP_1.2]: https://github.com/i0natan/nodebestpractices#-12-layer-your-components-keep-express-within-its-boundaries
