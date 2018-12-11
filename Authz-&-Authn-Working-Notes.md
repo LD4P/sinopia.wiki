@@ -13,4 +13,12 @@ Front end requirements:
 - Authenticate then view available pages in front end. Uncertain.
 
 Server requirements:
+
+Concepts:
+
+- New user registers & requests an account
+- User authenticates, selects role, & can see pages
+- User authenticates & performs CRUD against server
+- Admin approves requested users role(s)
+- Admin add a user to role(s)
 - 
