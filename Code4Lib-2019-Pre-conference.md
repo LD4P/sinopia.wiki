@@ -19,3 +19,11 @@ These notes are not prioritized or ordered, rather just a collection of related 
 - More meaningful error and status messages
 - Would like the equivalent of MARC encoding levels for Linked Data; i.e. PCC verse a "minimal" level, or some range, maybe scoped to a group or institution. Also maybe use a new type of metric for linked data to capture the "completeness" of a linked-data metadata for an entity.
 - For ResourceTemplates, change _mandatory_ to three values: required, recommended, and optional
+
+## General Feedback/Questions
+- Will there be best practices doc (for profiles)?
+- The term 'Profile' is confusing…it’s a template right?
+- Question about how we handle Literals
+- What about Transliteration?
+- If QA doesn’t support look up service, can we use VIAF? Can recommend authority to QA, for future work cycle
+- Questions about overwriting another’s profile
