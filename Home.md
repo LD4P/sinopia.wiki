@@ -1,6 +1,6 @@
-Welcome to Sinopia, the LD4P2 Sandbox Environment, Tech Wiki.
+Welcome to the wiki for Sinopia, the LD4P2 Sandbox Environment.
 
-This is primarily a place to store information related to the technical work and logistics for Sinopia, including architecture, development, and work cycles documentation.
+Here you'll find user-focused documentation (i.e., Help!) as well as some information related to the technical work and logistics for Sinopia. Most technical information is here: https://ld4p.github.io/sinopia/
 
 # Sinopia Work Cycle 1 Logistics
 
