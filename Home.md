@@ -25,6 +25,8 @@ Work on Milestone 3 "Profile Opening Night" is in progress. Milestone 3 includes
 
 [Milestone 3 details](https://github.com/LD4P/sinopia/issues/166)
 
+View details of all 5 milestones in the [Technical Project Plan](https://docs.google.com/document/d/1XpiH3OCygbnxEMuzGmpDFpXX_wV9SOAWY5y2ywXGmfg/)
+
 # FAQ
 - **Why does the Profile Editor keep saying "Part of the form are invalid" when I try to export my Profile?** This message means that some required fields are empty, or that the value in a URI field is not in the pattern of a URI. Required fields are indicated with an asterisk (*).
 - **Does the Profile Editor generate JSON compatible with the Linked Data Editor?** Yes.
