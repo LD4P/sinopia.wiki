@@ -13,6 +13,7 @@ Features:
 - Optionally indicate language of entered literal in Linked Data Editor
 
 Known issues that will be fixed in future release:
+- Value entered in literal field is mistakenly duplicated across all literal fields.
 - Viewing default values and be able to change them in the Linked Data Editor is buggy
 - You can specify more than one QA source for a lookup field in the Profile Editor, but in the Linked Data Editor, only one source is searched
 - Property type=Resource, repeatable=true, not yet supported in Linked Data Editor (cannot open the form multiple times, adding data each time, and seeing visual confirmation of each repetition)
