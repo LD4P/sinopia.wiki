@@ -21,7 +21,7 @@ There's a [demonstration Profile](https://github.com/LD4P/sinopia_sample_profile
 # What's Next
 Work on Milestone 3 "Profile Opening Night" is in progress. Milestone 3 includes:
 - User authentication
-- Uploading Profiles to an "available profiles" menu
+- Uploading Profiles to an "available profiles" menu. View [mockups of profile loading workflow](https://invis.io/WDQFD026J9F) showing how a profile owner would add a new profile to Sinopia for use in the Linked Data Editor, and update an existing profile by uploading a new version.
 
 [Milestone 3 details](https://github.com/LD4P/sinopia/issues/166)
 
