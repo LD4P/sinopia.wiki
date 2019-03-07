@@ -3,13 +3,24 @@ Welcome to the Help pages for Sinopia, the LD4P2 Sandbox Environment.
 Here you'll find user-focused documentation (i.e., Help!) as well as some information related to the technical work and logistics for Sinopia. Sinopia architecture documentation is here: https://ld4p.github.io/sinopia/
 
 # Latest Release
-Release 0.2.0 brings us to Milestone 2 (out of 5). Features include:
+Release 0.2.0 brings us to Milestone 2 "Profile Dress Rehearsal". Features include:
+- Create profiles in Profile Editor and load into Linked Data Editor.
+- Specify lookups via Questioning Authority in Profile Editor, and do lookups in the Linked Data Editor.
 
-Full release notes.
+There's a [demonstration Profile](https://github.com/LD4P/sinopia_sample_profiles/blob/master/configuration_demo/SinopiaConfigurationDemo.json) that shows how various Profile configurations will look in the Linked Data Editor. Click the Raw button and download the JSON. Then go to the [Sinopia Linked Data Editor] (http://sinopia.io/editor), click Import Profile, and upload the JSON file.
+
+[Full 0.2.0 release notes](https://github.com/LD4P/sinopia/wiki/Sinopia-version-0.2.0-release-notes)
 
 # What's Next
-...
+Work on Milestone 3 "Profile Opening Night" is in progress. Milestone 3 includes:
+- User authentication
+- Uploading Profiles to an "available profiles" menu
+
+[Milestone 3 details](https://github.com/LD4P/sinopia/issues/166)
 
 # FAQ
-
-# Tips
+- **Why does the Profile Editor keep saying "Part of the form are invalid" when I try to export my Profile?** This message means that some required fields are empty, or that the value in a URI field is not in the pattern of a URI. Required fields are indicated with an asterisk (*).
+- **Does the Profile Editor generate JSON compatible with the Linked Data Editor?** Yes.
+- **I'm getting errors when I try to load my Profile into the Linked Data Editor. Why?** There are a few reasons: (1) Profiles created earlier in the development cycle may not be compatible. (2) Although the Profile Editor includes some validation, it is possible to create a profile that isn't completely compatible with the Linked Data Editor. For example, the Linked Data Editor expects "Author" to be longer than 2 characters, but the Profile Editor doesn't care. (3) You created a profile "by hand" and it doesn't conform to the profile schema. The Linked Data Editor should give you an informative error message if upload fails. Use any of the Help channels if you're having difficulties.
+- **How can you make sure a profile created outside Sinopia will be compatible?** See the [JSON Schema for Profiles](https://ld4p.github.io/sinopia/schemas), version 0.0.9. That page also explains how to use the ajv CLI library for JSON schema validation. You could run that (or a different validator) against your text-editor-created profile.
+- **Where are the LC profiles that are compatible with Sinopia?** In the [Sinopia Sample Profiles repository](https://github.com/LD4P/sinopia_sample_profiles/tree/master/profiles/v0.1.0). Choose a profile, click Raw button, then export, then you should be able to import that JSON file into the Linked Data Editor. After Milestone 3, these Profiles will be available directly in the Linked Data Editor.
