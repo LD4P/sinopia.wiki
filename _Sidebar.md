@@ -1,5 +1,7 @@
 # Help
-
+## Topics
+- [Creating Profiles]()
+- [
 ## Release Notes
 - [0.2.0](https://github.com/LD4P/sinopia/wiki/Sinopia-version-0.2.0-release-notes)
 
