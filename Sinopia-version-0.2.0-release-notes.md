@@ -1,4 +1,4 @@
-Features:
+*Features
 - Load profile into Editor to see the form
 - Enter data into literal field
 - Search for and select values in authoritative sources as specified in Profile
@@ -12,7 +12,10 @@ Features:
 - Enter diacritics and non-Roman script (tested using Mac language keyboards)
 - Optionally indicate language of entered literal in Linked Data Editor
 
-Known issues that will be fixed in future release:
+*Familiar with the LC Profile Editor? Here are the changes made for the Sinopia Profile Editor:*
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/ProfileEditorChanges.png)
+
+*Known issues that will be fixed in future release
 - Value entered in literal field is mistakenly duplicated across all literal fields.
 - Viewing default values and be able to change them in the Linked Data Editor is buggy
 - You can specify more than one QA source for a lookup field in the Profile Editor, but in the Linked Data Editor, only one source is searched
