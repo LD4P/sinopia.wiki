@@ -6,6 +6,7 @@
 - [Finding Data]()
 ## Training
 - [Profile Overview]()
+- [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) *draft*
 ## Release Notes and Sprint Demos
 - [0.2.0](https://github.com/LD4P/sinopia/wiki/Sinopia-version-0.2.0-release-notes)
 - [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
