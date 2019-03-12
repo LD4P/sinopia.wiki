@@ -16,7 +16,8 @@
 *Familiar with the LC Profile Editor? Here are the changes made for the Sinopia Profile Editor:*
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/ProfileEditorChanges.png)
 
-# Known issues (some may be fixed in future releases)
+# Known issues
+*(some may be fixed in future releases)*
 ## Profile Editor
 - Clicking the back button in your browser erases your entries. https://github.com/LD4P/sinopia_profile_editor/issues/158
 - We are not adding or updating the list of available vocabularies for "Select Resource" and "Select Property". Workaround: profile creator can manually enter any class or property URI and label into the necessary fields. https://github.com/LD4P/sinopia_profile_editor/issues/182
