@@ -1,7 +1,5 @@
 Welcome to the Help pages for Sinopia, the LD4P2 Sandbox Environment.
 
-Here you'll find user-focused documentation (i.e., Help!) as well as some information related to the technical work and logistics for Sinopia. Sinopia architecture documentation is here: https://ld4p.github.io/sinopia/
-
 # How to get help
 There are several ways to get help or report an issue. Use the one that works best for you:
 - Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](http://bit.ly/joinld4slack))
