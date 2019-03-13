@@ -5,7 +5,7 @@
 - [Cataloging]()
 - [Finding Data]()
 ## Training
-- [LC Training videos](
+- [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) *in process*
 ## Release Notes and Sprint Demos
 - [0.2.0](https://github.com/LD4P/sinopia/wiki/Sinopia-version-0.2.0-release-notes)
