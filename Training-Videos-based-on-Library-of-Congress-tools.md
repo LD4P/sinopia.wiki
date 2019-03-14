@@ -1,5 +1,5 @@
 Sinopia is an implementation of the [Library of Congress BIBFRAME Editor and Profile Editor](http://www.bibframe.org). The Library of Congress prepared these training videos based on those tools. Most is directly applicable to Sinopia. Further training is in development to cover the aspects of Sinopia that are new or changed.
 
 *The video links will launch in a WebEx player.*
-- [LC BIBFRAME Profile Editor: Overview and Orientation](http://login.icohere.com/PCC?pnum=CVZ64216)
+- [LC BIBFRAME Profile Editor: Overview and Orientation](http://login.icohere.com/PCC?pnum=CVZ64216) (Read a transcript [here](https://docs.google.com/document/d/1d7b2xtAJobHpWLzhmWoWbS1Jj8QK9WKanYYSAtqKyDc/))
 - [LC BIBFRAME Profile Editor: Where to Begin?](http://login.icohere.com/PCC?pnum=YKI64867) (Read a transcript [here](https://docs.google.com/document/d/1Wa8XhnbeO-lUeL-iNm4yofno3VsU0AUVErnBxJrlbns/))
