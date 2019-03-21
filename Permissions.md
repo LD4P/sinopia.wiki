@@ -1,8 +1,9 @@
 # Permissions in Sinopia
 ## Users and Groups
-Sinopia has user accounts and "groups". When you register for a user account, your account will get assigned to one or more "groups" based on your institution or other affiliation (for example, there could be a cross-institutional group working on a particular project). These groups aren't "roles" in the sense of a role granting a particular permission level. Group membership determines which Profiles and Resource Descriptions (sets of statements / records) you have write access to in the Linked Data Editor. Your "group" membership gives you permission to:
-* upload new versions of one of your group's profiles in the Linked Data Editor. (Group ownership of a Profile is determined when the Profile is first uploaded to the Linked Data Editor.)
+Sinopia has user accounts and "groups". When you register for a user account, your account will get assigned to one or more "groups" based on your institution or other affiliation (for example, there could be a cross-institutional group working on a particular project). These groups aren't "roles" in the sense of a role granting a particular permission level. Group membership determines which Profiles and "descriptions" (sets of statements / records) you have write access to in the Linked Data Editor. Your "group" membership gives you permission to:
+* create new descriptions
 * edit existing descriptions created by a member of your group in the Linked Data Editor
+* upload new versions of one of your group's Profiles in the Linked Data Editor. (Group ownership of a Profile is determined when the Profile is first uploaded to the Linked Data Editor.)
 
 ## Who can do what?
 ### Anyone: no account or login required
