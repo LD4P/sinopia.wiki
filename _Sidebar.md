@@ -1,5 +1,6 @@
 # Help
 ## Topics
+- [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 - [Creating Profiles]()
 - [Adding/Updating Profiles]()
 - [Cataloging]()
