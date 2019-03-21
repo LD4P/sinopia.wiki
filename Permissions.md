@@ -8,6 +8,7 @@ Sinopia has user accounts and "groups". When you register for a user account, yo
 ## Who can do what?
 ### Anyone: no account or login required
 #### Profile Editor
+*The Profile Editor never requires a login.*
 * Create profiles and export the profile file to your local filesystem
 * Import a profile from your local filesystem into the Profile Editor and make changes and export the changed file to your local filesystem
 #### Linked Data Editor
