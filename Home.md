@@ -4,7 +4,7 @@ Welcome to the Help pages for Sinopia, the LD4P2 Sandbox Environment.
 There are several ways to get help or report an issue. Use the one that works best for you:
 - Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](http://bit.ly/joinld4slack))
 - To ask your question privately, email sinopia_admin@stanford.edu
-- To report an issue directly to the development team, add an issue on our [Waffle board](https://waffle.io/LD4P/sinopia)
+- To report an issue directly to the development team, add an issue in [github](https://github.com/LD4P/sinopia/issues)
 - For questions related to cataloging, send an email to the [Sinopia catalogers listserv](https://listserv.loc.gov/cgi-bin/wa?A0=PCCTG1)
 
 # Latest Release
