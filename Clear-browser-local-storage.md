@@ -5,4 +5,4 @@
 1. Click on the drop-down hamburger menu to the far right of your screen. Click on the `Web Developer` menu.
 2. Then click on the `Storage Inspector` tool.
 3. Click to expand the `Local Storage` in the left menu option.
-4. If you right-click or ctrl-mouse-click on the url for the PE, there should be an option to `Delete All` that would clear out the Local Storage cache.
+4. Right-click or ctrl-mouse-click on the URL for the Profile Editor (https://profile-editor.sinopia.io/),and select `Delete All`.
