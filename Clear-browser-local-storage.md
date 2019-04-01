@@ -1,4 +1,7 @@
 To clear your browser's local storage and ensure you're seeing the latest version of the Profile Editor
+- [Safari](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage#safari)
+- [Firefox](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage#firefox)
+- [Chrome](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage#chrome)
 ### Safari
 1. Right-click anywhere and choose `Inspect Element`
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/InspectElement.png)
@@ -14,7 +17,6 @@ To clear your browser's local storage and ensure you're seeing the latest versio
 2. In the Search Cookies input field in the upper right, type in `profile` to filter the list to only Profile Editor-related items.
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/Chromesecond-screen-shot.png)
 3. Click on the blue text `Remove All Shown`.
-
 ### Firefox
 1. Click on the drop-down hamburger menu to the far right of your screen.
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/FirefoxMenu.png)
