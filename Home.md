@@ -7,7 +7,9 @@ There are several ways to get help or report an issue. Use the one that works be
 - To report an issue directly to the development team, add an issue in [github](https://github.com/LD4P/sinopia/issues)
 - For questions related to cataloging, send an email to the [Sinopia catalogers listserv](https://listserv.loc.gov/cgi-bin/wa?A0=PCCTG1)
 
-# Latest Release
+# Latest Releases
+[Release 0.2.1 Notes](https://github.com/LD4P/sinopia_editor/releases/tag/v0.2.1)
+
 Release 0.2.0 brings us to Milestone 2 "Profile Dress Rehearsal". Features include:
 - Create profiles in Profile Editor and load into Linked Data Editor.
 - Specify lookups via Questioning Authority in Profile Editor, and do lookups in the Linked Data Editor.
