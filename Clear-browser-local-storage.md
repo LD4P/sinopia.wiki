@@ -1,4 +1,4 @@
-# To clear your browser's local storage and ensure you're seeing the latest version of the Profile Editor:
+## To clear your browser's local storage and ensure you're seeing the latest version of the Profile Editor:
 ### Safari
 ### Chrome
 ### Firefox
