@@ -28,6 +28,7 @@ Work on Milestone 3 "Profile Opening Night" is in progress. Milestone 3 includes
 View details of all 5 milestones in the [Technical Project Plan](https://docs.google.com/document/d/1XpiH3OCygbnxEMuzGmpDFpXX_wV9SOAWY5y2ywXGmfg/)
 
 # FAQ
+- **I requested a Sinopia account; where is my confirmation e-mail?** Check your spam/junk folder.
 - **How can I be sure I'm looking at the latest version of the Profile Editor?** Unfortunately there's no visual indication. If you suspect you are looking at an older version, [clear your browser's local storage].
 - **Why does the Profile Editor keep saying "Part of the form are invalid" when I try to export my Profile?** This message means that your Profile is missing some elements. A Profile has to have at least one Resource Template, and a Resource Template has to have at least one Property Template. There are also individual fields that are required; required fields are indicated with an asterisk (*). And fields that expect a URI require a value that's in the pattern of a URI.
 - **Does the Profile Editor generate JSON compatible with the Linked Data Editor?** Yes.
