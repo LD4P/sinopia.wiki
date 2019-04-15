@@ -6,6 +6,7 @@
 - [Adding/Updating Profiles]()
 - [Cataloging]()
 - [Finding Data]()
+- [Clear browser local storage](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage)
 ## Training
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) *in process*
