@@ -1,4 +1,4 @@
-To clear your browser's local storage and ensure you're seeing the latest version of the Profile Editor
+To clear your browser's local storage and ensure you're seeing the latest version of the Profile Editor (NOTE: you do NOT have to do this clearing procedure for the Linked Data Editor)
 - [Safari](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage#safari)
 - [Firefox](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage#firefox)
 - [Chrome](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage#chrome)
