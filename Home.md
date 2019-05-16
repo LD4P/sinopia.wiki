@@ -27,6 +27,13 @@ Work on Milestone 3 "Profile Opening Night" is in progress. Milestone 3 includes
 
 View details of all 5 milestones in the [Technical Project Plan](https://docs.google.com/document/d/1XpiH3OCygbnxEMuzGmpDFpXX_wV9SOAWY5y2ywXGmfg/)
 
+## User Acceptance Testing
+Planned user acceptance tests: [Sinopia Work Cycle 1 User Acceptance Tests](https://docs.google.com/spreadsheets/d/12BhrybKhFuaQ9-7cFIZTrbvJukox__InOFexQyGCVQY/), in a Google sheet for easy sorting and for printing to use as a manual testing checklist.
+
+Latest demo Profile, useful for learning and testing: [ConfigurationDemoFuller.json](https://github.com/LD4P/sinopia_sample_profiles/blob/master/configuration_demo/ConfigurationDemoFuller.json).
+
+Here's a quick reference to the configurations that are found in that demo [Key to ConfigurationDemoFuller.json](https://docs.google.com/spreadsheets/d/1V0yNUMBV5W4Hv1KU455tq4-APW190hUWuqBbyrZYVls/edit#gid=0)
+
 # FAQ
 - **I requested a Sinopia account; where is my confirmation e-mail?** Check your spam/junk folder.
 - **How can I be sure I'm looking at the latest version of the Profile Editor?** Unfortunately there's no visual indication. If you suspect you are looking at an older version, [clear your browser's local storage].
