@@ -5,7 +5,7 @@ Sinopia is an implementation of the [Library of Congress BIBFRAME Editor and Pro
 - LC BIBFRAME Profile Editor: Overview and Orientation. [Video](http://login.icohere.com/PCC?pnum=CVZ64216) | [Transcript](https://docs.google.com/document/d/1d7b2xtAJobHpWLzhmWoWbS1Jj8QK9WKanYYSAtqKyDc/)
 - LC BIBFRAME Profile Editor: Where to Begin? [Video](http://login.icohere.com/PCC?pnum=YKI64867) | [Transcript](https://docs.google.com/document/d/1Wa8XhnbeO-lUeL-iNm4yofno3VsU0AUVErnBxJrlbns/)
 - LC BIBFRAME Profile Editor: Live Webinar with PCC Cohort Members.
-  - Part 1 2019-03-22. [Video](http://login.icohere.com/PCC?pnum=VNL64964) | Transcript in process
+  - Part 1 2019-03-22. [Video](http://login.icohere.com/PCC?pnum=VNL64964) | [Transcript](https://docs.google.com/document/d/1eOiQ6aZUxwPUfErLTD7IqKtO_oFr5M6qzayXef7Uirc/)
   - Part 2 2019-03-26. [Video](http://login.icohere.com/PCC?pnum=JFK64965) | Transcript in process 
 
 - LC BIBFRAME Editor: Describing Resources: Demonstration [Video](http://login.icohere.com/PCC?pnum=VMX65008) | [Transcript](https://docs.google.com/document/d/1AaVXWT9FoZxPiu3DFfd7bKKAc5Z7LSxtAlE9gIDPjGc/)
