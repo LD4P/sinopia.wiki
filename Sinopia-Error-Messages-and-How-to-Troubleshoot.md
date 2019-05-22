@@ -16,5 +16,5 @@
 ## Profile Editor Error Messages upon Export ##
 
 | Message | To fix|
-|---------|:--------|
+|---------|--------|
 |Parts of the form are invalid!|Make sure your Profile has at least one Resource Template, and that Resource Templates have at least one Property Template. Make sure required fields, marked with an asterisk (*), are filled out. Make sure the values in `Resource URI` and `Property URI` fields follow the pattern http://stanford.edu or http://www.stanford.edu (or same with https)|
