@@ -3,7 +3,6 @@
 ## Profile Editor
 *https://profile-editor.sinopia.io/, all environments unless otherwise indicated*
 - Clicking the back button in your browser erases your entries. ([Issue 158](https://github.com/LD4P/sinopia_profile_editor/issues/158))
-- In development environment, the Sinopia link at upper left points to https://sinopia.io/ instead of to development, and the Linked Data Editor link points to https://sinopia.io/editor instead of to development. ([Issue 210](https://github.com/LD4P/sinopia_profile_editor/issues/210))
 - We are not adding or updating the list of available vocabularies for "Select Resource" and "Select Property". Workaround: profile creator can manually enter any class or property URI and label into the necessary fields. ([Issue 182](https://github.com/LD4P/sinopia_profile_editor/issues/182))
 - The list of available lookups in "Add Value / URI" dropdown does not update automatically when a new authority is available to Sinopia. ([Issue 162](https://github.com/LD4P/sinopia/issues/162)) To request new lookups and have them added to the menu once active, follow the [Authority Support Plan](https://github.com/LD4P/qa_server/wiki/Authority-Support-Plan#active-authorities)
 
