@@ -8,7 +8,9 @@
 
 ## Linked Data Editor ##
 *Based on development environment; production is at an earlier version. https://development.sinopia.io*
-- List of available resource templates is not refreshing in an existing session when a resource template is uploaded in another browser session. ([Issue 524](https://github.com/LD4P/sinopia_editor/issues/524))
+- browser refresh is required to see new Resource Templates that have been uploaded by another user (or in another session) after you started your session (NOTE: this is not an issue to be fixed; this is the expected behavior given the architecture of the application)
+- newly uploaded Resource Templates do not appear in a logical place in the list of available Resource Templates
+- *revised* Resource Templates do not show up in other sessions when uploaded. ([Issue 545](https://github.com/LD4P/sinopia_editor/issues/545))
 - Warning and confirmation messages related to resource template uploading are not being cleared properly. ([Issue 534](https://github.com/LD4P/sinopia_editor/issues/534))
 - "Guiding statement for use of this property" is not showing up as expected as a mouseover tooltip ([Issue 521](https://github.com/LD4P/sinopia_editor/issues/521))
 - Unable to see Linked Data Editor without logging in. Desired behavior is to be forced to log in only when doing actions that require login (importing resource templates, saving data). ([Issue 495](https://github.com/LD4P/sinopia_editor/issues/495))
