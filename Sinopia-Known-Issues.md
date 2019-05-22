@@ -5,9 +5,8 @@
 - Clicking the back button in your browser erases your entries. ([Issue 158](https://github.com/LD4P/sinopia_profile_editor/issues/158))
 - We are not adding or updating the list of available vocabularies for "Select Resource" and "Select Property". Workaround: profile creator can manually enter any class or property URI and label into the necessary fields. ([Issue 182](https://github.com/LD4P/sinopia_profile_editor/issues/182))
 - The list of available lookups in "Add Value / URI" dropdown does not update automatically when a new authority is available to Sinopia. ([Issue 162](https://github.com/LD4P/sinopia/issues/162)) To request new lookups and have them added to the menu once active, follow the [Authority Support Plan](https://github.com/LD4P/qa_server/wiki/Authority-Support-Plan#active-authorities)
-
 ## Linked Data Editor ##
-*Based on development environment; production is at an earlier version. https://development.sinopia.io*
+*Based on development environment unless otherwise noted; production is at an earlier version. https://development.sinopia.io*
 - browser refresh is required to see *new* Resource Templates that have been uploaded by another user (or in another session) after you started your session (NOTE: this is not an issue to be fixed; this is the expected behavior given the architecture of the application)
 - when a *revised* Resource Template is uploaded, the revised version does not show up in other existing browser sessions. WORKAROUND: hard refresh your browser (hold down shift key and click the refresh icon in your browser) to see the latest list of available templates. ([Issue 545](https://github.com/LD4P/sinopia_editor/issues/545))
 - newly uploaded Resource Templates do not appear in a logical place in the list of available Resource Templates
