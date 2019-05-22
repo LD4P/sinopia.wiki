@@ -10,6 +10,11 @@
 |ERROR - CANNOT USE PROFILE/RESOURCE TEMPLATE: problem validating template: Error: [ { keyword: 'minLength', dataPath: '.Profile.resourceTemplates[0].resourceLabel', schemaPath: '#/properties/resourceLabel/minLength', params: { limit: 3 }, message: 'should NOT be shorter than 3 characters', schema: 3, parentSchema: { type: 'string', title: 'Resource Label', description: 'Preferred, human readable label associated with the resource template.', minLength: 3, example: [Object] }, data: 'as' } ]|Make sure your `Resource Label` is longer than 2 characters|
 |ERROR - CANNOT USE PROFILE/RESOURCE TEMPLATE: problem validating template: Error: [ { keyword: 'minLength', dataPath: '.Profile.resourceTemplates[0].author', schemaPath: '#/properties/author/minLength', params: { limit: 2 }, message: 'should NOT be shorter than 2 characters', schema: 2, parentSchema: { type: 'string', title: 'Author', description: 'Contact information associated with the resource template.', minLength: 2, example: [Object] }, data: 'm' } ]|Make sure your `Resource Template Author` is longer than 2 characters|
 |ERROR - CANNOT USE PROFILE/RESOURCE TEMPLATE: problem validating template: Error: [ { keyword: 'minLength', dataPath: '.Profile.resourceTemplates[0].propertyTemplates[0].propertyLabel', schemaPath: '#/properties/propertyLabel/minLength', params: { limit: 3 }, message: 'should NOT be shorter than 3 characters', schema: 3, parentSchema: { type: 'string', title: 'Property Label', description: 'Preferred, human readable label associated with the property.', minLength: 3, example: [Object] }, data: 'aa' } ]|Make sure your `Property Label` is longer than 2 characters|
+
+*if your Profile does not declare a schema*
+
+| Message | To fix|
+|---|---|
 |No schema url found in template. Using https://ld4p.github.io/sinopia/schemas/0.0.2/profile.json|This is not an error, just an informational message letting you know that your Profile did not specify a schema, so the Linked Data Editor is using Schema 0.0.2|
 
 
