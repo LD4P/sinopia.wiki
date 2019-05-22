@@ -1,5 +1,5 @@
 - **I requested a Sinopia account; where is my confirmation e-mail?** Check your spam/junk folder.
-- **How can I be sure I'm looking at the latest version of the Profile Editor?** Unfortunately there's no visual indication. If you suspect you are looking at an older version, [clear your browser's local storage].
+- **How can I be sure I'm looking at the latest version of the Profile Editor?** Unfortunately there's no visual indication. If you suspect you are looking at an older version, [clear your browser's local storage](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage).
 - **Why does the Profile Editor keep saying "Part of the form are invalid" when I try to export my Profile?** This message means that your Profile is missing some elements. A Profile has to have at least one Resource Template, and a Resource Template has to have at least one Property Template. There are also individual fields that are required; required fields are indicated with an asterisk (*). And fields that expect a URI require a value that's in the pattern of a URI.
 - **Does the Profile Editor generate JSON compatible with the Linked Data Editor?** Yes.
 - **I'm getting errors when I try to load my Profile into the Linked Data Editor. Why? There are a few reasons:**
