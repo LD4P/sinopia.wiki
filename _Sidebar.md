@@ -1,5 +1,6 @@
 # Help Topics
 - [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
+- [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
 - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 - [Creating an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
 - [Creating Profiles]()
