@@ -10,4 +10,4 @@ Sinopia is an implementation of the [Library of Congress BIBFRAME Editor and Pro
 
 - LC BIBFRAME Editor: Describing Resources: Demonstration [Video](http://login.icohere.com/PCC?pnum=VMX65008) | [Transcript](https://docs.google.com/document/d/1AaVXWT9FoZxPiu3DFfd7bKKAc5Z7LSxtAlE9gIDPjGc/)
 - Linked Data and the Semantic Web: Overview for PCC Cohort Institutions [Video](http://login.icohere.com/PCC?pnum=ANP65425) | [Transcript](https://docs.google.com/document/d/1fhcmGRCy4FaH86ZaOAXZbL1uvHLHmR0i6NA15vCM0Bs/)
-  - Q&A follow-on | Video and Transcript forthcoming
+- Final webinar: Q&A [Video](http://login.icohere.com/PCC?pnum=CTZ65607) | [Transcript](https://docs.google.com/document/d/1RBaihuXkO43ny63wfLOt1iOTTGBlbNp8hRJrfXE6J4E/)
