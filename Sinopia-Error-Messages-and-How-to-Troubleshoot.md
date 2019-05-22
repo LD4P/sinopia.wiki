@@ -1,4 +1,3 @@
-# Linked Data Editor Error Messages
 ## Troubleshooting Resource Template Upload Error Messages #
 *The following apply Profiles that use Profile Schema version 0.0.9 (i.e., Profiles produced with the Sinopia Profile Editor)*
 
