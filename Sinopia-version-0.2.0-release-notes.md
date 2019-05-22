@@ -16,17 +16,3 @@
 *Familiar with the LC Profile Editor? Here are the changes made for the Sinopia Profile Editor:*
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/ProfileEditorChanges.png)
 
-# Known issues
-*(some may be fixed in future releases)*
-## Profile Editor
-- Clicking the back button in your browser erases your entries. https://github.com/LD4P/sinopia_profile_editor/issues/158
-- We are not adding or updating the list of available vocabularies for "Select Resource" and "Select Property". Workaround: profile creator can manually enter any class or property URI and label into the necessary fields. https://github.com/LD4P/sinopia_profile_editor/issues/182
-- The list of available lookups in "Add Value / URI" dropdown does not update automatically when a new authority is available in QA. To have new authorities from QA added to the dropdown menu, open an issue. https://github.com/LD4P/sinopia/issues/162
-## Linked Data Editor
-- Value entered in literal field is mistakenly duplicated across all literal fields. https://github.com/LD4P/sinopia_editor/issues/391
-- Viewing default values and being able to change them in the Linked Data Editor is buggy. https://github.com/LD4P/sinopia_editor/issues/390
-- You can specify more than one QA source for a lookup field in the Profile Editor, but in the Linked Data Editor, only one source is searched. https://github.com/LD4P/sinopia_editor/issues/348
-- Property type=Resource, repeatable=true, not yet supported in Linked Data Editor (cannot open the form multiple times, adding data each time, and seeing visual confirmation of each repetition)
-- Property type=Resource, repeatable=false does not give visual indication that Resource is not repeatable
-- Linked Data Editor does not warn user if required fields are empty
-- Preview RDF button exists but is not fully operational
