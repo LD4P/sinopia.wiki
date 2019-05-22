@@ -1,4 +1,4 @@
-# Help Topics
+# [Help Topics](https://github.com/LD4P/sinopia/wiki) 
 - [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Sinopia-Error-Messages-and-How-to-Troubleshoot)
 - [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
