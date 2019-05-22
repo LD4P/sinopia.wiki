@@ -1,4 +1,4 @@
-## Troubleshooting Resource Template Upload Error Messages #
+## Linked Data Editor Error Messages upon Resource Template Import #
 *The following apply Profiles that use Profile Schema version 0.0.9 (i.e., Profiles produced with the Sinopia Profile Editor)*
 
 | Message | To fix|
@@ -13,8 +13,7 @@
 |No schema url found in template. Using https://ld4p.github.io/sinopia/schemas/0.0.2/profile.json|This is not an error, just an informational message letting you know that your Profile did not specify a schema, so the Linked Data Editor is using Schema 0.0.2|
 
 
-## Troubleshooting Profile Editor Error Messages ##
-*when trying to Export a Profile*
+## Profile Editor Error Messages upon Export ##
 
 | Message | To fix|
 |---------|:--------|
