@@ -1,5 +1,4 @@
-# Known issues as of 5/21/19
-*(the project board is [here](https://github.com/orgs/LD4P/projects/3))*
+*last updated 5/22/19; the project board is [here](https://github.com/orgs/LD4P/projects/3)*
 ## Profile Editor
 *https://profile-editor.sinopia.io/, all environments unless otherwise indicated*
 - Clicking the back button in your browser erases your entries. ([Issue 158](https://github.com/LD4P/sinopia_profile_editor/issues/158))
