@@ -1,4 +1,5 @@
-# Permissions in Sinopia
+# Permissions in Sinopia 
+*_Note: Some of this description reflects plans for Sinopia but not the current state._
 ## Users and Groups
 Sinopia has user accounts and "groups". When you register for a user account, your account will get assigned to one or more "groups" based on your institution or other affiliation (for example, there could be a cross-institutional group working on a particular project). These groups aren't "roles" in the sense of a role granting a particular permission level. Group membership determines which Profiles and "descriptions" (sets of statements / records) you have write access to in the Linked Data Editor. Your "group" membership gives you permission to:
 * create new descriptions
