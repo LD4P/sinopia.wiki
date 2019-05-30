@@ -6,4 +6,4 @@ There are several ways to get help or report an issue. Use the one that works be
 - To ask your question privately, email sinopia_admin@stanford.edu
 - To report an issue directly to the development team, add an issue in [github](https://github.com/LD4P/sinopia/issues)
 - For questions related to cataloging, send an email to the [Sinopia catalogers listserv](https://listserv.loc.gov/cgi-bin/wa?A0=PCCTG1)
-
+- For help related specifically to lookups in Sinopia, see also [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
