@@ -3,9 +3,9 @@
 - [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Sinopia-Error-Messages-and-How-to-Troubleshoot)
 - [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
-- [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 # How To
 - [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
+    - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 - [Create and Manage Profiles](https://github.com/LD4P/sinopia/wiki/Creating-Profiles)
     - [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) *in process*
     - [Manage Profiles in Github](https://github.com/LD4P/sinopia/wiki/GitHub-Basics-for-LD4P)
