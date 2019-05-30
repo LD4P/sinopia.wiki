@@ -1,15 +1,8 @@
-# Latest Release
-[Release 0.2.1 Notes](https://github.com/LD4P/sinopia_editor/releases/tag/v0.2.1)
-
-Release 0.2.0 brings us to Milestone 2 "Profile Dress Rehearsal". Features include:
+### Release 0.3.0 (30-May-2019)
 
 # What's Next
-Work on Milestone 3 "Profile Opening Night" is in progress. Milestone 3 includes:
-- User authentication
-- Uploading Profiles to an "available profiles" menu. View [mockups of profile loading workflow](https://invis.io/WDQFD026J9F) showing how a profile owner would add a new profile to Sinopia for use in the Linked Data Editor, and update an existing profile by uploading a new version.
-
-[Milestone 3 details](https://github.com/LD4P/sinopia/issues/166)
+Work on Milestone 4 "Production of Original Data" is in progress.
+[Milestone 4 details](https://github.com/LD4P/sinopia/issues/167)
 
 View details of all 5 milestones in the [Technical Project Plan](https://docs.google.com/document/d/1XpiH3OCygbnxEMuzGmpDFpXX_wV9SOAWY5y2ywXGmfg/)
-
 
