@@ -5,7 +5,7 @@
 - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 - [Creating an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
 - [GitHub basics for LD4P](https://github.com/LD4P/sinopia/wiki/GitHub-Basics-for-LD4P)
-- [Creating Profiles]()
+- [Creating Profiles](https://github.com/LD4P/sinopia/wiki/Creating-Profiles)
 - [Adding/Updating Profiles]()
 - [Cataloging]()
 - [Finding Data]()
