@@ -1,4 +1,4 @@
-Features of Release 0.2.0
+###Release 0.2.0
 - Load profile into Editor to see the form
 - Enter data into literal field
 - Search for and select values in authoritative sources as specified in Profile
