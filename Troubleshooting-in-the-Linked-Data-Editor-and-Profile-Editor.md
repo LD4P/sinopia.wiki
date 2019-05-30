@@ -1,3 +1,5 @@
+## See also [QA Troubleshooting](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia#doing-your-own-qa-troubleshooting)
+
 ## Linked Data Editor Error Messages upon Resource Template Import #
 *The following apply Profiles that use Profile Schema version 0.0.9 (i.e., Profiles produced with the Sinopia Profile Editor)*
 
