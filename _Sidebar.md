@@ -3,7 +3,6 @@
 - [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Sinopia-Error-Messages-and-How-to-Troubleshoot)
 - [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
-- [Lookups in Sinopia]
 - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 # How To
 - [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
