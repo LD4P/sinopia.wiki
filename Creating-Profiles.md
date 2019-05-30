@@ -1,0 +1,1 @@
+General orientation for the Sinopia Profile Editor and basics in creating profiles from Scratch.
