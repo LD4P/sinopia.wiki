@@ -1,5 +1,4 @@
 # Features
-*scroll to [known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-version-0.2.0-release-notes#known-issues)*
 - Load profile into Editor to see the form
 - Enter data into literal field
 - Search for and select values in authoritative sources as specified in Profile
