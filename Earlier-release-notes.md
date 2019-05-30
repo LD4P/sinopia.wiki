@@ -1,4 +1,8 @@
-###Release 0.2.0
+### Release 0.2.1
+- Resource Template tab validates and loads Resource Templates into Editor Tab
+- Cognito Authenication for Import Resource Template
+- Editor UI updated to use blocks and outlines
+### Release 0.2.0
 - Load profile into Editor to see the form
 - Enter data into literal field
 - Search for and select values in authoritative sources as specified in Profile
@@ -11,4 +15,3 @@
 - Use tab key to advance through fields (in addition to mousing)
 - Enter diacritics and non-Roman script (tested using Mac language keyboards)
 - Optionally indicate language of entered literal in Linked Data Editor
-
