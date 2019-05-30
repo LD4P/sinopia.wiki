@@ -21,7 +21,7 @@
 - [For LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
 # Release Notes and Sprint Demos
 - [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next,-Release-Notes)
-- [0.2.0](https://github.com/LD4P/sinopia/wiki/Sinopia-version-0.2.0-release-notes)
+- [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
 - [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
 # Timeline
 - [Milestones](https://docs.google.com/document/d/1XpiH3OCygbnxEMuzGmpDFpXX_wV9SOAWY5y2ywXGmfg/)
