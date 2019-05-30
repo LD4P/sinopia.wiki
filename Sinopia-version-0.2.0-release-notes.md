@@ -1,4 +1,4 @@
-# Features
+Features of Release 0.2.0
 - Load profile into Editor to see the form
 - Enter data into literal field
 - Search for and select values in authoritative sources as specified in Profile
@@ -11,7 +11,4 @@
 - Use tab key to advance through fields (in addition to mousing)
 - Enter diacritics and non-Roman script (tested using Mac language keyboards)
 - Optionally indicate language of entered literal in Linked Data Editor
-
-*Familiar with the LC Profile Editor? Here are the changes made for the Sinopia Profile Editor:*
-![](https://github.com/LD4P/sinopia/blob/master/assets/img/ProfileEditorChanges.png)
 
