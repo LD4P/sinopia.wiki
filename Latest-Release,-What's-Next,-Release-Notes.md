@@ -21,6 +21,7 @@ __Achieves milestone 3: User Login and “Profile Opening Night”__
     - repeatable (true or false)
     - tooltips (hyperlink or text)
     - default values for literals and lookups
+    - mandatory (true or false; if true, field marked with asterisk)
 
 ### Casalini/Share-VDE data
 - Profile creator can specify a Share-VDE dataset as option for lookup in Profile Editor
