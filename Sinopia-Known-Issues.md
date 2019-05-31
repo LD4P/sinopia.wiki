@@ -17,4 +17,6 @@
 - Clicking the back button in your browser erases your entries. ([Issue 158](https://github.com/LD4P/sinopia_profile_editor/issues/158))
 - We are not adding or updating the list of available vocabularies for "Select Resource" and "Select Property". Workaround: profile creator can manually enter any class or property URI and label into the necessary fields. ([Issue 182](https://github.com/LD4P/sinopia_profile_editor/issues/182))
 - The list of available lookups in "Add Value / URI" dropdown does not update automatically when a new authority is available to Sinopia. ([Issue 162](https://github.com/LD4P/sinopia/issues/162))
-- Not all Share-VDE datasets are available as lookups 
+- Not all Share-VDE datasets are available as lookups (Cornell, Stanford, UCSD currently available)
+- While it's possible to add a default value and/or default URI in a property template with type = resource, Sinopia ignores those, as a single default value for a nested Resource Template does not make sense.
+- While it's possible to mark a property template of type = resource as mandatory, this is not currently enforced.
