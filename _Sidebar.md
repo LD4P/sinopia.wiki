@@ -1,7 +1,7 @@
 # Help Topics
 - [How to Get Help](How-to-Get-Help)
 - [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
-- [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Sinopia-Error-Messages-and-How-to-Troubleshoot)
+- [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 - [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
 # How To
 - [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
