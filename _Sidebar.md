@@ -1,5 +1,5 @@
 # Help Topics
-- [How to Get Help](How-to-Get-Help)
+- [How to Get Help](https://github.com/LD4P/sinopia/wiki)
 - [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 - [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
