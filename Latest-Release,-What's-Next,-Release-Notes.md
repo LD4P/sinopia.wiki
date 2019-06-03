@@ -26,3 +26,6 @@ __Achieves milestone 3: User Login and “Profile Opening Night”__
 ### Casalini/Share-VDE data
 - Profile creator can specify a Share-VDE dataset as option for lookup in Profile Editor
 - In Linked Data Editor, user can search for and select entities/values from Share-VDE data, as specified in profile
+
+# What's Next?
+Milestone 4 (https://github.com/LD4P/sinopia/issues/167)
