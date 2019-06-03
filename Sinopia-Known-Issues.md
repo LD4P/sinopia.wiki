@@ -1,4 +1,4 @@
-*last updated 6/3/19; the project board is [here](https://github.com/orgs/LD4P/projects/3)*
+*last updated 6/3/19; the Sinopia project board is [here](https://github.com/orgs/LD4P/projects/3), see also [QA current issues](https://github.com/LD4P/qa_server/projects/1*)
 
 ## Linked Data Editor ##
 - Repeatable = false not enforced for type = lookup ([Issue 609](https://github.com/LD4P/sinopia_editor/issues/609)
