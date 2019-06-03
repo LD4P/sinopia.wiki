@@ -1,6 +1,7 @@
 *last updated 6/3/19; the project board is [here](https://github.com/orgs/LD4P/projects/3)*
 
 ## Linked Data Editor ##
+- Repeatable = false not enforced for type = lookup ([Issue 609](https://github.com/LD4P/sinopia_editor/issues/609)
 - Trying to click on certain nested Resource Templates or fields results in a blank screen. ([Issue 602](https://github.com/LD4P/sinopia_editor/issues/602))
 - Browser refresh is required to see *new* Resource Templates that have been uploaded by another user (or in another session) after you started your session (NOTE: this is not an issue to be fixed; this is the expected behavior given the architecture of the application)
 - When a *revised* Resource Template is uploaded, the revised version does not show up in other existing browser sessions, even after a browser refresh. WORKAROUND: **hard** refresh your browser (hold down shift key and click the refresh icon in your browser) to see the latest list of available templates. ([Issue 545](https://github.com/LD4P/sinopia_editor/issues/545))
