@@ -8,4 +8,5 @@ For example:
 
 `curl https://trellis.stage.sinopia.io/repository/ld4p/Sinopia:RT:Demo:SampleResourceFuller -o exported.json`
 
+Note: You're retrieving the JSON for a Resource Template, not a Profile. So you won't be able to open the retrieved JSON file in the Profile Editor.
 Notice that you need to use the correct environment in the trellis URL:  `trellis.stage.sinopia.io` or `trellis.sinopia.io` depending on which environment you want to retrieve the resource template from.
