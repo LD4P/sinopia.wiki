@@ -2,7 +2,7 @@ Sometimes you may want to look at the JSON of a Resource Template that's already
 
 But there's a way to "grab" it from Sinopia. Open a terminal window and issue this command:
 
-`curl https://trellis.stage.sinopia.io/repository/ld4p/sinopia:{ID of resource template} -o {name of file to save the JSON to}`
+`curl https://trellis.stage.sinopia.io/repository/ld4p/{ID of resource template} -o {name of file to save the JSON to}`
 
 For example:
 
