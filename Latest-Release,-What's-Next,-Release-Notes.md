@@ -1,31 +1,16 @@
-# Release 0.3.0 (30-May-2019)
-__Achieves milestone 3: User Login and “Profile Opening Night”__
+# Latest Release 0.3.3 (20-June-2019)
+_feature list includes 0.3.1 and 0.3.2 point release features_
 
-### User log in
-- User can create new account
-- User can retrieve forgotten password or reset password
-- Only logged-in users are allowed to access the Linked Data Editor
-- User is prompted to log in if trying to access the Linked Data Editor
+__Achieves first part of milestone 4: Creating, previewing and saving RDF__
+- RDF is generated from resource template + cataloger description
+- User can preview RDF while cataloging
+- User can save resource descriptions
+- User can choose which group to save resource descriptions to
+- When saving, user is prompted to fill in required fields
+- Sinopia mints a URI for the resource when user saves description
+- Fixed bugs resulting in blank screen
 
-### Adding and Updating Profiles
-- Logged-in user can upload new profile to a list of "available resource templates" that others can then use to catalog
-- Logged-in user can overwrite existing resource templates with new version of same
-- User is asked to confirm overwrite when trying to upload resource templates that already exist
-
-### Cataloging with Profiles
-- User can choose a resource template from a list of available resource templates, open the "form", and try entering data.
-- All types of "fields" and field options are working:
-    - type = literal
-    - type = lookup
-    - type = resource
-    - repeatable (true or false)
-    - tooltips (hyperlink or text)
-    - default values for literals and lookups
-    - mandatory (true or false; if true, field marked with asterisk)
-
-### Casalini/Share-VDE data
-- Profile creator can specify a Share-VDE dataset as option for lookup in Profile Editor
-- In Linked Data Editor, user can search for and select entities/values from Share-VDE data, as specified in profile
+_Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
 
 # What's Next?
-Milestone 4 (https://github.com/LD4P/sinopia/issues/167)
+Milestone 4 (https://github.com/LD4P/sinopia/issues/167) remaining features: finding data created in Sinopia, referring to resources created in Sinopia, editing existing data in Sinopia
