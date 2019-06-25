@@ -23,7 +23,7 @@
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [For LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
 # Release Notes and Sprint Demos
-- [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next,-Release-Notes)
+- [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next)
 - [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
 - [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
 # Timeline
