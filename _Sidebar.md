@@ -21,6 +21,7 @@
 
 # Training
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
+- [Sinopia training plan](https://docs.google.com/document/d/16eHBKFZ8p_uMoPfFlhZlHpNvVRddDCs3Y0zhS8-zzEA/)
 - [For LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
 # Release Notes and Sprint Demos
 - [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next)
