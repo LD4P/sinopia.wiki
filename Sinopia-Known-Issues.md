@@ -14,8 +14,9 @@
 ## Linked Data Editor: Obscure ##
 - If you set up a Resource Template with multiple Property Templates that use the same Property URI, then a value entered in one literal field will be duplicated across all literal fields using the same Property URI. At first look, this is unexpected behavior; however it is correct behavior so there is no issue. (Have not tested with type = lookup)
 
-## Profile Editor
-*https://profile-editor.sinopia.io/*
+## Profile Editor ##
+*last updated 7/12/19*
+- Using Firefox Extended Support Release browser, the menu to choose a vocabulary from "Select/Change Resource" and "Select/Change Property" buttons is blank ([Issue 229](https://github.com/LD4P/sinopia_profile_editor/issues/229))
 - Clicking the back button in your browser erases your entries. ([Issue 158](https://github.com/LD4P/sinopia_profile_editor/issues/158))
 - We are not adding or updating the list of available vocabularies for "Select Resource" and "Select Property". Workaround: profile creator can manually enter any class or property URI and label into the necessary fields. ([Issue 182](https://github.com/LD4P/sinopia_profile_editor/issues/182))
 - The list of available lookups in "Add Value / URI" dropdown does not update automatically when a new authority is available to Sinopia. ([Issue 162](https://github.com/LD4P/sinopia/issues/162))
