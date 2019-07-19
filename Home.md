@@ -4,6 +4,6 @@ Welcome to the Help pages for Sinopia, the LD4P2 Sandbox Environment.
 There are several ways to get help or report an issue. Use the one that works best for you:
 - Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](http://bit.ly/joinld4slack))
 - To ask your question privately, email sinopia_admin@stanford.edu
-- To report an issue directly to the development team, add an issue in [github](https://github.com/LD4P/sinopia/issues)
+- To report an issue directly to the development team, fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=)
 - For questions related to cataloging, send an email to the [Sinopia catalogers listserv](https://listserv.loc.gov/cgi-bin/wa?A0=PCCTG1)
 - For help related specifically to lookups in Sinopia, see also [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
