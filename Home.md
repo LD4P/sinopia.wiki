@@ -5,5 +5,6 @@ There are several ways to get help or report an issue. Use the one that works be
 - Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](http://bit.ly/joinld4slack))
 - To ask your question privately, email sinopia_admin@stanford.edu
 - To report an issue directly to the development team, fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=)
+- To request a new feature, fill out a [feature request](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=)
 - For questions related to cataloging, send an email to the [Sinopia catalogers listserv](https://listserv.loc.gov/cgi-bin/wa?A0=PCCTG1)
 - For help related specifically to lookups in Sinopia, see also [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
