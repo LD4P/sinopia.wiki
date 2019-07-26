@@ -5,7 +5,7 @@
 - When a *revised* Resource Template is uploaded, the revised version does not show up in other existing browser sessions, even after a browser refresh. WORKAROUND: **hard** refresh your browser (hold down shift key and click the refresh icon in your browser) to see the latest list of available templates. ([Issue 545](https://github.com/LD4P/sinopia_editor/issues/545))
 - All Linked Data Editor actions require login. The desired behavior is to be forced to log in only when doing actions that require login (importing resource templates, saving data). ([Issue 495](https://github.com/LD4P/sinopia_editor/issues/495))
 - Sign out button doesn't always sign you out. ([Issue 556](https://github.com/LD4P/sinopia_editor/issues/556))
-
+- If you type a value in a literal field and don't hit Enter (and the field is not required), when you hit Save, it will appear that your value was saved, but it won't be. ([Issue 1072](https://github.com/LD4P/sinopia_editor/issues/1072))
 ## Profile Editor ##
 *last updated 7/26/19*
 - Using Firefox Extended Support Release browser, the menu to choose a vocabulary from "Select/Change Resource" and "Select/Change Property" buttons is blank ([Issue 229](https://github.com/LD4P/sinopia_profile_editor/issues/229))
