@@ -18,6 +18,7 @@
 - [Find Data]
 - [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) *_goes to page outside this help site_
 - [Clear browser local storage](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage)
+- [Turn a Resource Template into an importable Profile](https://github.com/LD4P/sinopia/wiki/How-to-turn-a-Resource-Template-into-an-importable-Profile)
 
 # Training
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
