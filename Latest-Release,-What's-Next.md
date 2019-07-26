@@ -1,4 +1,4 @@
-# Latest Release 0.3.8 (expected 26-July-2019)
+# Latest Release 0.3.8 (expected week of 29-July 2019)
 _feature list includes 0.3.3 through 0.3.7 point release features_
 
 ## Importing and Selecting Resource Templates
