@@ -6,7 +6,7 @@ _feature list includes 0.3.3 through 0.3.6 point release features_
 - List is sortable by Template Name, ID, or Author
 - List is sorted by default by Template Name, and newly added Templates are automatically sorted
 - Column text wraps
-- Resource Template JSON is downloadable (Note: You're downloading JSON for a Resource Template, not a Profile, so you can't load that same JSON back in to the Editor or the Profile Editor, both of which require Profiles)
+- Resource Template JSON is downloadable (Note: You're downloading JSON for a Resource Template, not a Profile, so you can't load that same JSON back in to the Editor or the Profile Editor, both of which require Profiles. If you need to load a Resource Template you can try [https://github.com/LD4P/sinopia/wiki/How-to-turn-a-Resource-Template-into-an-importable-Profile](https://github.com/LD4P/sinopia/wiki/How-to-turn-a-Resource-Template-into-an-importable-Profile))
 - When you load a revised version of an existing Resource Template, changes to Template Name, Author or Remark are reflected immediately in the list
 
 ## Cataloging
