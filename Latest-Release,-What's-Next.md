@@ -1,5 +1,5 @@
-# Latest Release 0.3.7 (26-July-2019)
-_feature list includes 0.3.3 through 0.3.6 point release features_
+# Latest Release 0.3.8 (expected 26-July-2019)
+_feature list includes 0.3.3 through 0.3.7 point release features_
 
 ## Importing and Selecting Resource Templates
 - Author and Remark shown for each Resource Template in the list
