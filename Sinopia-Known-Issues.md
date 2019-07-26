@@ -1,4 +1,4 @@
-*last updated 7/26/19; the Sinopia project board is [here](https://github.com/orgs/LD4P/projects/3), see also [QA current issues](https://github.com/LD4P/qa_server/projects/1*)
+*last updated 7/26/19; the Sinopia project board for Work Cycle 1 (through Milestone 4) is [here](https://github.com/orgs/LD4P/projects/3), see also [QA current issues](https://github.com/LD4P/qa_server/projects/1*)
 
 ## Linked Data Editor ##
 - Browser refresh is required to see *new* Resource Templates that have been uploaded by another user (or in another session) after you started your session (NOTE: this is not an issue to be fixed; this is the expected behavior given the architecture of the application)
