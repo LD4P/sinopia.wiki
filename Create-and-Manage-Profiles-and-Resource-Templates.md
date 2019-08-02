@@ -13,7 +13,7 @@
 ### GitHub
 * [Creating (sub)directories in GitHub](https://docs.google.com/presentation/d/1xTA-DU1yK-v7wVVEDODP1wkze9_qTv0V-AiV8cSRvcQ/edit?usp=sharing)
 * [Uploading a New Profile to GitHub](https://docs.google.com/presentation/d/1bbtzNPJVyEdWdqqfs94e5088yWSMJ9q6esCo5zSy64c/edit?usp=sharing)
-* Uploading an Existing Profile to the Profile Editor from GitHub or your Desktop for Editing/Deriving
+
 ### Atom
 * [Edit Profiles with Atom](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/edit?usp=sharing)
 
