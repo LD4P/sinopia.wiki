@@ -10,7 +10,6 @@
     - [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) *in process*
     - [Manage Profiles in Github](https://github.com/LD4P/sinopia/wiki/GitHub-Basics-for-LD4P)
     - [Edit Profiles with ATOM](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/)
-    - [Add and Update Profiles]
     - [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
 - [Catalog]
 - [Find Data]
