@@ -8,7 +8,6 @@
     - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
 - [Create and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/Create-and-Manage-Profiles-and-Resource-Templates)
     - [Sample prep spreadsheet for Profile/Resource Template creation](https://docs.google.com/spreadsheets/d/1HPNvW_oVCr9GextmWNOCBeC2HwViF4x5azQuDWGx4wU/edit?usp=sharing)
-    - [Orientation to Profile Editor & Create a Profile from Scratch](https://github.com/LD4P/sinopia/wiki/Creating-Profiles)
     - [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) *in process*
     - [Manage Profiles in Github](https://github.com/LD4P/sinopia/wiki/GitHub-Basics-for-LD4P)
     - [Edit Profiles with ATOM](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/)
