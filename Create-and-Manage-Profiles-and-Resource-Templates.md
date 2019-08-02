@@ -4,7 +4,7 @@
 * [Create a Profile from Scratch](https://docs.google.com/presentation/d/1fIuNyck-cNyg5oMBLvbw2ogscgMumCaJsPUReTMeuGc/edit?usp=sharing)
 * Upload an Existing Profile from GitHub or the Sinopia Linked Data Editor into the Profile Editor
 * Create a New Profile from an Existing Profile
-* Adding, Removing & Editing Resource & Property Templates
+* [Adding, Removing & Editing Resource & Property Templates](https://docs.google.com/presentation/d/1fil9IhCLRy2nF8TUegArFpNIPt0fzrFzdKt47lVe-3Q/edit?usp=sharing)
 * Retrieve JSON for a Resource Template
 ### GitHub
 * Manage Profiles in Github
