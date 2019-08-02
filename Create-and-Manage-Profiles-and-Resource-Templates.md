@@ -5,7 +5,7 @@
 * Upload an Existing Profile from GitHub or the Sinopia Linked Data Editor into the Profile Editor
 * Create a New Profile from an Existing Profile
 * [Adding, Removing & Editing Resource & Property Templates](https://docs.google.com/presentation/d/1fil9IhCLRy2nF8TUegArFpNIPt0fzrFzdKt47lVe-3Q/edit?usp=sharing)
-* Retrieve JSON for a Resource Template
+* [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
 ### GitHub
 * Manage Profiles in Github
 ### Atom
