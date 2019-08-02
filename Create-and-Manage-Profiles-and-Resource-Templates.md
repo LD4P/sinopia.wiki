@@ -9,6 +9,6 @@
 ### GitHub
 * Manage Profiles in Github
 ### Atom
-* Edit Profiles with Atom
+* [Edit Profiles with Atom](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/edit?usp=sharing)
 
 ### Best Practices for Profile Creation in a Shared Environment
