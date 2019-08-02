@@ -1,7 +1,7 @@
 ### Using the Profile Editor
 * [Sample prep spreadsheet for Profile/Resource Template creation](https://docs.google.com/spreadsheets/d/1HPNvW_oVCr9GextmWNOCBeC2HwViF4x5azQuDWGx4wU/edit#gid=0)
-* Orientation to the Sinopia Profile Editor
-* Create a Profile from Scratch
+* [Orientation to the Sinopia Profile Editor](https://docs.google.com/presentation/d/1FmGEcV5MQoauEVY5e3y0plMtMM1FreqzPHhsVFHTPHk/edit?usp=sharing)
+* [Create a Profile from Scratch](https://docs.google.com/presentation/d/1fIuNyck-cNyg5oMBLvbw2ogscgMumCaJsPUReTMeuGc/edit?usp=sharing)
 * Upload an Existing Profile from GitHub or the Sinopia Linked Data Editor into the Profile Editor
 * Create a New Profile from an Existing Profile
 * Adding, Removing & Editing Resource & Property Templates
