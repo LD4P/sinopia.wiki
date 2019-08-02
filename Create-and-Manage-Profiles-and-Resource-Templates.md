@@ -11,7 +11,7 @@
 * [Adding, Removing & Editing Resource & Property Templates](https://docs.google.com/presentation/d/1fil9IhCLRy2nF8TUegArFpNIPt0fzrFzdKt47lVe-3Q/edit?usp=sharing)
 * [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
 ### GitHub
-* Creating (sub)directories in GitHub
+* [Creating (sub)directories in GitHub](https://docs.google.com/presentation/d/1xTA-DU1yK-v7wVVEDODP1wkze9_qTv0V-AiV8cSRvcQ/edit?usp=sharing)
 * Uploading a New Profile to GitHub
 * Uploading an Existing Profile to the Profile Editor from GitHub or your Desktop for Editing/Deriving
 ### Atom
