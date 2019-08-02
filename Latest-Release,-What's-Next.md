@@ -1,4 +1,14 @@
-# Latest Release 0.3.8 (expected week of 29-July 2019)
+# Latest Release 0.3.9
+## Cataloging
+- Buttons properly aligned depending on context
+- Language handling improvement for input literal
+- Leaving a literal input with text now saves the value
+
+## Load RDF
+- Can load Trellis URI into editor
+- Search results now have pagnition
+
+# Release 0.3.8
 _feature list includes 0.3.3 through 0.3.7 point release features_
 
 ## Importing and Selecting Resource Templates
