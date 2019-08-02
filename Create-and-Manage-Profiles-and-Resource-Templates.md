@@ -2,6 +2,8 @@
 * Sample prep spreadsheet for Profile/Resource Template creation
 * Orientation to the Sinopia Profile Editor
 ### GitHub
+* Manage Profiles in Github
 ### Atom
+* Edit Profiles with Atom
 
 ### Best Practices for Profile Creation in a Shared Environment
