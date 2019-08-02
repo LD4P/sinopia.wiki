@@ -1,6 +1,7 @@
 ### Using the Profile Editor
 * [Sample prep spreadsheet for Profile/Resource Template creation](https://docs.google.com/spreadsheets/d/1HPNvW_oVCr9GextmWNOCBeC2HwViF4x5azQuDWGx4wU/edit#gid=0)
 * Orientation to the Sinopia Profile Editor
+* Create a Profile from Scratch
 * Retrieve JSON for a Resource Template
 ### GitHub
 * Manage Profiles in Github
