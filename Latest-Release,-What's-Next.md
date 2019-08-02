@@ -6,7 +6,7 @@
 
 ## Load RDF
 - Can load Trellis URI into editor
-- Search results now have pagnition
+- Search results now have pagination
 
 # Release 0.3.8
 _feature list includes 0.3.3 through 0.3.7 point release features_
