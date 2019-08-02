@@ -1,3 +1,5 @@
+### [Best Practices for Profile Creation in a Shared Environment](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/edit?usp=sharing)
+
 ### Using the Profile Editor
 * [Sample prep spreadsheet for Profile/Resource Template creation](https://docs.google.com/spreadsheets/d/1HPNvW_oVCr9GextmWNOCBeC2HwViF4x5azQuDWGx4wU/edit#gid=0)
 * [Orientation to the Sinopia Profile Editor](https://docs.google.com/presentation/d/1FmGEcV5MQoauEVY5e3y0plMtMM1FreqzPHhsVFHTPHk/edit?usp=sharing)
@@ -13,4 +15,3 @@
 ### Atom
 * [Edit Profiles with Atom](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/edit?usp=sharing)
 
-### Best Practices for Profile Creation in a Shared Environment
