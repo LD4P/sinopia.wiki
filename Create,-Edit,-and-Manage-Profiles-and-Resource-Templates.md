@@ -6,7 +6,7 @@
 * [Sample prep spreadsheet for Profile/Resource Template creation](https://docs.google.com/spreadsheets/d/1HPNvW_oVCr9GextmWNOCBeC2HwViF4x5azQuDWGx4wU/edit#gid=0)
 * [Orientation to the Sinopia Profile Editor](https://docs.google.com/presentation/d/1FmGEcV5MQoauEVY5e3y0plMtMM1FreqzPHhsVFHTPHk/edit?usp=sharing)
 * [Create a Profile from Scratch](https://docs.google.com/presentation/d/1fIuNyck-cNyg5oMBLvbw2ogscgMumCaJsPUReTMeuGc/edit?usp=sharing)
-* Upload an Existing Profile from GitHub or the Sinopia Linked Data Editor into the Profile Editor
+* [Bring existing Profiles/Resource Templates into the Profile Editor](https://docs.google.com/presentation/d/1Deltbr9okz2wZ2a4-2Q_RkFaB8pMJoZeRxSZP4XqQQg/edit?usp=sharing)
 * [Create a New Profile from an Existing Profile](https://docs.google.com/presentation/d/1Jrf4GyChlQRUKv9HnrjkYHDAMTCxH2yef9Sg4AtcfFI/edit?usp=sharing)
 * [Adding, Removing & Editing Resource & Property Templates](https://docs.google.com/presentation/d/1fil9IhCLRy2nF8TUegArFpNIPt0fzrFzdKt47lVe-3Q/edit?usp=sharing)
 * [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
