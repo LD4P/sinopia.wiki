@@ -1,4 +1,6 @@
 ### [Best Practices for Profile Creation in a Shared Environment](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/edit?usp=sharing)
+ _For users of Sinopia, please follow these Best Practices when creating, deriving, and reusing propfiles/resource templates_
+***
 
 ### Using the Profile Editor
 * [Sample prep spreadsheet for Profile/Resource Template creation](https://docs.google.com/spreadsheets/d/1HPNvW_oVCr9GextmWNOCBeC2HwViF4x5azQuDWGx4wU/edit#gid=0)
