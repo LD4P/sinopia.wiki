@@ -8,7 +8,7 @@
 - Can load known Trellis URI into Editor to bring up corresponding description
 - Search results now have pagination
 
-# Release 0.3.8
+# Release 0.3.8 (30-July-2019)
 _feature list includes 0.3.3 through 0.3.7 point release features_
 
 ## Importing and Selecting Resource Templates
