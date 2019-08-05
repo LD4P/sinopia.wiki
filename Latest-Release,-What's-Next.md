@@ -1,11 +1,11 @@
-# Latest Release 0.3.9
+# Release 0.3.9 (02-August-2019)
 ## Cataloging
 - Buttons properly aligned depending on context
 - Language handling improvement for input literal
-- Leaving a literal input with text now saves the value
+- Leaving a literal input with text now saves the value, without having to hit "Enter"
 
 ## Load RDF
-- Can load Trellis URI into editor
+- Can load known Trellis URI into Editor to bring up corresponding description
 - Search results now have pagination
 
 # Release 0.3.8
