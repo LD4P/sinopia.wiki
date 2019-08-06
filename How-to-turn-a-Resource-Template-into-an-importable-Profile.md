@@ -1,6 +1,6 @@
 From the Resource Templates tab in Sinopia, you can download any Resource Template. This is useful if you want to see exactly how a Resource Template was constructed, or you want to use the Template as a basis for creating your own template. But you'll soon find that you're limited in what you can do with this Resource Template, because the Sinopia Editor and the Sinopia Profile Editor only allow you to import or upload **Profiles** (not Resource Templates).
 
-The solution? Use this [Sinopia Profile Wrapper tool](http://tat2.io/basex2/static/ld4p/wrapper.html) to wrap turn Resource Template file into an importable Profile.
+The solution? Use this [Sinopia Profile Wrapper tool](http://tat2.io/basex2/static/ld4p/wrapper.html) to turn the Resource Template file into an importable Profile.
 
 ***
 
