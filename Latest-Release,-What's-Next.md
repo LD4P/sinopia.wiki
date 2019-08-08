@@ -1,3 +1,6 @@
+# Release 1.0 forthcoming!! #
+- _release notes coming soon_
+
 # Release 0.3.9 (02-August-2019)
 ## Cataloging
 - Buttons properly aligned depending on context
