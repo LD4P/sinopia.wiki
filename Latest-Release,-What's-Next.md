@@ -20,8 +20,12 @@ _This release completes the Sinopia MVP (minimum viable product) -- offering eno
   - Sinopia warns you if you try to go to another tab and you have unsaved entries.
   - If you enter data in a literal field, save is disabled until you hit Enter or move to another field, preventing you from typing a literal and saving without "entering" the value.
 
-
+## Off-menu items
+- Export data. No UI. Requires command line and admin access. Exports can be requested via issue in github. Documentation to follow.
+- Extended context on some lookups. Requires manual editing of Profile to configure. Documentation to follow.
 
 _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
 
 # What's Next?
+- High priority for next Sinopia development cycle are the things in [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests that arise as users begin cataloging with Release 1.0
+- See the [Project board (unprioritized and unfiltered) for Work Cycle 2](https://github.com/orgs/LD4P/projects/1) for issue backlog.
