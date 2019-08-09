@@ -28,4 +28,4 @@ _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-r
 
 # What's Next?
 - High priority for next Sinopia development cycle are the things in [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests that arise as users begin cataloging with Release 1.0
-- See the [Project board (unprioritized and unfiltered) for Work Cycle 2](https://github.com/orgs/LD4P/projects/1) for issue backlog.
+- See the [Project board for Work Cycle 2](https://github.com/orgs/LD4P/projects/1) (unprioritized and unfiltered) for issue backlog.
