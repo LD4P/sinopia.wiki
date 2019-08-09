@@ -1,4 +1,4 @@
-08/09/2019: update of this page is in progress to reflect Known Issues as of Release 1.0; 
+_**08/09/2019: update of this page is in progress to reflect Known Issues as of Release 1.0**_
 - the Sinopia project board for Work Cycle 1 (through Milestone 4) is [here](https://github.com/orgs/LD4P/projects/3)
 - the Sinopia project board for Work Cycle 2 is [here](https://github.com/orgs/LD4P/projects/1) (unprioritized and unfiltered)
 - see also [QA current issues](https://github.com/LD4P/qa_server/projects/1*)
