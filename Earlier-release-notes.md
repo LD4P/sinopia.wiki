@@ -1,3 +1,6 @@
+# Release 0.3.10 (08-August-2019)
+a quick point release to check the indexing pipeline
+
 # Release 0.3.9 (02-August-2019)
 ## Cataloging
 - Buttons properly aligned depending on context
