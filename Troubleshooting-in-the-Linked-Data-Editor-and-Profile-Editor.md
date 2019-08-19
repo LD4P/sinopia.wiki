@@ -1,5 +1,10 @@
 See also [QA Troubleshooting](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia#doing-your-own-qa-troubleshooting)
 
+## Error messages when trying to open a Resource Template in the Linked Data Editor
+| Message | To fix|
+|---|---|
+|There was a problem retrieving [template ID]: Repeated property templates with same property URI ([propertyURI) are not allowed.|Edit template to remove repeated instances of property URI. **[Why?]()**|
+
 ## Error Messages when trying to import a Profile into the Linked Data Editor or Profile Editor
 *The following apply Profiles that use Profile Schema version 0.0.9 (i.e., Profiles produced with the Sinopia Profile Editor)*
 
