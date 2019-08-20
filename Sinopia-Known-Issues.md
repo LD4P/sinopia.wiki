@@ -3,6 +3,7 @@ _**08/09/2019: update of this page is in progress to reflect Known Issues as of 
 See the issue lists ([Sinopia Editor](https://github.com/LD4P/sinopia_editor/issues), [QA current issues](https://github.com/LD4P/qa_server/projects/1*), [Profile Editor](https://github.com/LD4P/sinopia_profile_editor/issues), [general](https://github.com/LD4P/sinopia/issues)) for complete list of known issues.
 
 ## Linked Data Editor: Resource Templates tab ##
+- When you click the ID or Author column to resort the list, it sorts in descending alphabetical order instead of ascending as expected. [Issue 634](https://github.com/LD4P/sinopia_editor/issues/634)
 - After importing a Resource Template, the button to import a Resource Template may be inactive. You have to wait for the entire list of Resource Templates to refresh, or click to another tab and click back to Resource Templates, before the button is reactivated.
  - Browser refresh is required to see *new* Resource Templates that have been uploaded by another user (or in another session) after you started your session (NOTE: this is not an issue to be fixed; this is the expected behavior given the architecture of the application)
 - When a *revised* Resource Template is uploaded, the revised version does not show up in other existing browser sessions, even after a browser refresh. WORKAROUND: **hard** refresh your browser (hold down shift key and click the refresh icon in your browser) to see the latest list of available templates. [Issue 545](https://github.com/LD4P/sinopia_editor/issues/545)
