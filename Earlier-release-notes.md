@@ -34,7 +34,7 @@ _feature list includes 0.3.3 through 0.3.7 point release features_
 - Editor validates whether mandatory fields are filled in within nested Resource Templates
 
 ## New Feature: Load RDF
-- Given a set of triples (including a triple specifying what Resource Template to load the triples into), Sinopia loads your triples, creating a new resource description. (To get a model of triples to load, choose a Resource Template, fill in some fields, click Preview. Paste these triples into the Load RDF tab, supplying a URI inside the empty subject position <>. The subject URL is not significant. Enter the same subject URI in the Base URI field.)
+- Given a set of triples (including a triple specifying what Resource Template to load the triples into), Sinopia loads your triples, creating a new resource description. (To get a model of triples to load, choose a Resource Template, fill in some fields, click Preview. Paste these triples into the Load RDF tab.
 
 ## Profile Creation
 - New option to specify Sinopia as a source for lookups (Note that the Sinopia search is in progress)
