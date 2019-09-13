@@ -8,8 +8,6 @@ See the issue lists ([Sinopia Editor](https://github.com/LD4P/sinopia_editor/iss
  - Browser refresh is required to see *new* Resource Templates that have been uploaded by another user (or in another session) after you started your session (NOTE: this is not an issue to be fixed; this is the expected behavior given the architecture of the application)
 - When a *revised* Resource Template is uploaded, the revised version does not show up in other existing browser sessions, even after a browser refresh. WORKAROUND: **hard** refresh your browser (hold down shift key and click the refresh icon in your browser) to see the latest list of available templates. (This issue will require significant development effort to fix, so is not expected to be fixed.)
 
-## Linked Data Editor: Editor tab ##
-- In Safari, when a dropdown list extends over the page footer, you can't select values from the dropdown. [Issue 1173](https://github.com/LD4P/sinopia_editor/issues/1173)
 
 ## Linked Data Editor: General ##
 - All Linked Data Editor actions require login. The desired behavior is to be forced to log in only when doing actions that require login (importing resource templates, saving data). [Issue 495](https://github.com/LD4P/sinopia_editor/issues/495)
