@@ -1,9 +1,9 @@
 # Help Topics
 - [How to get help](https://github.com/LD4P/sinopia/wiki)
 - [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers-and-known-browser-issues)
-- [Known Issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
+- [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
-- [Lookups / QA Help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
+- [Lookups / QA help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 - [FAQ](https://github.com/LD4P/sinopia/wiki/Sinopia-FAQ)
 # How To
 - [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
