@@ -8,6 +8,7 @@ Other browsers may also work, but Sinopia is only tested for Firefox. Following 
 
 ## Profile Editor
 - "Select Resource" and "Select Property" menus are blank (Windows/Firefox Extended Support Release)
+- "+Add Value" option not appear under Values so you cannot select a lookup source (Chrome)
 
 ## Help & Resources menu
 - Help & Resources menu pops up but is blank (Windows/Chrome)
