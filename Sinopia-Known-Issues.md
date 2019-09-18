@@ -10,6 +10,9 @@
 - All Linked Data Editor actions require login. The desired behavior is to be forced to log in only when doing actions that require login (importing resource templates, saving data). [Issue 495](https://github.com/LD4P/sinopia_editor/issues/495)
 - Sign out button doesn't always sign you out. [Issue 556](https://github.com/LD4P/sinopia_editor/issues/556)
 
+## Linked Data Editor: Lookups ##
+- Search behaves differently depending on what you are looking up. Looking up Sinopia-created items supports use of wildcard. Looking up items via Questioning Authority (QA) uses a whole-word search and does not support wildcards. [Issue 99](https://github.com/LD4P/qa_server/issues/99)
+
 ## Linked Data Editor: Resource Templates tab ##
 - When you click the ID or Author column to resort the list, it sorts in descending alphabetical order instead of ascending as expected. [Issue 634](https://github.com/LD4P/sinopia_editor/issues/634)
 - After importing a Resource Template, the button to import a Resource Template may be inactive. You have to wait for the entire list of Resource Templates to refresh, or click to another tab and click back to Resource Templates, before the button is reactivated.
