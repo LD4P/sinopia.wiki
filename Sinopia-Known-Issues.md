@@ -1,5 +1,6 @@
 *last updated 9/18/19*
-See the issue lists ([Sinopia Editor](https://github.com/LD4P/sinopia_editor/issues), [QA current issues](https://github.com/LD4P/qa_server/projects/1*), [Profile Editor](https://github.com/LD4P/sinopia_profile_editor/issues), [general](https://github.com/LD4P/sinopia/issues)) for complete list of known issues.
+- See the issue lists ([Sinopia Editor](https://github.com/LD4P/sinopia_editor/issues), [QA current issues](https://github.com/LD4P/qa_server/projects/1*), [Profile Editor](https://github.com/LD4P/sinopia_profile_editor/issues), [general](https://github.com/LD4P/sinopia/issues)) for complete list of known issues.
+- See the [Work Cycle 2 User Requirements board](https://github.com/orgs/LD4P/projects/1) for a picture of what's being worked on Sept 26 - Dec 6, 2019.
 
 ## Supported Browsers ##
 - Not all browsers are fully supported. For details see [Supported Browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers-and-known-browser-issues)
