@@ -3,7 +3,8 @@ See also [QA Troubleshooting](https://github.com/LD4P/qa_server/wiki/Authority-L
 ## Error messages when trying to open a Resource Template in the Linked Data Editor
 | Message | To fix|
 |---|---|
-|There was a problem retrieving [template ID]: Repeated property templates with same property URI ([propertyURI) are not allowed.|Edit template to remove repeated instances of property URI. **[Why Sinopia doesn't allow repeated propertyURIs in a single Resource Template](https://github.com/LD4P/sinopia/wiki/Why-Sinopia-doesn't-allow-repeated-propertyURIs-in-a-single-Resource-Template)**|
+|*Template doesn't open and you get error:* There was a problem retrieving [template ID]: Repeated property templates with same property URI ([propertyURI) are not allowed.|Edit template to remove repeated instances of property URI. **[Why Sinopia doesn't allow repeated propertyURIs in a single Resource Template](https://github.com/LD4P/sinopia/wiki/Why-Sinopia-doesn't-allow-repeated-propertyURIs-in-a-single-Resource-Template)**|
+|*Template opens but a field contains this error:* Unable to find ____ in the lookup configuration.|This means the lookup specified by the Resource Template is not supported by Sinopia, or there may be a typo in the lookup specification, if the template was manually edited, or converted from another system. For example, LC BFE templates used http:// for lookups; Sinopia requires https. See [Lookups / QA Help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) for instructions on how to see which lookups are supported in Sinopia, and how to request a new one if the one you want to use isn't supported.|
 
 ## Error Messages when trying to import a Profile into the Linked Data Editor or Profile Editor
 *The following apply Profiles that use Profile Schema version 0.0.9 (i.e., Profiles produced with the Sinopia Profile Editor)*
