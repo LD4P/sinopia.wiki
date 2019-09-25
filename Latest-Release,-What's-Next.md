@@ -1,5 +1,8 @@
+# Release 1.0.2 (September-2019)
+- Fixes bug where QA lookups did not work if they were in templates nested in other templates.
+
 # Release 1.0.1 (September-2019)
-- adds support for lookups to Share-VDE data and fixes bug where validation messages weren't properly cleared
+- Adds support for lookups to Share-VDE data and fixes bug where validation messages weren't properly cleared
 
 # Release 1.0 (09-August-2019)
 _This release completes the Sinopia MVP (minimum viable product) -- offering enough functionality to start cataloging! This release completes Milestone 4 (https://github.com/LD4P/sinopia/issues/167): finding data created in Sinopia, referring to resources created in Sinopia, and editing existing data in Sinopia._
