@@ -6,6 +6,10 @@ _This release adds the ability to copy existing an description to start a new on
    * MARC datasets of LD4P cohort institutions, converted to RDF by Share-VDE service
    * Discogs music database.
 * When searching an external data source, a new Copy icon next to a search result lets you copy that "record" into a Resource Template of your choice. Any data from the selected record that does not match the chosen Resource Template is displayed in a "remainder" box.
+### Known issues with Search tab when searching external sources
+* only the top 8 results are shown
+* Discogs search does not work
+* response time is slow
 
 ## Loading RDF
 _The Load RDF tab is another route for using external data to create a new description. This release adds several improvements to loading RDF_
@@ -21,13 +25,6 @@ _The Load RDF tab is another route for using external data to create a new descr
 ## Bug Fixes
 * Defaults in nested templates are now editable
 * Indexing pipeline does not stop working after period of inactivity (this was preventing new and changed resources from showing up in Search results)
-
-## Known Issues in this release
-* Known issues with Search tab when searching external sources
-    * only the top 8 results are shown
-    * Discogs search does not work
-    * response time is slow
-* in lookup fields, literals and URIs are both expressed in the same RDF pattern; in other words, literals are not expressed as labels of a blank node 
 
 # Release 1.0.2 (September-2019)
 - Fixes bug where QA lookups did not work if they were in templates nested in other templates.
