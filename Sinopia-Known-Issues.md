@@ -1,11 +1,9 @@
-*last updated 9/19/19*
+*last updated 10/6/19*
 - See the issue lists ([Sinopia Editor](https://github.com/LD4P/sinopia_editor/issues), [QA current issues](https://github.com/LD4P/qa_server/projects/1*), [Profile Editor](https://github.com/LD4P/sinopia_profile_editor/issues), [general](https://github.com/LD4P/sinopia/issues)) for complete list of known issues.
 - See the [Work Cycle 2 User Requirements board](https://github.com/orgs/LD4P/projects/1) for a picture of what's being worked on Sept 26 - Dec 6, 2019.
 
 ## Documentation Needed ##
-*The following are not yet documented; awaiting improvements/changes to the features in Work Cycle 2*
-- How to display context for QA authorities that support it.
-- How to Load RDF into Sinopia.
+* How to Load RDF into Sinopia.
 
 ## Supported Browsers ##
 - Not all browsers are fully supported. For details see [Supported Browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers-and-known-browser-issues)
@@ -17,6 +15,7 @@
 
 ## Linked Data Editor: Lookups ##
 - Search behaves differently depending on what you are looking up. Looking up Sinopia-created items supports use of wildcard. Looking up items via Questioning Authority (QA) uses a whole-word search and does not support wildcards. [Issue 99](https://github.com/LD4P/qa_server/issues/99)
+- Literals and URIs are both expressed in the same RDF pattern; in other words, literals are not expressed as labels of a blank node.
 
 ## Linked Data Editor: Resource Templates tab ##
 - When you click the ID or Author column to resort the list, it sorts in descending alphabetical order instead of ascending as expected. [Issue 634](https://github.com/LD4P/sinopia_editor/issues/634)
