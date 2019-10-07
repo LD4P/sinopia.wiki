@@ -1,4 +1,4 @@
-# Forthcoming Release (Tentative release date 07-October-2019)
+# Release 1.1.0 (07-October-2019)
 ## Deriving new descriptions
 _This release adds the ability to copy existing an description to start a new one, both for Sinopia-created resources and external data_
 * When viewing a saved resource on the Editor tab, a new Copy icon lets you copy the current description, creating a new, unsaved description in the same Resource Template, which you can then edit and save as a new description.
@@ -25,6 +25,9 @@ _The Load RDF tab is another route for using external data to create a new descr
 ## Bug Fixes
 * Defaults in nested templates are now editable
 * Indexing pipeline does not stop working after period of inactivity (this was preventing new and changed resources from showing up in Search results)
+
+## Additional Known Issues
+* Some previously created Sinopia resources will not open from the Search tab. Either nothing will happen when you click the search result, or you will be taken to the Editor tab, but will see a previously opened resource. [Issue 1447](https://github.com/LD4P/sinopia_editor/issues/1447)
 
 # Release 1.0.2 (September-2019)
 - Fixes bug where QA lookups did not work if they were in templates nested in other templates.
