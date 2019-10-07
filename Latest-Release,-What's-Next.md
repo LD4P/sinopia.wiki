@@ -27,7 +27,7 @@ _The Load RDF tab is another route for using external data to create a new descr
 * Indexing pipeline does not stop working after period of inactivity (this was preventing new and changed resources from showing up in Search results)
 
 ## Additional Known Issues
-* Some previously created Sinopia resources will not open from the Search tab. Either nothing will happen when you click the search result, or you will be taken to the Editor tab, but will see a previously opened resource. [Issue 1447](https://github.com/LD4P/sinopia_editor/issues/1447)
+* Previously created Sinopia resources will not open from the Search tab if the Resource Template used to create the resource no longer exists. Either nothing will happen when you click the search result, or you will be taken to the Editor tab, but will see a previously opened resource. [Issue 1447](https://github.com/LD4P/sinopia_editor/issues/1447)
 
 # Release 1.0.2 (September-2019)
 - Fixes bug where QA lookups did not work if they were in templates nested in other templates.
