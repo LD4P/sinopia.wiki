@@ -1,3 +1,25 @@
+# Release 1.2.1 (11-October-2019)
+## Bug fixes
+### Opening a Resource when original Resource Template no longer exists
+- From Search tab when you try to open a Resource created with a Resource Template that no longer exists, you will get a message explaining why the Resource cannot be opened.
+- Previously, Sinopia would either take you to the most recent Resource you had opened, or do nothing.
+- Note that even if the Resource Template no longer exists, you can still view the Resource description in triple form by pasting the URI of the Resource into your browser. In a future release, we hope to offer a way to select a different Resource Template to use to open the Resource.
+### More checking of Resource Templates upon attempting to open them
+- From Resource Template tab, Sinopia now checks for problems with a Resource Template before opening, and reports those problems. If your Resource Template has a problem, Sinopia will report a useful error message and will not open the Resource Template.
+- Previously, Sinopia allowed you to open the Resource Template in these cases, but then there were unexpected results when the issue was encountered.
+- Problems Sinopia checks for include:
+  1. Resource Template refers to (nests) another Resource Template that doesn't exist in Sinopia.
+  2. Resource Template contains lookup fields that refer to lookup sources that don't exist in Sinopia.
+  3. Resource Template contains property template with an unsupported property type (supported types are literal, lookup, and resource).
+
+- The error messages for cases ii. and iii. will refer to the property URI of the Property Template that has the unsupported lookup or property type.
+- Note that items ii. and iii. will only occur in a template that is created or edited outside the Profile Editor.
+
+### Fixes issue where Resources were not getting saved
+
+## New feature
+### Lookup fields now support having multiple sources that are direct lookups to id.loc.gov.
+
 # Release 1.1.0 (07-October-2019)
 ## Deriving new descriptions
 _This release adds the ability to copy existing an description to start a new one, both for Sinopia-created resources and external data_
