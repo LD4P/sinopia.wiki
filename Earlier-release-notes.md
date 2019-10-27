@@ -1,4 +1,5 @@
 # Release 1.1.0 (07-October-2019)
+Demo of Release 1.1.0: https://youtu.be/kNX_JDEftRU
 ## Deriving new descriptions
 _This release adds the ability to copy existing an description to start a new one, both for Sinopia-created resources and external data_
 * When viewing a saved resource on the Editor tab, a new Copy icon lets you copy the current description, creating a new, unsaved description in the same Resource Template, which you can then edit and save as a new description.
