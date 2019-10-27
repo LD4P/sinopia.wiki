@@ -1,4 +1,5 @@
 # Release 1.3.0 (18-October 2019)
+Demo of Release 1.3.0 and 1.2.1: https://youtu.be/IAekfhmqB2g
 ## New features
 - **Friendlier RDF preview**: choice of table, N-triples or Turtle. Defaults to table view. This improvement appears on Preview from the Edit tab, as well as in the "remainder" RDF that is displayed when loading from the Load RDF tab or copying from the Search tab.
 - The Edit tab has a new **Copy URI button** that lets you copy a resource's newly minted URI to your buffer (clipboard) as soon as a resource is saved. This is useful for pasting the new URI in a Sinopia lookup field, especially if the Resource is not a resource that will be found by a Sinopia lookup (i.e., it's not a resource with a title field). Known issue: on Firefox/Mac the Copy URI link doesn't look like a button, and it doesn't give visual feedback that it has been clicked.
