@@ -22,6 +22,7 @@ Demo of forthcoming release:  https://youtu.be/dahdRoMOT7Q
 - vertical scrolling added to Preview
 - when using up and down arrow keys to step through lookup results in fields with extended context, selection no longer disappears or becomes hard to read when selected
 - info icon on fields is clickable to see help text
+- when a lookup field has multiple sources, those sources are now listed in the order specified in the Resource Template, rather than alphabetically
 
 _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
 
