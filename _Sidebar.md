@@ -13,7 +13,7 @@
 - [Edit Profiles with ATOM](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/)
 - [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
 - [Catalog]
-- [Find Data]
+- [Find / Search Data](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
 - [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) *_goes to page outside this help site_
 - [Clear browser local storage](https://github.com/LD4P/sinopia/wiki/Clear-browser-local-storage)
 - [Turn a Resource Template into an importable Profile](https://github.com/LD4P/sinopia/wiki/How-to-turn-a-Resource-Template-into-an-importable-Profile)
