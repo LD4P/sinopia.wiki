@@ -1,4 +1,4 @@
-# Release forthcoming around November 1, 2019
+# Release 1.4.1
 Demo of forthcoming release:  https://youtu.be/dahdRoMOT7Q
 
 ## New Features: Search tab
