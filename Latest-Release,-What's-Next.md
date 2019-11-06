@@ -1,5 +1,6 @@
 # Release 1.4.1
-Demo of forthcoming release:  https://youtu.be/dahdRoMOT7Q
+Demo:  https://youtu.be/dahdRoMOT7Q
+Patch release 1.4.2: fixes problem with exported files; no user impact
 
 ## New Features: Search tab
 - additional metadata about each item shown, including type
