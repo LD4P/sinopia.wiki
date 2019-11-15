@@ -19,6 +19,7 @@ Two new features were added to make it easier to work with a large set of Resour
 - Instructions added on Sinopia search conventions, including link to longer explanation on this help site:  [Searching in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
 
 ### Exporting
+- Exports now include the subject URI.
 - Exports now include the date and time the resource was created and last modified.
 
 ### Profile Editor
