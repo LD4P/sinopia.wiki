@@ -1,29 +1,42 @@
-# Release 1.4.1
-Demo:  https://youtu.be/dahdRoMOT7Q
-Patch release 1.4.2: fixes problem with exported files; no user impact
+# Editor Release 1.5.0 / Profile Editor Release 0.4.0 
+(15-November-2019)
 
-## New Features: Search tab
-- additional metadata about each item shown, including type
-- sort by different parameters (label, modified date, relevance)
-- edit and copy buttons
-- search *any* literal field in the resource (previously only title fields were searchable)
-- search *any* Sinopia resource, including searching by the resource URI (previously, only resources with titles were searchable)
-- RDA title properties now treated as titles (previously only BIBFRAME title properties were handled as titles; titles get higher relevance in search results, and the title is displayed as the label in search result)
-- DISCOGS now searchable
-## New Features: Resource Templates tab
-- Resource Templates accessible via URLs for bookmarking and sharing
-- Import button accepts Resource Template JSON file (in addition to Profile JSON file)
-- when there's an error upon opening a Resource Template, you are scrolled to top so you can see the error
-- if there's more than one error message upon opening a Resource Template, they are shown separately for easier reading
-- removed confusing "prompting" message when overwriting existing Resource Template
-## New Feature: Exports tab
-- new tab for downloading zipped export files (in JSON-LD) of Sinopia resources by group; also includes single .zip file of resources from all groups
-## New Features and Bug Fixes: Edit tab
-- copy URI now looks like a button and gives feedback that your URI was copied
-- vertical scrolling added to Preview
-- when using up and down arrow keys to step through lookup results in fields with extended context, selection no longer disappears or becomes hard to read when selected
-- info icon on fields is clickable to see help text
-- when a lookup field has multiple sources, those sources are now listed in the order specified in the Resource Template, rather than alphabetically
+## New Features and Improvements
+### Editing
+- You can now have multiple Resource Templates open in one window. Each time you open a Resource Template, a new tab within the Edit tab is opened. The title of the tab is the name of the Resource Template. Each tab can be closed individually. You can click back and forth between the tabs.
+- When you open an existing Resource, Sinopia now expands all nested templates that contain data. Previously, only the first instance was expanded, making it appear as if you lost data you had entered. 
+- Save and Close buttons are avaialble at the bottom of page in addition to the top. (**Note** you still need to scroll to top to see the newly minted URI)
+- When you select a value from a lookup, Sinopia now retains the label, not just the URI. (**Note** indexing and searching of those labels in progress)
+
+### Selecting Resource Templates
+Two new features were added to make it easier to work with a large set of Resource Templates.
+- Search box where you can search for Resource Templates by id, label, author, resource URI, or remark (a.k.a. Guiding Statement); the list of Resource Templates is filtered as you type you search. (**Note** that the ability to sort the list has been removed, since you can now winnow the list by any of the criteria you could previously sort by. And if you don't enter a search, Sinopia only shows you the first x templates in alphabetical order by ID, to avoid having to load the entire long list.)
+- "Most recently used resource templates" menu shows you Resource Templates you have used in your **current session**
+- Improved error catching and reporting for Resource Templates that include unsupported lookup sources. (Known issue: duplicate error messages)
+
+### Searching
+- In Sinopia search results, the Modified Date now shown as a relative date.
+- Instructions added on Sinopia search conventions, including link to longer explanation on this help site:  [Searching in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
+
+### Exporting
+- Exports now include the date and time the resource was created and last modified.
+
+### Profile Editor
+- Added trash can for cleaner deletion of Value Data Type (previously the only way to delete was by removing the value from the text box, which left an empty value that Sinopia didn't like; please note that the Value Data Type is not being used in Sinopia)
+- Added new lookup choices for DISCOGS Release and Masters.
+- Added new lookup choices for Sinopia BIBFFRAME Works and Sinopia BIBFRAME Instances, in addition to the existing Sinopia lookup, which was renamed "Sinopia resources". (**Note** that previously, fields with a Sinopia lookup supported the use of a wildcard (*) with no other characters; fields with Sinopia lookups now require you to enter at least 3 characters preceding the wildcard.)
+
+## Bug Fixes
+### Selecting and Importing Resource Templates
+- Fixed issue where if you opened a Resource Template that generated an error, you could not open any further Resource Templates
+- Previously when you uploaded a revised version of an existing Resource Template, the revised label didn't show up in the list of Resource Templates, and clicking on the Resource Template still opened the earlier version. Now the revised label shows up as expected (**Note** you do have to re-search to see the revised label in the results list; but if you clicked on the existing label it will properly open the revised version. Also, in the "recently used" menu, the label is not updated, but does correctly open the newly imported version.)
+
+### Searching
+- Fixed issue with re-indexing service where previously indexed items were getting dropped from the index; **Note: this fix needs to be verified once new release is on stage and re-indexing process is complete**
+
+### Editing
+- Popovers no longer persist when you leave the Edit tab
+- Correct URI is recorded for Sinopia resources selected from a lookup (previously URI had "undefinedrepository" in URI instead of trellis domain)
 
 _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
 
