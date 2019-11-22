@@ -1,4 +1,31 @@
-# Editor Release 1.5.0 / Profile Editor Release 0.4.0 
+# Editor Release 1.6.0 
+_plus_ Profile Editor Release 0.5.0, Exporter Release 0.4.0, and Indexing Pipeline Release 0.8.0
+(21-November-2019)
+## New Features
+### Editing
+- On fields that are lookups to Sinopia BIBFRAME Works or Instances, a `Create New` menu offers an easy way to open a relevant Resource Template for creating a new Work or Instance. This is useful if your Sinopia search doesn't yield what you're looking for and you want to create a new Work or Instance. Select a Resource Template from the list and Sinopia opens it in a new tab and moves your focus to that tab. Create your new resource, save, use the Copy URI button to grab the newly minted URI, and return to your original resource to paste the new URI in the field you started in. (Bug to be fixed: Create New should not be displayed with lookup to "all" Sinopia resources.)
+- Language choices for literal fields draw from ISO 639-2 instead of 639-1. (Note: There is ongoing discussion about whether to use ISO 639-3 in Sinopia.)
+- Literal fields include a new language option "No language specified".
+- Wikidata available as a lookup source
+
+### Searching
+- When you select a value from a lookup while Editing, Sinopia now indexes the labels, so Resources are searchable by the text of those labels. (**Note**: this applies only to labels selected going forward. Labels that were saved as of Release 1.4.0 were not yet indexed.)
+- Extended context is shown in search results for external sources, including DISCOGS.
+- Modified date for Sinopia search results now shown as absolute date instead of relative date.
+
+## UX Improvements
+- Header redesigned to give more vertical space to the rest of the page.
+- Download link is now an icon on Resource Templates tab.
+- When attempting to open a resource on Search tab results in an error, focus shifts to top of page so you can see the error message.
+- Several improvements to look and consistency of buttons, links, and headers.
+
+## Bug Fixes
+- Language of literal restored to table preview.
+- Sort order retained when paging through results.
+- Editing previously seleted language tag on literal applies to correct literal.
+
+# Editor Release 1.5.0
+_plus_ Profile Editor Release 0.4.0, Exporter Release 0.3.0, and Indexing Pipeline Release 0.7.0
 (15-November-2019)
 
 ## New Features and Improvements
