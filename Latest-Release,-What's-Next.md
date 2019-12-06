@@ -12,6 +12,9 @@ _This is the final release for Sinopia Work Cycle 2 (September 23 - December 6, 
 * On Resource Templates tab, paging allows you to browse the whole list.
 * Filter Sinopia search results by group or by class.
 * Numerous UX improvements.
+* Bug fixes
+  * "Create New" menu no longer displayed for Sinopia "all resources" lookup.
+  * Fixed issue where some characters with diacritics were not being found in searches.
 
 _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
 
