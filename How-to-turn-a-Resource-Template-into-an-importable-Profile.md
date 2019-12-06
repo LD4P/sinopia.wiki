@@ -2,6 +2,8 @@ From the Resource Templates tab in Sinopia, you can download any Resource Templa
 
 The solution? Use this [Sinopia Profile Wrapper tool](http://tat2.io/basex2/static/ld4p/wrapper.html) to turn the Resource Template file into an importable Profile.
 
+(Note that you *can* import a Resource Template into the Sinopia Linked Data Editor. For example, if you have a Resource Template on the stage environment and want to use the same one in the Production environment, you can simply download it from the Resource Templates tab in stage, and then import it directly into the Resource Templates tab in Production, no Profile Wrapper tool needed.)
+
 ***
 
 Or, if you like to do things manually: in a text editor paste the following text at the top of your Resource Template JSON file. Note that the Profile ID, Title, Description, Author and Date will not be saved anywhere when you import your Profile into the Linked Data Editor, so they are not significant for that purpose.
