@@ -1,6 +1,21 @@
+# Release 2.0 (06-December-2019)
+_This is the final release for Sinopia Work Cycle 2 (September 23 - December 6, 2019) and completes [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests and bug fixes identified by users after cataloging with Release 1.0_
+* "Create New" dropdown menu on fields that are lookups to Sinopia BIBFRAME Instances or Works shows full label and ID of Resource Templates; and shows all (up to 250) matching items.
+* New component lets you select diacritics from a character map; many languages available.
+* Images are included in extended context for Search results.
+* In Search results, the URI of the resource is always displayed for Sinopia and external sources,
+
+# Release 1.7 (03-December-2019)
+* In Edit window, layout is fluid so panels are shown in 1, 2, or 3 columns depending on width of window.
+* For lookup fields with multiple sources of lookups, you can select which of the possible sources you want to use, so you focus on results from the sources you want to search.
+* If you use Save button at bottom of screen, automatic scrolling takes you to top so you see the Save confirmation.
+* On Resource Templates tab, paging allows you to browse the whole list.
+* Filter Sinopia search results by group or by class.
+* Numerous UX improvements.
 
 _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
 
 # What's Next?
-- High priority for next Sinopia development cycle (September 23 - December 6, 2019) are the things in [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests and bug fixes that arise as users begin cataloging with Release 1.0
-- See the [user priority board](https://github.com/orgs/LD4P/projects/1) for details.
+- Sinopia development is now in maintenance mode. 
+  - If you find bugs, please fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=). Bugs will be triaged and work-stoppage issues will be fixed.
+  - If you have suggestions for new features or enhancements, please continue to open [feature requests](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=). These will be reviewed at the beginning of the next Work Cycle.
