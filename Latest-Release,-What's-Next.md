@@ -1,4 +1,4 @@
-# Release 2.0 (06-December-2019)
+# Release 2.0 (09-December-2019)
 _This is the final release for Sinopia Work Cycle 2 (September 23 - December 6, 2019) and completes [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests and bug fixes identified by users after cataloging with Release 1.0_
 * "Create New" dropdown menu on fields that are lookups to Sinopia BIBFRAME Instances or Works shows full label and ID of Resource Templates; and shows all (up to 250) matching items.
 * New component lets you select diacritics from a character map; many languages available.
