@@ -9,7 +9,7 @@ _plus_ Profile Editor Release 0.5.0, Exporter Release 0.4.0, and Indexing Pipeli
 - Wikidata available as a lookup source
 
 ### Searching
-- When you select a value from a lookup while Editing, Sinopia now indexes the labels, so Resources are searchable by the text of those labels. (**Note**: this applies only to labels selected going forward. Labels that were saved as of Release 1.4.0 were not yet indexed.)
+- When you select a value from a lookup while Editing, Sinopia now indexes the labels, so Resources are searchable by the text of those labels. (**Note**: this applies only to labels that are selected and saved going forward from this release. Labels that were saved as of Release 1.4.0 were not yet indexed.)
 - Extended context is shown in search results for external sources, including DISCOGS.
 - Modified date for Sinopia search results now shown as absolute date instead of relative date.
 
@@ -32,7 +32,7 @@ _plus_ Profile Editor Release 0.4.0, Exporter Release 0.3.0, and Indexing Pipeli
 ### Editing
 - You can now have multiple Resource Templates open in one window. Each time you open a Resource Template, a new tab within the Edit tab is opened. The title of the tab is the name of the Resource Template. Each tab can be closed individually. You can click back and forth between the tabs.
 - When you open an existing Resource, Sinopia now expands all nested templates that contain data. Previously, only the first instance was expanded, making it appear as if you lost data you had entered. 
-- Save and Close buttons are avaialble at the bottom of page in addition to the top. (**Note** you still need to scroll to top to see the newly minted URI)
+- Save and Close buttons are available at the bottom of page in addition to the top. (**Note** you still need to scroll to top to see the newly minted URI)
 - When you select a value from a lookup, Sinopia now retains the label, not just the URI. (**Note** indexing and searching of those labels in progress)
 
 ### Selecting Resource Templates
