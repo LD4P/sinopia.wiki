@@ -81,7 +81,7 @@ Patch release 1.4.2: fixes problem with exported files; no user impact
 ## New Features: Resource Templates tab
 - Resource Templates accessible via URLs for bookmarking and sharing
 - Import button accepts Resource Template JSON file (in addition to Profile JSON file)
-- when there's an error upon opening a Resource Template, you are scrolled to top so you can see the error
+- When there's an error upon opening a Resource Template, you are scrolled to top so you can see the error
 - If there's more than one error message upon opening a Resource Template, they are shown separately for easier reading
 - Removed confusing "prompting" message when overwriting existing Resource Template
 ## New Feature: Exports tab
