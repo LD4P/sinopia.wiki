@@ -146,9 +146,9 @@ _This release adds the ability to copy existing an description to start a new on
 
 ## Loading RDF
 _The Load RDF tab is another route for using external data to create a new description. This release adds several improvements to loading RDF_
-* help text explaining which formats are accepted and clarifying that Base URI is not required
-* if you don't specify a destination Resource Template in your data (with the <http://sinopia.io/vocabulary/hasResourceTemplate> property), Sinopia prompts you to select a destination Resource Template from a list of available templates
-* any loaded data that does not match the chosen Resource Template is displayed in a "remainder" box
+* Help text explaining which formats are accepted and clarifying that Base URI is not required
+* If you don't specify a destination Resource Template in your data (with the <http://sinopia.io/vocabulary/hasResourceTemplate> property), Sinopia prompts you to select a destination Resource Template from a list of available templates
+* Any loaded data that does not match the chosen Resource Template is displayed in a "remainder" box
 
 ## Additional Features
 * **Extended context**: If a Questioning Authority lookup offers extended context, this contextual information is always shown. (This is an improvement from previous releases in which extended context had to be explicitly specified in a Resource Template in order for it to be displayed, which in turn had required an update to the Sinopia Resource Template schema.) [Authority Status for Lookups through QA](https://wiki.duraspace.org/display/LD4P2/Authority+Status+for+Lookups+through+QA) shows which sources have extended context.
