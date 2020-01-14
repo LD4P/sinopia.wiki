@@ -1,4 +1,4 @@
-_Release 2.0 is our most recent significant release. Point versions (such as 2.0.2) will be released approximately weekly to keep up with various dependencies, but will not include any fixes or changes.
+_Release 2.0 is our most recent significant release. Point versions (such as 2.0.2) will be released approximately weekly to keep up with various dependencies, but will not include any fixes or changes._
 
 # Release 2.0 (09-December-2019)
 _plus_ Profile Editor Release 0.5.2, Exporter Release 1.0.0, and Indexing Pipeline Release tbd
