@@ -1,7 +1,7 @@
 _Release 2.0 is our most recent significant release. Point versions (such as 2.0.2) will be released approximately weekly to keep up with various dependencies, but will not include any fixes or changes._
 
 # Release 2.0 (09-December-2019)
-_plus_ Profile Editor Release 0.5.2, Exporter Release 1.0.0, and Indexing Pipeline Release tbd
+_plus_ Profile Editor Release 0.5.2, Exporter Release 1.0.0, and Indexing Pipeline Release 1.0.0
 
 _This is the final release for Sinopia Work Cycle 2 (September 23 - December 6, 2019) and completes [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests and bug fixes identified by users after cataloging with Release 1.0_
 * "Create New" dropdown menu on fields that are lookups to Sinopia BIBFRAME Instances or Works shows full label and ID of Resource Templates; and shows all (up to 250) matching items.
