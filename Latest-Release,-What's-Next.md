@@ -1,4 +1,11 @@
-_Release 2.0 is our most recent significant release. Point versions (such as 2.0.2) will be released approximately weekly to keep up with various dependencies, but will not include any fixes or changes._
+_Release 2.0 is our most recent significant release. Point versions (such as 2.0.2) will be released approximately weekly to keep up with various dependencies, to fix significant bugs, and to incorporate new sources or fixes from [Questioning Authority](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)._
+
+# Fixes and additions since Release 2.0 (as of 02-April-2020)
+* Fixed bug where URIs that were manually entered in a lookup field (instead of selected from lookup) were not being serialized correctly. (A related issue still exists where an extraneous label is created: https://github.com/LD4P/sinopia_editor/issues/2126)
+* Fixed bug where where closing a resource template when multiple resource templates were open was closing the wrong one
+* Added copyright and registered symbols to component for selecting diacritics and other symbols
+* Added new Questioning Authority lookup sources: CERL, Ligatus, and ISNI
+* Added lookups for MeSH subauthorities and fixed an issue with publication type subauthority
 
 # Release 2.0 (09-December-2019)
 _plus_ Profile Editor Release 0.5.2, Exporter Release 1.0.0, and Indexing Pipeline Release 1.0.0
