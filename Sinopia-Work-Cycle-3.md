@@ -1,0 +1,20 @@
+# Sinopia Work-Cycle 3 (August 17 to September 25 2020)
+Main tasks for this work-cycle include:
+* Highest priority UX requests based on user research conducted by Astrid
+  1. Left nav layout
+  1. Lookup modal
+* Refactor codebase; increase test coverage; replace data persistence layer
+* Treat resource templates as Sinopia resources
+* RDF-to-MARC operational conversion
+## Sprint 1 (August 17 to August 27)
+1. Controlled Digital Lending (CDL)
+1. Onboarding to Sinopia infrastructure changes already in progress
+   * Redux state (Wed Aug 19)
+   * Testing philosophy (Tues Aug 18)
+   * Migrating from Trellis to Mongo-DB (TBD, Thurs?)
+   * RDF-to-MARC (TBD week of Aug 24)
+   * Templates as Resources (TBD week of Aug 24)
+1. Improve test coverage
+   * Complete existing test tickets
+   * Ticket new tests needed for Trellis to Mongo-DB and Templates as Resources work
+1. Migrate Stage and PRD to 3.0.0
