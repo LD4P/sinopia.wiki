@@ -17,4 +17,8 @@ Main tasks for this work-cycle include:
 1. Improve test coverage
    * Complete existing test tickets
    * Ticket new tests needed for Trellis to Mongo-DB and Templates as Resources work
+
+## Sprint 2 (August 28 to September 10)
+1. [QA/Lookup Modal]()
+1. RDF-to-MARC Workflow
 1. Migrate Stage and PRD to 3.0.0
