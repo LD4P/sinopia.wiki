@@ -21,4 +21,4 @@ Main tasks for this work-cycle include:
 ## Sprint 2 (August 28 to September 10)
 1. [QA/Lookup Modal]()
 1. RDF-to-MARC Workflow
-1. Migrate Stage and PRD to 3.0.0
+1. Migrate Stage and PRD to 3.1.0
