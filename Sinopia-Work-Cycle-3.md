@@ -6,17 +6,6 @@ Main tasks for this work-cycle include:
 * Refactor codebase; increase test coverage; replace data persistence layer
 * Treat resource templates as Sinopia resources
 * RDF-to-MARC operational conversion
-## Sprint 1 (August 17 to August 27)
-1. Controlled Digital Lending (CDL)
-1. Onboarding to Sinopia infrastructure changes already in progress
-   * Redux state (Wed Aug 19)
-   * Testing philosophy (Tues Aug 18)
-   * Migrating from Trellis to Mongo-DB (TBD, Thurs?)
-   * RDF-to-MARC (TBD week of Aug 24)
-   * Templates as Resources (TBD week of Aug 24)
-1. Improve test coverage
-   * Complete existing test tickets
-   * Ticket new tests needed for Trellis to Mongo-DB and Templates as Resources work
 
 ## Sprint 2 (August 28 to September 10)
 1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
@@ -31,3 +20,16 @@ Main tasks for this work-cycle include:
    * Style and possible functionality changes in the right panel.
 1. Migrate Stage and PRD to 3.1.0
    * The `3.1.0` release includes the new RDF Resource Templates and using MongoDB for the backend datastore, replacing Trellis
+
+## Sprint 1 (August 17 to August 27)
+1. Controlled Digital Lending (CDL)
+1. Onboarding to Sinopia infrastructure changes already in progress
+   * Redux state (Wed Aug 19)
+   * Testing philosophy (Tues Aug 18)
+   * Migrating from Trellis to Mongo-DB (TBD, Thurs?)
+   * RDF-to-MARC (TBD week of Aug 24)
+   * Templates as Resources (TBD week of Aug 24)
+1. Improve test coverage
+   * Complete existing test tickets
+   * Ticket new tests needed for Trellis to Mongo-DB and Templates as Resources work
+
