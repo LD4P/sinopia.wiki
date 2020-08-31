@@ -17,7 +17,7 @@ Main tasks for this work-cycle include:
    * Start work for implementation based on the above research spike
 1. [Left navigation](https://github.com/LD4P/sinopia/issues/294) and [Right Panel](https://github.com/LD4P/sinopia/issues/300)
    * Based on LOC designs, start implementing left navigation panel that displays all sections in the record with corresponding form appearing in right panel.
-   * Style and possible functionality changes in the right panel.
+   * Style and possible functionality changes in the right panel. Meeting 9/3 with Astrid for specific details of expected changes.
 1. Migrate Stage and PRD to 3.1.0
    * The `3.1.0` release includes the new RDF Resource Templates and using MongoDB for the backend datastore, replacing Trellis
 
