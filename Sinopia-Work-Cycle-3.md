@@ -10,7 +10,7 @@ Main tasks for this work-cycle include:
 ## Sprint 2 (August 28 to September 10)
 1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
    * Replace current drop-down list of results in the `InputLookupQA`, `InputListLOC`, and `InputLookupSinopia` components
-   * Final decision if this will be a modal or expanded panel -- (**leaning toward keeping the design as a modal because it has been tested with users and may be easier to supporting tab order.
+   * Final decision if this will be a modal or expanded panel -- (*leaning toward keeping the design as a modal because it has been tested with users and may be easier to supporting tab order.)
 1. [RDF-to-MARC Workflow](https://github.com/LD4P/sinopia/issues/290)
    * Research options for hosting (currently an AWS Lambda)
    * Research and select approach for sending multiple entities to be converted to one or more MARC21 records
