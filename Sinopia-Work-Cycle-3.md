@@ -19,7 +19,15 @@ Main tasks for this work-cycle include:
    * Ticket new tests needed for Trellis to Mongo-DB and Templates as Resources work
 
 ## Sprint 2 (August 28 to September 10)
-1. [QA/Lookup Modal]()
-1. RDF-to-MARC Workflow
-1. Left navigation
+1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
+   * Replace current drop-down list of results in the `InputLookupQA`, `InputListLOC`, and `InputLookupSinopia` components
+   * Final decision if this will be a modal or expanded panel -- (**leaning toward keeping the design as a modal because it has been tested with users and may be easier to supporting tab order.
+1. [RDF-to-MARC Workflow](https://github.com/LD4P/sinopia/issues/290)
+   * Research options for hosting (currently an AWS Lambda)
+   * Research and select approach for sending multiple entities to be converted to one or more MARC21 records
+   * Start work for implementation based on the above research spike
+1. [Left navigation](https://github.com/LD4P/sinopia/issues/294) and [Right Panel](https://github.com/LD4P/sinopia/issues/300)
+   * Based on LOC designs, start implementing left navigation panel that displays all sections in the record with corresponding form appearing in right panel.
+   * Style and possible functionality changes in the right panel.
 1. Migrate Stage and PRD to 3.1.0
+   * The `3.1.0` release includes the new RDF Resource Templates and using MongoDB for the backend datastore, replacing Trellis
