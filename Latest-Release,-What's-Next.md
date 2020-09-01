@@ -1,35 +1,23 @@
-_Release 2.0 is our most recent significant release. Point versions (such as 2.0.2) will be released approximately weekly to keep up with various dependencies, to fix significant bugs, and to incorporate new sources or fixes from [Questioning Authority](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)._
+# Release 3.1.0 
+_coming soon to Production_
 
-# Fixes and additions since Release 2.0 (as of 02-April-2020)
-* Fixed bug where URIs that were manually entered in a lookup field (instead of selected from lookup) were not being serialized correctly. (A related issue still exists where an extraneous label is created: https://github.com/LD4P/sinopia_editor/issues/2126)
-* Fixed bug where where closing a resource template when multiple resource templates were open was closing the wrong one
-* Added copyright and registered symbols to component for selecting diacritics and other symbols
-* Added new Questioning Authority lookup sources: CERL, Ligatus, and ISNI
-* Added lookups for MeSH subauthorities and fixed an issue with publication type subauthority
+**New features**
+* Switching to MongoDB as data storage and management layer; no longer using Trellis. MongoDB is more widely used than Trellis and will provide a stronger foundation for future improvements.
+* Templates (a.k.a. Resource Templates) are now treated as Resources, so they can be created and edited directly within the Sinopia Editor. 
+  * Added button to create "New Template"
+  * Added "pencil" and copy buttons to Resource Templates tab to allow changing and copying existing Templates
+  * Added a new property attribute "ordered" to support preserving the order of fields in a Template; this has the added bonus of being able to support ordering when cataloging
+  * Created a Sinopia vocabulary that expresses how to create Templates
 
-# Release 2.0 (09-December-2019)
-_plus_ Profile Editor Release 0.5.2, Exporter Release 1.0.0, and Indexing Pipeline Release 1.0.0
-
-_This is the final release for Sinopia Work Cycle 2 (September 23 - December 6, 2019) and completes [Milestone 5](https://github.com/LD4P/sinopia/issues/168), as well as feature requests and bug fixes identified by users after cataloging with Release 1.0_
-* "Create New" dropdown menu on fields that are lookups to Sinopia BIBFRAME Instances or Works shows full label and ID of Resource Templates; and shows all (up to 250) matching items.
-* New component lets you select diacritics from a character map; many languages available.
-* Images are included in extended context for Search results.
-* In Search results, the URI of the resource is always displayed for Sinopia and external sources,
-
-# Release 1.7 (03-December-2019)
-* In Edit window, layout is fluid so panels are shown in 1, 2, or 3 columns depending on width of window.
-* For lookup fields with multiple sources of lookups, you can select which of the possible sources you want to use, so you focus on results from the sources you want to search.
-* If you use Save button at bottom of screen, automatic scrolling takes you to top so you see the Save confirmation.
-* On Resource Templates tab, paging allows you to browse the whole list.
-* Filter Sinopia search results by group or by class.
-* Numerous UX improvements.
-* Bug fixes
-  * "Create New" menu no longer displayed for Sinopia "all resources" lookup.
-  * Fixed issue where some characters with diacritics were not being found in searches.
+* Known issues and feature requests (number links to issue)
+  * Remove link to *Profile Editor* [2393](https://github.com/LD4P/sinopia_editor/issues/2393)
+  * Change to Templates aren't visible without hard refresh [2374](https://github.com/LD4P/sinopia_editor/issues/2374)
+  * When you delete a non-required field with a default, and then add the field again, the default is no longer there [2373](https://github.com/LD4P/sinopia_editor/issues/2373)
+  * Default values don't appear in literal and lookup fields that are marked required [2371](https://github.com/LD4P/sinopia_editor/issues/2371)
+  * When creating properties of type lookup, offer a dropdown/typeahead of all the lookups we support [2364](https://github.com/LD4P/sinopia_editor/issues/2364)
+  * When creating property templates of type "Nested resource", offer lookup of existing templates [2360](https://github.com/LD4P/sinopia_editor/issues/2360)
+  * UX for re-ordering values in ordered field [2358](https://github.com/LD4P/sinopia_editor/issues/2358)
+  * Error when trying to edit template from Recently Used list [2362](https://github.com/LD4P/sinopia_editor/issues/2362]
+  * When you type a literal value and don't hit Enter, Sinopia doesn't save the value [2361](https://github.com/LD4P/sinopia_editor/issues/2361)
 
 _Earlier release notes are [here](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)_
-
-# What's Next?
-- Sinopia development is now in maintenance mode. 
-  - If you find bugs, please fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=). Bugs will be triaged and work-stoppage issues will be fixed.
-  - If you have suggestions for new features or enhancements, please continue to open [feature requests](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=). These will be reviewed at the beginning of the next Work Cycle.
