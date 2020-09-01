@@ -1,11 +1,11 @@
-Welcome to the Help pages for Sinopia, the LD4P2 Sandbox Environment.
+Welcome to the Help pages for Sinopia, the [LD4P](http://ld4p.org) Linked Data Cataloging Tool.
 
 # How to get help
 There are several ways to get help or report an issue. Use the one that works best for you:
 - Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](http://bit.ly/joinld4slack))
+- Send an email to sinopia-users@googlegroups.com, the [Sinopia User Group mailing list](https://groups.google.com/g/sinopia-users) 
 - To ask your question privately, email sinopia_admin@stanford.edu
 - To report an issue directly to the development team, fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=)
 - To request a new feature, fill out a [feature request](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=)
-- For questions related to cataloging, send an email to the [Sinopia catalogers listserv](https://listserv.loc.gov/cgi-bin/wa?A0=PCCTG1)
-- For help related specifically to lookups in Sinopia, see also [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
+- For help related specifically to lookups in Sinopia, see [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 - For issues related to specific LD4P templates and how they are configured (for example, to request a new field), see [Enhancement requests and Issues with LD4P profiles and resource templates](https://github.com/LD4P/ld4ptemplates/projects/1)
