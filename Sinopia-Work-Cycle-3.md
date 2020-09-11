@@ -8,10 +8,13 @@ Main tasks for this work-cycle include:
 * RDF-to-MARC operational conversion
 
 ## Sprint 3 (September 11 to September 24)
+1. Release `3.2.0` to Stage for User Acceptance Tests
+   * Terraform and AWS services changes (coordinate with Ops)
+   * Migrate Templates and Resources
+   * Record and prioritize bugs
 1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
-1. Release `3.x.0` to Stage 
-  * Terraform and AWS services changes (coordinate with Ops)
-  * Record and prioritize bugs 
+1. [Left navigation](https://github.com/LD4P/sinopia/issues/294) and [Right Panel](https://github.com/LD4P/sinopia/issues/300) Display
+1. Bug Fixes 
 
 ## Sprint 2 (August 28 to September 10)
 1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
