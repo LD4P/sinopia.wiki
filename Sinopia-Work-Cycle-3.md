@@ -7,6 +7,12 @@ Main tasks for this work-cycle include:
 * Treat resource templates as Sinopia resources
 * RDF-to-MARC operational conversion
 
+## Sprint 3 (September 11 to September 24)
+1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
+1. Release `3.x.0` to Stage 
+  * Terraform and AWS services changes (coordinate with Ops)
+  * Record and prioritize bugs 
+
 ## Sprint 2 (August 28 to September 10)
 1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
    * Replace current drop-down list of results in the `InputLookupQA`, `InputListLOC`, and `InputLookupSinopia` components
