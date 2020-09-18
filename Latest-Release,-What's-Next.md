@@ -1,4 +1,6 @@
 # Release 3.2.0
+## [Demo link](https://youtu.be/fpjFD-jHzbs)
+
 **New features**
 * **Redesigned Editor interface** with left navigation bar for an overview of the whole template, easy access to any field in the template, indication with checkmarks of which fields are completed, and indicated of required fields that have not been completed.
 * **RDF-to-MARC conversion**, to support the goal of integrating Sinopia data with other systems. The conversion works only if the following are true:
@@ -15,6 +17,7 @@
   * Plus any issues from 3.1.0 that are not marked FIXED below.
 
 # Release 3.1.0 
+## [Demo link](https://youtu.be/6FcNaipZV2M)
 
 **New features**
 * Switching to MongoDB as data storage and management layer; no longer using Trellis. MongoDB is more widely used than Trellis and will provide a stronger foundation for future improvements.
