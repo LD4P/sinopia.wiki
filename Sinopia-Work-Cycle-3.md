@@ -7,6 +7,9 @@ Main tasks for this work-cycle include:
 * Treat resource templates as Sinopia resources
 * RDF-to-MARC operational conversion
 
+## Sprint 4 (September 24 to October 9)
+1. 
+
 ## Sprint 3 (September 11 to September 24)
 1. Release `3.2.0` to Stage for User Acceptance Tests
    * Terraform and AWS services changes (coordinate with Ops)
