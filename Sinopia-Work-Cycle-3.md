@@ -9,6 +9,7 @@ Main tasks for this work-cycle include:
 
 ## Sprint 4 (September 24 to October 9)
 1. Bug fixes
+1. [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
 1. 
 
 ## Sprint 3 (September 11 to September 24)
