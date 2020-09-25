@@ -8,6 +8,7 @@ Main tasks for this work-cycle include:
 * RDF-to-MARC operational conversion
 
 ## Sprint 4 (September 24 to October 9)
+1. Bug fixes
 1. 
 
 ## Sprint 3 (September 11 to September 24)
