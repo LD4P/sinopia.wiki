@@ -9,11 +9,12 @@ Main tasks for this work-cycle include:
 
 ## Sprint 4 (September 24 to October 9)
 1. Bug fixes and usability enhancements
-1. Finish [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
-1. Remove `InputListLOC` component once LOC vocabularies are available through QA
-1. Finish [Left navigation](https://github.com/LD4P/sinopia/issues/294) and [Right Panel](https://github.com/LD4P/sinopia/issues/300) Display
+   1. Finish [QA/Lookup Modal](https://github.com/LD4P/sinopia/issues/292)
+   1. Remove `InputListLOC` component once LOC vocabularies are available through QA
+   1. Finish [Left navigation](https://github.com/LD4P/sinopia/issues/294) and [Right Panel](https://github.com/LD4P/sinopia/issues/300) Display
 1. Export working
 1. Migrate `3.x.x` to Production
+1. Begin personalization
 
 ## Sprint 3 (September 11 to September 24)
 1. Release `3.2.0` to Stage for User Acceptance Tests
