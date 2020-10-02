@@ -1,4 +1,5 @@
 # Releases 3.3 and 3.4 (02-October-2020 on stage.sinopia.io)
+## [Demo of features](https://youtu.be/NZnalLc5wL4) | [Demo of API](https://youtu.be/VD3CWWNZ5iU)
 
 **New features**
  * Sinopia API allows other systems to request data (https://ld4p.github.io/sinopia_api/)
