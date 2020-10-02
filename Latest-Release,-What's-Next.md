@@ -1,3 +1,30 @@
+# Releases 3.3 and 3.4 (02-October-2020 on stage.sinopia.io)
+
+**New features**
+ * Sinopia API allows other systems to request data (https://ld4p.github.io/sinopia_api/)
+ * Lookup results now presented in a larger window for easier reading of context and easier viewing of results from multiple authorities
+ * Can preview a description from Search without having to open it or copy it
+ * User Dashboard shows most recently used Resource Templates, and persists beyond single session
+ * In Editor, all fields shown expanded, to reduce amount of clicking to enter data
+ * In Editor, diacritic chooser now appears directly below the current field
+ * In Search, "Filter by institution" choices increased to 20
+ * In Search and Resource Templates tabs, your search string is saved in the search box
+ * Sinopia vocabulary (the classes and properties Sinopia uses to construct templates) published (https://stage.sinopia.io/vocabulary)
+
+**Selected bug fixes**
+ * Characters from diacritic chooser are now correctly inserted at your cursor's position
+ * Paging now works correctly on Resource Templates tab
+ * Field names wrap and align properly in left nav on Editor
+ * Top-level left nav item now gets checkmark if any of its children have checkmarks
+ * Tooltips now close when you click outside them
+
+**Known issues and feature requests (number links to issue)**
+ * UPDATE: Change to Templates aren't visible without hard refresh: when making changes to an existing Template, you'll likely want to open the template and see how your changes look. When you go to the Resource Templates tab and open your changed template, you won't see the changes **until you do a hard refresh**
+ * After you do a Preview from Search, when you next open a Resource Template, the left nav has disappeared; workaround: do a hard refresh. [2580](https://github.com/LD4P/sinopia_editor/issues/2580)
+ * Backspacing while in diacritic chooser causes the Template to close. [2103](https://github.com/LD4P/sinopia_editor/issues/2103)
+ * Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
+ * Add a spinner to show that Lookups are working while waiting [2567](https://github.com/LD4P/sinopia_editor/issues/2567)
+
 # Release 3.2.0
 ## [Demo link](https://youtu.be/fpjFD-jHzbs)
 
@@ -10,10 +37,10 @@
   * the instanceOf and adminMetadata fields have values that are URIs for Sinopia Instance and AdminMetadata "records" (in other words, not nested templates)
 
 **Known issues and feature requests (number links to issue)**
-  * when field names wrap in left nav, second line should be indented [2447](https://github.com/LD4P/sinopia_editor/issues/2447)
-  * top-level left nav item should be checked if any of its children are marked completed [2409](https://github.com/LD4P/sinopia_editor/issues/2409)
-  * deleting and re-adding a field moves the field to the bottom of the form [2461](https://github.com/LD4P/sinopia_editor/issues/2461)
-  * when you remove a selected value from a required lookup field, you are not prevented from saving the record. Sinopia thinks the field is still full. [2462](https://github.com/LD4P/sinopia_editor/issues/2462)
+  * FIXED. when field names wrap in left nav, second line should be indented [2447](https://github.com/LD4P/sinopia_editor/issues/2447)
+  * FIXED. top-level left nav item should be checked if any of its children are marked completed [2409](https://github.com/LD4P/sinopia_editor/issues/2409)
+  * FIXED. deleting and re-adding a field moves the field to the bottom of the form [2461](https://github.com/LD4P/sinopia_editor/issues/2461)
+  * FIXED. when you remove a selected value from a required lookup field, you are not prevented from saving the record. Sinopia thinks the field is still full. [2462](https://github.com/LD4P/sinopia_editor/issues/2462)
   * Plus any issues from 3.1.0 that are not marked FIXED below.
 
 # Release 3.1.0 
@@ -28,13 +55,13 @@
   * Created a Sinopia vocabulary that expresses how to create Templates
 
 **Known issues and feature requests (number links to issue)**
-  * FIXED Remove link to *Profile Editor* [2393](https://github.com/LD4P/sinopia_editor/issues/2393)
-  * Change to Templates aren't visible without hard refresh [2374](https://github.com/LD4P/sinopia_editor/issues/2374)
-  * When you delete a non-required field with a default, and then add the field again, the default is no longer there [2373](https://github.com/LD4P/sinopia_editor/issues/2373)
-  * Default values don't appear in literal and lookup fields that are marked required [2371](https://github.com/LD4P/sinopia_editor/issues/2371)
+  * FIXED. Remove link to *Profile Editor* [2393](https://github.com/LD4P/sinopia_editor/issues/2393)
+  * WON'T FIX. Change to Templates aren't visible without hard refresh [2374](https://github.com/LD4P/sinopia_editor/issues/2374)
+  * FIXED. When you delete a non-required field with a default, and then add the field again, the default is no longer there [2373](https://github.com/LD4P/sinopia_editor/issues/2373)
+  * FIXED. Default values don't appear in literal and lookup fields that are marked required [2371](https://github.com/LD4P/sinopia_editor/issues/2371)
   * When creating properties of type lookup, offer a dropdown/typeahead of all the lookups we support [2364](https://github.com/LD4P/sinopia_editor/issues/2364)
   * When creating property templates of type "Nested resource", offer lookup of existing templates [2360](https://github.com/LD4P/sinopia_editor/issues/2360)
-  * UX for re-ordering values in ordered field [2358](https://github.com/LD4P/sinopia_editor/issues/2358)
+  * DONE. UX for re-ordering values in ordered field [2358](https://github.com/LD4P/sinopia_editor/issues/2358)
   * FIXED. Error when trying to edit template from Recently Used list [2362](https://github.com/LD4P/sinopia_editor/issues/2362]
   * FIXED. When you type a literal value and don't hit Enter, Sinopia doesn't save the value [2361](https://github.com/LD4P/sinopia_editor/issues/2361)
 
