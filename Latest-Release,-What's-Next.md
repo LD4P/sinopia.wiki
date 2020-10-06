@@ -1,3 +1,10 @@
+# Release 3.4.1 (06-October-2020 on stage; release to Production week of 06-October-2020)
+**New features**
+ * Recent searches now appear on Dashboard page
+ * RDF-to-MARC conversion creates 884 field with conversion information
+ * RDF-to-MARC conversion provides more informative errors when conversion fails
+ * On Search tab, a spinner indicates that the search is in progress
+
 # Releases 3.3 and 3.4 (02-October-2020 on stage.sinopia.io)
 ## [Demo of features](https://youtu.be/NZnalLc5wL4) | [Demo of API](https://youtu.be/VD3CWWNZ5iU)
 
