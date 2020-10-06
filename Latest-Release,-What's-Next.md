@@ -1,6 +1,6 @@
 # Release 3.4.1 (06-October-2020 on stage; release to Production week of 06-October-2020)
 **New features**
- * Recent searches now appear on Dashboard page
+ * User's recent searches appear on Dashboard page
  * RDF-to-MARC conversion creates 884 field with conversion information
  * RDF-to-MARC conversion provides more informative errors when conversion fails
  * On Search tab, a spinner indicates that the search is in progress
