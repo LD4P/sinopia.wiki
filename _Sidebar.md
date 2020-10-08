@@ -20,7 +20,7 @@
 
 # Training
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
-- [PCC's Sinopia training plan](https://docs.google.com/document/d/1lrA7za0INAOAZqtkIDmxB35t3ZRfDcsh2rQHG3pPbWw/)
+- [PCC's Sinopia training modules](https://drive.google.com/drive/folders/1agbZVmybf9Df9iSJtaXmD8pWpGfvFJ6N)
 - [For LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 # Release Notes and Sprint Demos
