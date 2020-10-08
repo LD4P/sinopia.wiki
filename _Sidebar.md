@@ -14,7 +14,7 @@
 - [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
 - [Catalog]
 - [Find / Search Data](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
-- [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) *_goes to page outside this help site_
+- [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 
 # Training
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
