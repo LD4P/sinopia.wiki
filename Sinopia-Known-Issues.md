@@ -1,4 +1,4 @@
-**This page will be updated to reflect Sinopia version 3.0. For now, please see known issues listed in [Release Notes](https://github.com/LD4P/sinopia/wiki/Latest-Release%2C-What%27s-Next/)**
+**This page will be updated to reflect Sinopia version 3.5 at the end of the current Work Cycle in October 2020. For now, please see known issues listed in [Release Notes](https://github.com/LD4P/sinopia/wiki/Latest-Release%2C-What%27s-Next/)**
 
 *last updated 11/21/19*
 - See the issue lists ([Sinopia Editor](https://github.com/LD4P/sinopia_editor/issues), [QA current issues](https://github.com/LD4P/qa_server/projects/1*), [Profile Editor](https://github.com/LD4P/sinopia_profile_editor/issues), [general](https://github.com/LD4P/sinopia/issues)) for complete list of known issues.
