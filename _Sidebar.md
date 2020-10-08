@@ -32,6 +32,4 @@
 - [Architecture components by milestone](https://docs.google.com/drawings/d/1rDvLpVOXUNTiu-cpelHMzA3Bz6shVon4FsaTtPSwSew/)
 # Technical Docs
 - [Architecture](https://ld4p.github.io/sinopia/)
-- [Code4Lib Preconference](https://github.com/LD4P/sinopia/wiki/Code4Lib-2019-Pre-conference)
-- [Auth Working Notes](https://github.com/LD4P/sinopia/wiki/Authz-&-Authn-Working-Notes)
 - [MVC Refactor of BFE](https://github.com/LD4P/sinopia/wiki/MVC-Refactoring-of-BFE)
