@@ -27,9 +27,5 @@
 - [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next)
 - [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
 - [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
-# Timeline
-- [Milestones](https://docs.google.com/document/d/1XpiH3OCygbnxEMuzGmpDFpXX_wV9SOAWY5y2ywXGmfg/)
-- [Architecture components by milestone](https://docs.google.com/drawings/d/1rDvLpVOXUNTiu-cpelHMzA3Bz6shVon4FsaTtPSwSew/)
 # Technical Docs
 - [Architecture](https://ld4p.github.io/sinopia/)
-- [MVC Refactor of BFE](https://github.com/LD4P/sinopia/wiki/MVC-Refactoring-of-BFE)
