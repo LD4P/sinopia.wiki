@@ -1,3 +1,5 @@
+## **This page is outdated and will be updated soon (October 2020)**
+
 See also [QA Troubleshooting](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia#doing-your-own-qa-troubleshooting)
 
 ## Error messages when trying to open a Resource Template in the Linked Data Editor
