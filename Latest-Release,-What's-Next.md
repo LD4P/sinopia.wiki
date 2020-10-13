@@ -1,3 +1,31 @@
+# Release 3.5.0 (13-October-2020 on all environments)
+### Dashboard ###
+ * Shows recent searches and recently modified resources
+
+### Lookups ###
+ * Search begins when you hit Lookup button, not automatically, producing faster results
+ * All results shown with paging, not just top 8 results
+ * Result counts shown
+ * Diacritic chooser available
+ * Lookup panel no longer a modal window
+ * Spinner shows that a search in progress
+ * For fields with dropdown list of values, values are sorted alphabetically
+
+### Template creation and editing ###
+ * For lookup fields, choose external authority sources from a menu of all available sources
+ * For fields with nested templates, select a template by searching for existing templates by title, author or ID
+
+### RDF-to-MARC conversion ###
+ * Conversion ignores strings where it expects URIs, rather than producing an error
+ * MARC button and menu items apply only to current visible template, rather than persisting when you switch among templates
+
+### Additional fixes ###
+ * Backspacing while in diacritic chooser no longer causes template to close
+
+### Known issues / in progress ###
+ * Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
+
+
 # Release 3.4.1 (06-October-2020 on stage; release to Production week of 06-October-2020)
 **New features**
  * User's recent searches appear on Dashboard page
@@ -28,10 +56,10 @@
 
 **Known issues and feature requests (number links to issue)**
  * UPDATE: Change to Templates aren't visible without hard refresh: when making changes to an existing Template, you'll likely want to open the template and see how your changes look. When you go to the Resource Templates tab and open your changed template, you won't see the changes **until you do a hard refresh**
- * After you do a Preview from Search, when you next open a Resource Template, the left nav has disappeared; workaround: do a hard refresh. [2580](https://github.com/LD4P/sinopia_editor/issues/2580)
- * Backspacing while in diacritic chooser causes the Template to close. [2103](https://github.com/LD4P/sinopia_editor/issues/2103)
+ * FIXED After you do a Preview from Search, when you next open a Resource Template, the left nav has disappeared; workaround: do a hard refresh. [2580](https://github.com/LD4P/sinopia_editor/issues/2580)
+ * FIXED Backspacing while in diacritic chooser causes the Template to close. [2103](https://github.com/LD4P/sinopia_editor/issues/2103)
  * Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
- * Add a spinner to show that Lookups are working while waiting [2567](https://github.com/LD4P/sinopia_editor/issues/2567)
+ * DONE Add a spinner to show that Lookups are working while waiting [2567](https://github.com/LD4P/sinopia_editor/issues/2567)
 
 # Release 3.2.0
 ## [Demo link](https://youtu.be/fpjFD-jHzbs)
@@ -67,8 +95,8 @@
   * WON'T FIX. Change to Templates aren't visible without hard refresh [2374](https://github.com/LD4P/sinopia_editor/issues/2374)
   * FIXED. When you delete a non-required field with a default, and then add the field again, the default is no longer there [2373](https://github.com/LD4P/sinopia_editor/issues/2373)
   * FIXED. Default values don't appear in literal and lookup fields that are marked required [2371](https://github.com/LD4P/sinopia_editor/issues/2371)
-  * When creating properties of type lookup, offer a dropdown/typeahead of all the lookups we support [2364](https://github.com/LD4P/sinopia_editor/issues/2364)
-  * When creating property templates of type "Nested resource", offer lookup of existing templates [2360](https://github.com/LD4P/sinopia_editor/issues/2360)
+  * DONE When creating properties of type lookup, offer a dropdown/typeahead of all the lookups we support [2364](https://github.com/LD4P/sinopia_editor/issues/2364)
+  * DONE When creating property templates of type "Nested resource", offer lookup of existing templates [2360](https://github.com/LD4P/sinopia_editor/issues/2360)
   * DONE. UX for re-ordering values in ordered field [2358](https://github.com/LD4P/sinopia_editor/issues/2358)
   * FIXED. Error when trying to edit template from Recently Used list [2362](https://github.com/LD4P/sinopia_editor/issues/2362]
   * FIXED. When you type a literal value and don't hit Enter, Sinopia doesn't save the value [2361](https://github.com/LD4P/sinopia_editor/issues/2361)
