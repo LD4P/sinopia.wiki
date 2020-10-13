@@ -1,4 +1,5 @@
 # Release 3.5.0 (13-October-2020 on all environments)
+## [Demo link](https://youtu.be/ZlBGZLjDBVo)
 ### Dashboard ###
  * Shows recent searches and recently modified resources
 
