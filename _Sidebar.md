@@ -6,23 +6,21 @@
 - [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers-and-known-browser-issues)
 - [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
-
-# How To
-- [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
+- [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
     - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
+- [How to search for data created in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
+
+# Profiles and Templates
 - [Create, Edit, and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/Create,-Edit,-and-Manage-Profiles-and-Resource-Templates)
 - [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/)
 - [Edit Profiles with ATOM](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/)
 - [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
-- [Catalog]
-- [Find / Search Data](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
-- [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 
 # Training
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [PCC's Sinopia training modules](https://drive.google.com/drive/folders/1agbZVmybf9Df9iSJtaXmD8pWpGfvFJ6N)
 - [For LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
-# Release Notes and Sprint Demos
+
 # Technical Docs
 - [Architecture](https://ld4p.github.io/sinopia/)
