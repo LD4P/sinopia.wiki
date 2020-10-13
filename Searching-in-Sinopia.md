@@ -23,7 +23,7 @@ The Sinopia search uses Elasticsearch. Below are some basics on how the search b
 * Multi-word searches are not phrase searches; to treat your search as a phrase, use quotation marks.
   - Example: `french history` finds `French history pamphlets` and `Pamphlets from the French Revolution, a history` but `"french history"` finds `French history pamphlets` and not `Pamphlets from the French Revolution, a history`
 
-For more details on the Elasticsearch service we are using see [Elasticsearch Reference [6.3] » Query DSL » Full text queries » Simple Query String Query] (https://www.elastic.co/guide/en/elasticsearch/reference/6.3/query-dsl-simple-query-string-query.html). Sinopia uses the default settings, except for the default operator, which in Sinopia is AND (not OR).
+For more details on the Elasticsearch service we are using see [Elasticsearch Reference [7.4] » Query DSL » Full text queries » Simple Query String Query] (https://www.elastic.co/guide/en/elasticsearch/reference/7.4/query-dsl-simple-query-string-query.html). Sinopia uses the default settings, except for the default operator, which in Sinopia is AND (not OR).
 
 ## Searching for external data via Questioning Authority
 _coming soon_
