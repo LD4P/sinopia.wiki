@@ -8,7 +8,7 @@
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 - [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
     - [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions)
-- [How to search for data created in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
+- [How to search in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
 
 # Profiles and Templates
 - [Create, Edit, and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/Create,-Edit,-and-Manage-Profiles-and-Resource-Templates)
