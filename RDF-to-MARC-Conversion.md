@@ -4,6 +4,12 @@ It is considered a basic converter, in other words, it does not produce a full M
 
 Technical details are here: https://github.com/LD4P/rdf2marc
 
+### How to Use the Converter in Sinopia
+* From a description in the Editor (see below for description requirements), click the MARC button and select "Request MARC conversion" from the menu
+* When conversion finishes, the menu button will turn from blue to green (successful) or red (conversion failed).
+* If conversion is successful, click the MARC button again to see a preview of the MARC and to download it
+* If conversion fails, use the error message and requirements below to troublehsoot
+
 ### Requirements
 The conversion works only if the following are true:
 * Your RDF description is from a template whose class is BIBFRAME Instance http://id.loc.gov/ontologies/bibframe/Instance
