@@ -1,6 +1,6 @@
 Sinopia has an RDF-to-MARC conversion module called rdf2marc, accessible from the MARC menu in the Editor.
 
-It is considered an "operational" converter, in other words, it does not produce a full MARC record.
+It is considered a basic converter, in other words, it does not produce a full MARC record, but a MARC record that meets these [requirements for an "operational" MARC record](https://docs.google.com/spreadsheets/d/1Cg0aXgh4fqFTLkxw0D9xeiHrYFqHPI3xgt666CqZ-lY/edit#gid=556150058) that can support basic ILS functions.
 
 Technical details are here: https://github.com/LD4P/rdf2marc
 
@@ -13,8 +13,8 @@ The conversion works only if the following are true:
 * The referenced adminMetadata template uses the yyyy-mm-dd date format
 
 ### What is Converted
-To see a list of MARC fields that are converted (where data is available and in expected format):
-https://github.com/LD4P/rdf2marc/tree/master/lib/rdf2marc/model2marc
+This doc lists the MARC fields that are converted (where data is available and in expected format):
+https://github.com/LD4P/rdf2marc/blob/master/lib/rdf2marc/model2marc/record.rb
 
 ### Other info
  * Where the converter expects a URI but finds a literal, the literal is ignored
