@@ -1,3 +1,9 @@
+# Post-Work-Cycle updates
+### RDF-to-MARC conversion ### (16-Oct-2020 on all environments)
+ * Where possible, literals are now mapped to MARC instead of ignored
+ * Creates fields 650 and 856
+ * URIs for complex subject headings are now mapped instead of ignored
+
 # Release 3.5.0 (13-October-2020 on all environments)
 ## [Demo link](https://youtu.be/ZlBGZLjDBVo)
 ### Dashboard ###
