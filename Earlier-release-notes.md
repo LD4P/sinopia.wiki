@@ -12,7 +12,7 @@ _This is the final release for Sinopia Work Cycle 2 (September 23 - December 6, 
 * "Create New" dropdown menu on fields that are lookups to Sinopia BIBFRAME Instances or Works shows full label and ID of Resource Templates; and shows all (up to 250) matching items.
 * New component lets you select diacritics from a character map; many languages available.
 * Images are included in extended context for Search results.
-* In Search results, the URI of the resource is always displayed for Sinopia and external sources,
+* In Search results, the URI of the resource is always displayed for Sinopia and external sources.
 
 # Release 1.7 (03-December-2019)
 * In Edit window, layout is fluid so panels are shown in 1, 2, or 3 columns depending on width of window.
