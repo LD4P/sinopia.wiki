@@ -23,4 +23,5 @@
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
 # Technical Docs
+- [Sinopia API](https://ld4p.github.io/sinopia_api/)
 - [Architecture](https://ld4p.github.io/sinopia/)
