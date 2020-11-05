@@ -1,0 +1,25 @@
+This page includes a release checklist for the Sinopia Product Owner plus documentation on other Product Owner tasks.
+
+# Sprint-end and release tasks
+1. Review new features and bug fixes for this sprint/release. Ways to keep track of what to review:
+   * As it happens, by watching tickets as they are completed during the sprint
+   * Look back at sprint ticket/goals (example: https://github.com/LD4P/sinopia/wiki/Sinopia-Work-Cycle-3)
+   * Review issues / pull requests completed since previous sprint/release
+   * Via Github or Zenhub search for closed tickets and sort by date
+   * In Github, to search closed issues updated after a certain date, use a query like: is:issue is:closed sort:updated-desc updated:>=2020-09-15
+2. Test new features and verify fixes
+   * Identify what to test. Ideally do this during sprint, or use the suggested tips above.
+   * Tip: use a sheet like this to track tests when there are a lot: https://docs.google.com/spreadsheets/d/1wlJGBYcsglnB6kyZLtqxPa5buVrlwvuohK-_F4hPiC8/
+   * Identify good examples to show in a demo while reviewing and testing features and fixes.
+   * Report any bugs found.
+3. Write text for home page with release highlights. Tech lead will ask for home page text when completing release checklist.
+4. Write release notes for this [wiki page](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next) including known issues. Move older release notes to the [earlier releases page](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes).
+5. Plan demo. It's helpful to write a demo script.
+6. Record demo using Zoom or other screen capture tool.
+7. Publish demo video to [Sinopia playlist on Stanford YouTube channel](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn). Add demo video link to release notes page.
+8. Tell users about the release and invite feedback, on #sinopia Slack channel (LD4 Workspace) and user email list (sinopia-users Google group).
+9. When appropriate (Work Cycle end for example) send summary to internal groups.
+
+# Product Owner additional info
+* To update the Help menu in the Sinopia application, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
+* To organize open issues by category and priority, as a way to prepare for a Work Cycle, use a board like this: https://github.com/orgs/LD4P/projects/5
