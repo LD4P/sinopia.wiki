@@ -3,7 +3,7 @@
 - [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next)
 - [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
 - [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
-- [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers-and-known-browser-issues)
+- [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers)
 - [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 - [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
