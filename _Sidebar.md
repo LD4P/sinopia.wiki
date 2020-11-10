@@ -9,6 +9,7 @@
 - [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
 - [How to search](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
 - [RDF to MARC conversion](https://github.com/LD4P/sinopia/wiki/RDF-to-MARC-Conversion)
+- [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
 
 # Profiles and Templates
 - [Create, Edit, and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/Create,-Edit,-and-Manage-Profiles-and-Resource-Templates)
