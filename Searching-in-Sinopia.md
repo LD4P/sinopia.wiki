@@ -1,5 +1,5 @@
 There are two kinds of data you can search for in Sinopia:
-1. data created in Sinopia (metadata entered in a Resource Template and saved in Sinopia)
+1. data created in Sinopia (data entered in a Resource Template and saved in Sinopia)
 2. external data accessible via the Questioning Authority service, searchable for purposes of copying the data to start a new description in Sinopia
 
 The two kinds of searches behave differently because they use different services.
