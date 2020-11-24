@@ -7,6 +7,7 @@ The two kinds of searches behave differently because they use different services
 ## Searching for data created in Sinopia
 The Sinopia search uses Elasticsearch. Below are some basics on how the search behaves and the options you have for constructing searches. If you have suggestions for improving how the search works, please [open a feature request](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=).
 * All literal data is searched, from any field.
+* The default sort order for results is by relevance.
 * Matches found in title fields are ranked more highly than other matches. Title fields are those fields that are the object of the following properties:
      - RDA has preferred title of work: http://rdaregistry.info/Elements/w/P10223 
      - RDA has preferred title of expression: http://rdaregistry.info/Elements/e/P20315 
