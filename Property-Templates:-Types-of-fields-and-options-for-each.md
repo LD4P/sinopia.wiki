@@ -72,10 +72,27 @@ Looking at each property type in detail:
 * Select "literal" if you expect the cataloger to enter a literal value.
 
 ### Nested resource
-* Select "nested resource" 
+* Select "nested resource" if the object of your field will be "context node". In other words, the object is a node that is itself the subject of some statements. For example, a Work has a Contributor, and the Contributor has a Role. If the Work has more than one Contributor, a flat list of fields can’t express which Role goes with which Contributor. This type of situation is handled by embedding one template in another so that you end up with a set of fields that stays together and works as a unit.
+* You'll select which template to nest farther down in the template configuration.
+* Note that you can nest multiple levels of templates. So you could nest template B in template A, while template B itself nests template C.
+
 ### URI or Lookup
+* Select "uri or Lookup" for either of two situations: (1) the object of your field should be a URI entered by the cataloger; or (2) the field should be displayed as a lookup for the cataloger to select a URI and label from an external source of URIs.
+
+The rest of the template configuration involves specifying attributes for the type of property you selected. Note that Sinopia doesn't enforce that you specify the appropriate attributes for your property type. You could fill in URI attributes on a literal property, but you will end up with unexpected results.
 
 ## Literal attributes
+* The only attribute that is relevant for property type "literal" is "Defaults". To give your field a default value, enter it here. When used for cataloging, this field will already be filled in with the default value, which the cataloger can then leave as is or change.
+
 ## URI attributes
+* If you chose property type "uri or lookup" and you are expecting a URI in this field, then the only attribute that is relevant is "Defaults". To give your field a default value, enter it here. When used for cataloging, this field will already be filled in with the default value, which the cataloger can then leave as is or change.
+
 ## Lookup attributes
+* If you chose property type "uri or lookup" and you want this field to be displayed as a lookup to an external source of URIs, you need to specify what that external source is. You do this in "Authorities".
+* Sinopia uses the Questioning Authority lookup service. To read more, see [this page](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia).
+* From the dropdown, select the authority you want to use.
+* A field can be a lookup to multiple authorities. To select an additional authority, click the dropdown again and select another authority.
+* You can also specify a default URI and label for a lookup field. This results in a field with a value already entered, but which also lets the cataloger do a lookup, like this:
+https://github.com/LD4P/sinopia/blob/master/assets/img/lookupdefault.png
+
 ## Nested resource attributes
