@@ -23,3 +23,5 @@ And when filled in will look like this:
 And when previewed, will result in these statements, where <> represents the URI that will be assigned by Sinopia to this instance (little i) of Class <Thing>:
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/RDFPreview1-800px.png)
+
+Once the data entered in the form is saved, Sinopia replaces <> with a newly minted URI.
