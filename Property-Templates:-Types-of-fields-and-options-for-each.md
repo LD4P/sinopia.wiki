@@ -96,6 +96,7 @@ The rest of the template configuration involves specifying attributes for the ty
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/lookupdefault.png)
 
 ## Nested resource attributes
-
+* If you chose property type "nested resource", here's where you choose the other template to nest.
+* You can nest more than one template here
 
 Short story: there's lots of flexibilty in how you configure things, but Sinopia does not check that you've selected the right attributes for your field type. So if you get unexpected results, check your template again.
