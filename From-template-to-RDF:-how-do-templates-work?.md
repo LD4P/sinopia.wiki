@@ -20,7 +20,7 @@ And when filled in will look like this:
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/FormAboutaThingFilledIn800px.png)
 
-And when previewed, will result in these statements, where <> represents the URI that will be assigned by Sinopia to this instance (little i) of Class <Thing>:
+And when previewed, will result in these statements, where <> represents the URI that will be assigned by Sinopia to this instance of Class <Thing>:
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/RDFPreview1-800px.png)
 
