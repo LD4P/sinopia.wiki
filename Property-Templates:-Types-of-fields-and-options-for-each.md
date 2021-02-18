@@ -50,9 +50,31 @@ So if you leave Property attributes alone, the resulting field will be optional 
 Looking at each attribute in detail:
 ### Required / optional
 * If you want Sinopia to enforce that a field be filled in during cataloging, select the "required" attribute from the dropdown.
-* The field will be displayed with an asterisk, and Sinopia will check that the field is filled in when the cataloger tries to save.
+* The field will be displayed with an asterisk, and Sinopia will check that the field is filled in when the cataloger tries to save. In this example, the Name field is required, and if the cataloger tries to Save without filling it in, Sinopia gives an error message.
+
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/Required.png)
+
+### Repeatable / not repeatable
+* If you want a cataloger to be able to enter more than one value in a field, select the "repeatable" attribute from the dropdown.
+
+### Ordered / not ordered
+* For repeatable fields, if you want Sinopia to retain the order of the repeated values, select the "ordered" attribute from the dropdown.
+* When the repeated values are saved, Sinopia will use the RDF "first" and "rest" syntax to order the entered values.
+* Although this attribute is nonsensical for a non-repeatable field, it is possible to configure a field as both "non-repeatable" and "ordered" without getting an error.
+* Note that there is currently not an easy way for te cataloger to **re**-order entered values.
 
 ## Property type
+* Sinopia supports several field types, and here's where you specify what type of field you want. In other words, what kind of object is expected by this property. The types are literal, nested resource, URI, and lookup.
+* Property type is required.
+
+Looking at each property type in detail:
+### Literal
+* Select "literal" if you expect the cataloger to enter a literal value.
+
+### Nested resource
+* Select "nested resource" 
+### URI or Lookup
+
 ## Literal attributes
 ## URI attributes
 ## Lookup attributes
