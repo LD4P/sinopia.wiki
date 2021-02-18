@@ -28,6 +28,7 @@ Below are tips on filling in each metadata field.
 * Enter a label that describes the template.
 * The Template Label will be displayed on the Resource Templates tab in the Label/ID column, and will be searchable there.
 * Template Label is required.
+* Templates are listed in order alphabetically by Label on the Resource Templates tab, and in other locations in Sinopia. To make it easier for catalogers to find PCC-endorsed templates, those template Labels start with an underscore (_) so they will sort first.
 * There are no requirements for how to construct the label, but the Sinopia Profiles Working Group's [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) document, while written for an earlier version of Sinopia, has guidelines for the best way to formulate a Label.
 
 ## Author
