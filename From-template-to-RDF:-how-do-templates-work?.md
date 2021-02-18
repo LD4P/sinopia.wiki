@@ -12,16 +12,14 @@ The data entered in Field 2 will be the object of property <hasAddress>.
 The data entered in Field 3 will be the object of property <hasPhone>.
 ```
 
-Then the form might look like this:
-Thing
-Name___
-Address___
-Phone___
+Then the form will look like this:
 
-And when filled in like this:
-Screenshot of it saved.
-and saved, will result in these statements, where <newURI> is the URI assigned by Sinopia to this instance (little i) of Class <Thing>:
-<newURI> <hasName> ”Marta” .
-<newURI> <has Address> ”Main Street” .
-<newURI> <hasPhone>  ”555-1212” .
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/FormAboutaThing800px.png)
 
+And when filled in will look like this:
+
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/FormAboutaThingFilledIn800px.png)
+
+And when previewed, will result in these statements, where <> represents the URI that will be assigned by Sinopia to this instance (little i) of Class <Thing>:
+
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/RDFPreview1-800px.png)
