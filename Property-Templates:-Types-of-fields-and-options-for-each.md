@@ -93,6 +93,9 @@ The rest of the template configuration involves specifying attributes for the ty
 * From the dropdown, select the authority you want to use.
 * A field can be a lookup to multiple authorities. To select an additional authority, click the dropdown again and select another authority.
 * You can also specify a default URI and label for a lookup field. This results in a field with a value already entered, but which also lets the cataloger do a lookup, like this:
-https://github.com/LD4P/sinopia/blob/master/assets/img/lookupdefault.png
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/lookupdefault.png)
 
 ## Nested resource attributes
+
+
+Short story: there's lots of flexibilty in how you configure things, but Sinopia does not check that you've selected the right attributes for your field type. So if you get unexpected results, check your template again.
