@@ -30,7 +30,7 @@ In our simple example, we have three fields (Name, Address, Phone), so there are
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/SimpleTemplateBottom800px.png)
 
-Together, the template metadata and the property templates, generate this form for a user to catalog:
+Together, the template metadata and the property templates generate this form for a user to catalog:
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/FormAboutaThing800px.png)
 
