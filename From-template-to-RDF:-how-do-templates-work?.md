@@ -6,7 +6,8 @@ Every field on the form, when filled in, will create an RDF statement, where the
 
 For example, if your template says something like:
 
-```This template is for an instance of class <Thing>.
+```
+This template is for an instance of class <Thing>.
 The data entered in Field 1 will be the object of property <hasName>.
 The data entered in Field 2 will be the object of property <hasAddress>.
 The data entered in Field 3 will be the object of property <hasPhone>.
@@ -20,8 +21,10 @@ And when filled in will look like this:
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/FormAboutaThingFilledIn800px.png)
 
-And when previewed, will result in these statements, where <> represents the URI that will be assigned by Sinopia to this instance of Class <Thing>:
+And when previewed, will result in these statements, where `<>` represents the URI that will be assigned by Sinopia to this instance of class \<Thing>:
 
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/RDFPreview1-800px.png)
 
-Once the data entered in the form is saved, Sinopia replaces <> with a newly minted URI.
+Once the data entered in the form is saved, Sinopia replaces `<>` with a newly minted URI.
+
+Next: Looking at a simple example template
