@@ -1,4 +1,4 @@
-The following attempts to explain how a template works from the perspective of: What RDF do you, as the template creator, eventually want to be the result of someone using your template in cataloging?
+The following attempts to explain how a template works from the perspective of: How do I, as a template creator, create a form for a cataloger to declare a thing to be an instance (little "i") of a Class, and then make a bunch of statements about the thing? In other words, what RDF do you, as the template creator, eventually want to be the result of someone using your template in cataloging?
 
 A template gives Sinopia instructions for creating a form. (This form, in turn, holds instructions for a cataloger or metadata creator: it tells which fields to fill out, which are required, which sources to use for URIs, suggested default values, and help text about fields.)
 
