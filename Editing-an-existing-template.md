@@ -8,3 +8,4 @@ To make changes to an existing template
 4. Make your changes and save.
 5. Caution: Don't try to create a new template in this manner by changing the Template ID. It won't work. Instead, start by [**copying** a template](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point).
 6. Additional caution: After you make changes to an existing template, you'll likely want to open it for cataloging to see how the changes look. Return to the Resource Templates tab and do a **hard refresh** to make sure you see not only the changes to template metadata displayed on that tab, but to make sure that when you open the template for cataloging (by click on Template Label/ID), you'll see the changes you just made.
+7. Even more caution: There's no way to see what templates might nest the template you're using, or where it was already used in Sinopia for cataloging. So if you change things, data already cataloged might not have a place to go.
