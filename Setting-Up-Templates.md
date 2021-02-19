@@ -9,7 +9,7 @@ Sinopia already has some templates for your use, so it’s entirely possible and
 
 This documentation is for those who want to make new templates (forms), and for those who need to make changes to existing templates. Again, to fill in a form (to catalog something), you do **not** need these instructions. Instead, you might like to follow the [PCC Sinopia Training Modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy), which, although targeted towards users from the [PCC (Program for Cooperative Cataloging)](https://www.loc.gov/aba/pcc/) community, has lots of tips on how to use Sinopia for cataloging.
 
-This documentation on Setting Up Templates assumes that you know how to navigate through Sinopia and fill in the different kinds of fields Sinopia has. If you need help with these tasks, see the [PCC Sinopia Training Modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy).
+This documentation on Setting Up Templates assumes that you know how to navigate through Sinopia and fill in the different kinds of fields Sinopia has. If you need help with these tasks, see the [PCC Sinopia Training Modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy). This documentation about templates uses the role "catalogers" to talk about the user who will create a description in Sinopia based on a template, but you could substitute any user who will use Sinopia to create linked data.
 
 # What’s documented here
 * [From template to RDF: how do templates work?](https://github.com/LD4P/sinopia/wiki/From-template-to-RDF:-how-do-templates-work%3F)
