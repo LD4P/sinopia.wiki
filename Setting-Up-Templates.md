@@ -12,4 +12,10 @@ This documentation is for those who want to make new templates (forms), and for 
 This documentation on Setting Up Templates assumes that you know how to navigate through Sinopia and fill in the different kinds of fields Sinopia has. If you need help with these tasks, see the [PCC Sinopia Training Modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy).
 
 # What’s documented here
-coming soon
+* [From template to RDF: how do templates work?](https://github.com/LD4P/sinopia/wiki/From-template-to-RDF:-how-do-templates-work%3F)
+* [A simple example template](https://github.com/LD4P/sinopia/wiki/A-simple-example-template)
+* [Creating a new template](https://github.com/LD4P/sinopia/wiki/Creating-a-new-template)
+* [Template metadata](https://github.com/LD4P/sinopia/wiki/Template-Metadata)
+* [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
+*[Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
+* [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)
