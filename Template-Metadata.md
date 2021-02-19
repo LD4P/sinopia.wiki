@@ -45,3 +45,5 @@ Below are tips on filling in each metadata field.
 * Enter the date the template was created (or last modified--see [Editing an existing template]).
 * Date is not required.
 * Use format yyyy-mm-dd. Sinopia doesn't enforce this format, but it's the only format that will enable the date to be displayed on the Resource Templates tab in the Date column.
+
+Next: [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
