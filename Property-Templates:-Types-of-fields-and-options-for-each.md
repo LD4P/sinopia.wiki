@@ -72,7 +72,7 @@ Looking at each property type in detail:
 * Select "literal" if you expect the cataloger to enter a literal value.
 
 ### Nested resource
-* Select "nested resource" if the object of your field will be "context node". In other words, the object is a node that is itself the subject of some statements. For example, a Work has a Contributor, and the Contributor has a Role. If the Work has more than one Contributor, a flat list of fields can’t express which Role goes with which Contributor. This type of situation is handled by embedding one template in another so that you end up with a set of fields that stays together and works as a unit.
+* Select "nested resource" if the object of your field will be "context node". In other words, the object is a node that is itself the subject of some statements. For example, a Work has a Contributor, and the Contributor has a Role. If the Work has more than one Contributor, a flat list of fields can’t express which Role goes with which Contributor. This type of situation is handled by creating a Contribution template containing a Contributor and the Contributor's Role, and then embedding one template in another so that you end up with a set of fields that stays together and works as a unit.
 * You'll select which template to nest farther down in the template configuration.
 * Note that you can nest multiple levels of templates. So you could nest template B in template A, while template B itself nests template C.
 
@@ -97,6 +97,7 @@ The rest of the template configuration involves specifying attributes for the ty
 
 ## Nested resource attributes
 * If you chose property type "nested resource", here's where you choose the other template to nest.
-* You can nest more than one template here
+* You can nest more than one template here. Example: A Person can have a Home Address and a Work Address. One way to model this is to have a template for class:Person that nests another template for class:Address, and make the Address template repeatable. But if you want each address to be typed with a specific subclass of Address, instead you might make one template for class:WorkAddress and one for class:HomeAddress and then nest them both in the Person template. As always, there's more than one way to do things, and some things you might want to do aren't (yet) possible in Sinopia. (In that case, please open an issue!)
+* In "Resource template ids", search for and select the template you want to nest. This means the template you want to nest has to exist before you can nest it.
 
 Short story: there's lots of flexibilty in how you configure things, but Sinopia does not check that you've selected the right attributes for your field type. So if you get unexpected results, check your template again.
