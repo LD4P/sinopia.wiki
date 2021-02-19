@@ -1,4 +1,6 @@
 ### [Best Practices for Profile Creation in a Shared Environment](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/edit?usp=sharing)
+**NOTE: This documentation refers to an older version of Sinopia. For the latest information on how to create templates, please see [Setting Up Templates](https://github.com/LD4P/sinopia/wiki/Setting-Up-Templates)**
+
  _For users of Sinopia, please follow these Best Practices when creating, deriving, and reusing propfiles/resource templates_
 ***
 
