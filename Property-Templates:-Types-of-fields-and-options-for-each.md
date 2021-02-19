@@ -101,3 +101,5 @@ The rest of the template configuration involves specifying attributes for the ty
 * In "Resource template ids", search for and select the template you want to nest. This means the template you want to nest has to exist before you can nest it.
 
 Short story: there's lots of flexibilty in how you configure things, but Sinopia does not check that you've selected the right attributes for your field type. So if you get unexpected results, check your template again.
+
+Next: [Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
