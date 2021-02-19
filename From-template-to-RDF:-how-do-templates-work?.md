@@ -27,4 +27,4 @@ And when previewed, will result in these statements, where `<>` represents the U
 
 Once the data entered in the form is saved, Sinopia replaces `<>` with a newly minted URI.
 
-Next: Looking at a simple example template
+Next: [A simple example template](https://github.com/LD4P/sinopia/wiki/A-simple-example-template)
