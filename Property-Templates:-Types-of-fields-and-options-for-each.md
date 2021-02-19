@@ -89,7 +89,7 @@ The rest of the template configuration involves specifying attributes for the ty
 
 ## Lookup attributes
 * If you chose property type "uri or lookup" and you want this field to be displayed as a lookup to an external source of URIs, or a lookup to Sinopia resources, you need to specify what the lookup source is. You do this in "Authorities".
-* Sinopia uses the Questioning Authority lookup service. To read more, see [this page](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia).
+* Sinopia uses the Questioning Authority lookup service. To read more, and see a list of supported authorities, see [this page](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia).
 * From the dropdown, select the authority you want to use.
 * A field can be a lookup to multiple authorities. To select an additional authority, click the dropdown again and select another authority.
 * You can also specify a default URI and label for a lookup field. This results in a field with a value already entered, but which also lets the cataloger do a lookup, like this:
