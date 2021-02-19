@@ -14,6 +14,7 @@
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
 # Templates
+* [Setting up Templates](https://github.com/LD4P/sinopia/wiki/Setting-Up-Templates)
 * [From template to RDF: how do templates work?](https://github.com/LD4P/sinopia/wiki/From-template-to-RDF:-how-do-templates-work%3F)
 * [A simple example template](https://github.com/LD4P/sinopia/wiki/A-simple-example-template)
 * [Creating a new template](https://github.com/LD4P/sinopia/wiki/Creating-a-new-template)
