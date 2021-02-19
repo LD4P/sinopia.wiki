@@ -1,3 +1,4 @@
+# Help and Release Notes
 - [How to get help](https://github.com/LD4P/sinopia/wiki)
 - [Lookups / QA help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 - [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next)
@@ -6,25 +7,31 @@
 - [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers)
 - [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
+
+# Training
+- [PCC's Sinopia Training Modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy)
+- [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
+- [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
+
+# Templates
+
+# More How-To's
 - [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
 - [How to search](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
 - [RDF to MARC conversion](https://github.com/LD4P/sinopia/wiki/RDF-to-MARC-Conversion)
 - [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
 - [Retrieve templates as RDF](https://github.com/LD4P/sinopia/wiki/Retrieve-templates-as-RDF)
 
-# Profiles and Templates
-- [Create, Edit, and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/Create,-Edit,-and-Manage-Profiles-and-Resource-Templates)
-- [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/)
-- [Edit Profiles with ATOM](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/)
-- [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
 
-# Training
-- [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
-- [PCC's Sinopia training modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy)
-- [For LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
-- [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
 - [Architecture](https://ld4p.github.io/sinopia/)
 - [Product Owner How-To](https://github.com/LD4P/sinopia/wiki/Sinopia-Product-Owner-Tasks)
+
+# Outdated Docs
+- [Sinopia for LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
+- [Create, Edit, and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/Create,-Edit,-and-Manage-Profiles-and-Resource-Templates)
+- [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/)
+- [Edit Profiles with ATOM](https://docs.google.com/presentation/d/1iOhTDT1P2Z4MtGr4AQrI5iOaMwcZlw5DISczNFU20iA/)
+- [Retrieve JSON for a Resource Template](https://github.com/LD4P/sinopia/wiki/How-to-retrieve-a-resource-template-from-Sinopia)
