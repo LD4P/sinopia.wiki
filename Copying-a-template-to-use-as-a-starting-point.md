@@ -6,3 +6,5 @@ Instead of creating a template from scratch using the **New template** button, y
 3. Sinopia opens a copy of this template in the Editor.
 4. IMPORTANT: Change the Template Id before continuing.
 5. Make your changes and additions and save your new template.
+
+Next: [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)
