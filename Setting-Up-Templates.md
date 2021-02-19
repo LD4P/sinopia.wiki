@@ -20,3 +20,6 @@ This documentation on Setting Up Templates assumes that you know how to navigate
 *[Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
 * [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)
 * [Retrieve templates as RDF](https://github.com/LD4P/sinopia/wiki/Retrieve-templates-as-RDF)
+
+# What's missing?
+To see known issues related to template configuration, visit the [Backlog](https://github.com/orgs/LD4P/projects/5), **Template config** column.
