@@ -22,4 +22,4 @@ This documentation on Setting Up Templates assumes that you know how to navigate
 * [Retrieve templates as RDF](https://github.com/LD4P/sinopia/wiki/Retrieve-templates-as-RDF)
 
 # What's missing?
-To see known issues related to template configuration, visit the [Backlog](https://github.com/orgs/LD4P/projects/5), **Template config** column.
+To see known issues and feature requests related to template configuration, visit the [Backlog](https://github.com/orgs/LD4P/projects/5), **Template config** column.
