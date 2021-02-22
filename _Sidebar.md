@@ -22,7 +22,7 @@
 * [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
 * [Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
 * [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)
-* [Retrieve templates as RDF](https://github.com/LD4P/sinopia/wiki/Retrieve-templates-as-RDF)
+* [Working with templates outside of Sinopia](https://github.com/LD4P/sinopia/wiki/Working-with-templates-outside-of-Sinopia)
 
 # More How-To's
 - [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
