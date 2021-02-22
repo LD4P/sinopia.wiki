@@ -1,3 +1,5 @@
+*This document refers to an older version of Sinopia and is maintained here for reference.*
+
 From the Resource Templates tab in Sinopia, you can download any Resource Template. This is useful if you want to see exactly how a Resource Template was constructed, or you want to use the Template as a basis for creating your own template. But you'll soon find that you're limited in what you can do with this Resource Template, because the Sinopia Profile Editor only allows you to import or upload **Profiles** (not Resource Templates).
 
 <!---
