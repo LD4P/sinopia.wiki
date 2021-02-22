@@ -1,4 +1,4 @@
-This page includes a release checklist for the Sinopia Product Owner plus documentation on other Product Owner tasks.
+This page includes a release checklist for the Sinopia Product Owner plus documentation on other Product Owner responsibilities.
 
 # Sprint-end and release tasks
 1. Review new features and bug fixes for this sprint/release. Ways to keep track of what to review:
@@ -20,6 +20,11 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
 8. Tell users about the release and invite feedback, on #sinopia Slack channel (LD4 Workspace) and user email list (sinopia-users Google group).
 9. When appropriate (Work Cycle end for example) send summary to internal groups.
 
-# Product Owner additional info
-* To update the Help menu in the Sinopia application, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
-* To organize open issues by category and priority, as a way to prepare for a Work Cycle, use a board like this: https://github.com/orgs/LD4P/projects/5
+# Product Owner ongoing responsibilities
+* Keep the Help menu in the Sinopia application up to date. To edit the menu, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
+* With technical lead, manage the product backlog, including adding tickets as they are opened, categorizing tickets, and prioritizing tickets. To organize open issues by category and priority, as a way to prepare for a Work Cycle, use a board like this: https://github.com/orgs/LD4P/projects/5
+* Facilitate the [Sinopia User Group](https://docs.google.com/document/d/1-veUbkfJ-1YUfeXv5E6efBSY7iucyajamLl239MCnPo/), or act as resource for the facilitator.
+* Monitor Sinopia communication channels and answer questions.
+  * sinopia_admin@stanford.edu email (This is a shared Stanford email and the recipients are managed via Stanford's account management page)
+  * #sinopia channel in [LD4 Slack workspace](ld4.slack.com)
+  * sinopia-users@googlegroups.com mailing list
