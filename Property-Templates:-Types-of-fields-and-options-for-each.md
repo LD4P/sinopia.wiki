@@ -98,9 +98,10 @@ The rest of the template configuration involves specifying attributes for the ty
 ## Nested resource attributes
 * If you chose property type "nested resource", here's where you choose the other template to nest.
 * You can nest more than one template here. Example: A Person can have a Home Address and a Work Address. One way to model this is to have a template for class:Person that nests another template for class:Address, and make the Address template repeatable. But if you want each address to be typed with a specific subclass of Address, instead you might make one template for class:WorkAddress and one for class:HomeAddress and then nest them both in the Person template. As always, there's more than one way to do things, and some things you might want to do aren't (yet) possible in Sinopia. (In that case, please open an issue!)
-* Caution: if you try to nest two templates that both have the same class, this may not work (needs further testing)
+* Caution: In a single nested resource field, you cannot nest two templates with the same class. If you do, you'll get an error like this:
+![](https://github.com/LD4P/sinopia/blob/master/assets/img/errornestedtemplates.png)
 * In "Resource template ids", search for and select the template you want to nest. This means the template you want to nest has to exist before you can nest it.
-* Note: While it's possible to add a default value and/or default URI in a property template with type "nested resource", Sinopia ignores those, as a single default value for a nested template does not make sense.
+* Note: While it's possible to add a default value and/or default URI in a property template with type nested resource, Sinopia ignores those, as a single default value for a nested template does not make sense.
 * Another note: While it's possible to select the "required" attribute for a nested resource, it is unclear what this would mean in practice (what is actually required?) and Sinopia ignores this.
 
 Short story: there's lots of flexibilty in how you configure things, but Sinopia does not check that you've selected the right attributes for your field type. So if you get unexpected results, check your template again. (There are several open issues in the [Sinopia backlog](https://github.com/orgs/LD4P/projects/5) relating to showing only the relevant property attributes.)
