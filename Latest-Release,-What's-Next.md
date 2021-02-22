@@ -4,6 +4,9 @@
  * Creates fields 650 and 856
  * URIs for complex subject headings are now mapped instead of ignored
 
+### Bug fixes
+ * Export of all data now updated weekly; no longer providing group-based export files
+
 # Release 3.5.0 (13-October-2020 on all environments)
 ## [Demo link](https://youtu.be/ZlBGZLjDBVo)
 ### Dashboard ###
@@ -30,7 +33,7 @@
  * Backspacing while in diacritic chooser no longer causes template to close
 
 ### Known issues / in progress ###
- * Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
+ * PARTIALLY FIXED Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
 
 
 # Release 3.4.1 (06-October-2020 on stage; release to Production week of 06-October-2020)
@@ -65,7 +68,7 @@
  * UPDATE: Change to Templates aren't visible without hard refresh: when making changes to an existing Template, you'll likely want to open the template and see how your changes look. When you go to the Resource Templates tab and open your changed template, you won't see the changes **until you do a hard refresh**
  * FIXED After you do a Preview from Search, when you next open a Resource Template, the left nav has disappeared; workaround: do a hard refresh. [2580](https://github.com/LD4P/sinopia_editor/issues/2580)
  * FIXED Backspacing while in diacritic chooser causes the Template to close. [2103](https://github.com/LD4P/sinopia_editor/issues/2103)
- * Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
+ * PARTIALLY FIXED Export not working after change to MongoDB [146](https://github.com/LD4P/sinopia_exporter/issues/146)
  * DONE Add a spinner to show that Lookups are working while waiting [2567](https://github.com/LD4P/sinopia_editor/issues/2567)
 
 # Release 3.2.0
