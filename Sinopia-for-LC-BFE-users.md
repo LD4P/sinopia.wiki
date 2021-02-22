@@ -1,4 +1,4 @@
-*This document refers to an older version of Sinopia but is maintained here for reference.*
+*This document refers to an older version of Sinopia and is maintained here for reference.*
 
 Familiar with the LC Profile Editor? Here are the changes made for the Sinopia Profile Editor:
 
