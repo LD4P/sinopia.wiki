@@ -1,6 +1,7 @@
 # Help and Release Notes
 - [How to get help](https://github.com/LD4P/sinopia/wiki)
 - [Lookups / QA help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
+- [Latest project plan](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/)
 - [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next)
 - [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
 - [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
