@@ -74,7 +74,7 @@ Looking at each property type in detail:
 ## Nested resource
 * Select "nested resource" if the object of your field will be "context node". In other words, the object is a node that is itself the subject of some statements. For example, a Work has a Contributor, and the Contributor has a Role. If the Work has more than one Contributor, a flat list of fields can’t express which Role goes with which Contributor. This type of situation is handled by creating a Contribution template containing a Contributor and the Contributor's Role, and then embedding one template in another so that you end up with a set of fields that stays together and works as a unit.
 * You'll select which template to nest farther down in the template configuration.
-* Note that you can nest multiple levels of templates. So you could nest template B in template A, while template B itself nests template C.
+* Note that you can nest a template that has another template nested within it. So you could nest template B in template A, while template B itself nests template C.
 
 ## URI or Lookup
 * Select "uri or Lookup" for either of two situations: (1) the object of your field should be a URI entered by the cataloger; or (2) the field should be displayed as a lookup for the cataloger to select a URI and label from an external source of URIs (via the Questioning Authority service) or from a search of resources already cataloged in Sinopia.
@@ -98,6 +98,7 @@ The rest of the template configuration involves specifying attributes for the ty
 ## Nested resource attributes
 * If you chose property type "nested resource", here's where you choose the other template to nest.
 * You can nest more than one template here. Example: A Person can have a Home Address and a Work Address. One way to model this is to have a template for class:Person that nests another template for class:Address, and make the Address template repeatable. But if you want each address to be typed with a specific subclass of Address, instead you might make one template for class:WorkAddress and one for class:HomeAddress and then nest them both in the Person template. As always, there's more than one way to do things, and some things you might want to do aren't (yet) possible in Sinopia. (In that case, please open an issue!)
+* Caution: if you try to nest two templates that both have the same class, this may not work (needs further testing)
 * In "Resource template ids", search for and select the template you want to nest. This means the template you want to nest has to exist before you can nest it.
 * Note: While it's possible to add a default value and/or default URI in a property template with type "nested resource", Sinopia ignores those, as a single default value for a nested template does not make sense.
 * Another note: While it's possible to select the "required" attribute for a nested resource, it is unclear what this would mean in practice (what is actually required?) and Sinopia ignores this.
