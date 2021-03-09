@@ -10,7 +10,7 @@
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 
 # Training
-- [PCC's Sinopia Training Modules](https://drive.google.com/drive/folders/1grdEJ3IkDIKUSbhGCos-knX2ZPyL5UWy)
+- [PCC's Sinopia Training Modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
