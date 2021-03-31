@@ -18,7 +18,7 @@ This documentation on Setting Up Templates assumes that you know how to navigate
 * [Template metadata](https://github.com/LD4P/sinopia/wiki/Template-Metadata)
 * [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
 *[Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
-* [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template) and a note about deleting templates
+* [Editing an existing template and a note about deleting templates](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template) 
 * [Working with templates outside of Sinopia](https://github.com/LD4P/sinopia/wiki/Working-with-templates-outside-of-Sinopia)
 
 # What's missing?
