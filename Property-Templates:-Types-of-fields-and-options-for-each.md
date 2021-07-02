@@ -102,7 +102,7 @@ The rest of the template configuration involves specifying attributes for the ty
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/errornestedtemplates.png)
 * In "Resource template ids", search for and select the template you want to nest. This means the template you want to nest has to exist before you can nest it.
 * Note: While it's possible to add a default value and/or default URI in a property template with type nested resource, Sinopia ignores those, as a single default value for a nested template does not make sense.
-* Another note: While it's possible to select the "required" attribute for a nested resource, it is unclear what this would mean in practice (what is actually required?) and Sinopia ignores this.
+* Another note: While it's possible to select the "required" attribute for a nested resource, it is unclear what this would mean in practice (what is actually required?) and Sinopia ignores this (an asterisk appears seeming to indicate the nested resource is required, but Sinopia does not do any kind of checking).
 
 Short story: there's lots of flexibilty in how you configure things, but Sinopia does not check that you've selected the right attributes for your field type. So if you get unexpected results, check your template again. (There are several open issues in the [Sinopia backlog](https://github.com/orgs/LD4P/projects/5) relating to showing only the relevant property attributes.)
 
