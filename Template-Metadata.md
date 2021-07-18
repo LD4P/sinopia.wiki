@@ -13,7 +13,7 @@ Below are tips on filling in each metadata field.
 * Enter a unique ID to identifty the template.
 * The Template ID will be displayed on the Resource Templates tab in the Label/ID column, and will be searchable there.
 * Template ID is required.
-* It needs to be in the form \*:\* or \*:\*:\* or event \*:\*:\*:\* where * is any string, except spaces. So a template name could be `my:template` or `my:new:template` or `my:new:best:template`. Do not use spaces! Unfortunately, Sinopia does not warn you if you use spaces, or if your template ID doesn't conform to the `\*:\*` pattern, but if you use a non-conforming Template ID, there will be unexpected and hard-to-diagnose problems (such as not being able to find your template and not being able to successfully nest it in another template).
+* It needs to be in the form \*:\* or \*:\*:\* or event \*:\*:\*:\* where * is any string, except spaces. So a template name could be `my:template` or `my:new:template` or `my:new:best:template`. Do not use spaces! Unfortunately, Sinopia does not warn you if you use spaces, or if your template ID doesn't conform to the \*:\* pattern, but if you use a non-conforming Template ID, there will be unexpected and hard-to-diagnose problems (such as not being able to find your template and not being able to successfully nest it in another template).
 * The Sinopia Profiles Working Group's [Best Practices for Profiles](https://docs.google.com/document/d/1DrOpE7fuKjpTtcC9BTtYDoM1rIkNGarBYtcqEak-NlI/) document, while written for an earlier version of Sinopia, has additional guidelines for the best way to select a Template ID.
 
 ## Class
