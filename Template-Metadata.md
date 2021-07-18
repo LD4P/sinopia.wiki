@@ -42,7 +42,7 @@ Below are tips on filling in each metadata field.
 * The Remark will be displayed on the Resource Templates tab in the Guiding statement column, and will be searchable there.
 
 ## Date
-* Enter the date the template was created (or last modified--see [Editing an existing template]).
+* Enter the date the template was created (or last modified--see [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)).
 * Date is not required.
 * Use format yyyy-mm-dd. Sinopia doesn't enforce this format, but it's the only format that will enable the date to be displayed on the Resource Templates tab in the Date column.
 
