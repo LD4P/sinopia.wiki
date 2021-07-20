@@ -7,5 +7,6 @@ There are several ways to get help or report an issue. Use the one that works be
 - To ask your question privately, email sinopia_admin@stanford.edu
 - To report an issue directly to the development team, fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=)
 - To request a new feature, fill out a [feature request](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=)
+- To see all open bugs and feature requests, visit the [project backlog](https://github.com/orgs/LD4P/projects/5). You are welcome to comment on existing tickets; it helps the development team understand which things to prioritize.
 - For help related specifically to lookups in Sinopia, see [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 - For issues related to specific LD4P templates and how they are configured (for example, to request a new field), see [Enhancement requests and Issues with LD4P profiles and resource templates](https://github.com/LD4P/ld4ptemplates/projects/1)
