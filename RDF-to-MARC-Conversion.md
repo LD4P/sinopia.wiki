@@ -13,14 +13,13 @@ Technical details are here: https://github.com/LD4P/rdf2marc
 ### Requirements
 The conversion works only if the following are true:
 * Your RDF description is from a template whose class is BIBFRAME Instance http://id.loc.gov/ontologies/bibframe/Instance
-* The template has a field with BIBFRAME property instanceOf http://id.loc.gov/ontologies/bibframe/instanceOf
-* The template has a field with BIBFRAME property adminMetadata http://id.loc.gov/ontologies/bibframe/adminMetadata
-* The instanceOf and adminMetadata fields have values that are URIs for Sinopia Instance and AdminMetadata "records" (in other words, not nested templates
-* The referenced adminMetadata template uses the yyyy-mm-dd date format
+* The template has a field with BIBFRAME property instanceOf http://id.loc.gov/ontologies/bibframe/instanceOf, and the field has a value that is a URI of a Sinopia Work
+* The template has a field with BIBFRAME property adminMetadata http://id.loc.gov/ontologies/bibframe/adminMetadata, and the field has a value that is a URI of a Sinopia AdminMetadata "record"
+* The referenced adminMetadata description uses the yyyy-mm-dd date format
 
 ### What is Converted
 This doc lists the MARC fields that are converted (where data is available and in expected format):
 https://github.com/LD4P/rdf2marc/blob/master/lib/rdf2marc/model2marc/record.rb
 
 ### Other info
- * Where the converter expects a URI but finds a literal, the literal is ignored
+ * Where the converter expects a URI but finds a literal, the literal is ignored.
