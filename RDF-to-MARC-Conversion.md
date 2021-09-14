@@ -16,6 +16,7 @@ The conversion works only if the following are true:
 * The template has a field with BIBFRAME property instanceOf http://id.loc.gov/ontologies/bibframe/instanceOf, and the field has a value that is a URI of a Sinopia Work
 * The template has a field with BIBFRAME property adminMetadata http://id.loc.gov/ontologies/bibframe/adminMetadata, and the field has a value that is a URI of a Sinopia AdminMetadata "record"
 * The referenced adminMetadata description uses the yyyy-mm-dd date format
+* Note that ordered subjects are not supported.
 
 ### What is Converted
 This doc lists the MARC fields that are converted (where data is available and in expected format):
