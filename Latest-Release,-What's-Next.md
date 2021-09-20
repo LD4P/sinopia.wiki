@@ -1,4 +1,15 @@
-# Post-Work-Cycle updates
+# Release 3.7.1 (20-Sept-2021 on Stage)
+## Bug fixes in template configuration
+ * Templates with date in incorrect format are now displayed in list
+ * Ability to save changes after re-ordering fields but not making any other changes
+## RDF-to-MARC fixes
+ * [country code](https://github.com/LD4P/rdf2marc/issues/58)
+ * [100 field](https://github.com/LD4P/rdf2marc/issues/54)
+ * [245 first indicator](https://github.com/LD4P/rdf2marc/issues/35)
+ * [264 indicator](https://github.com/LD4P/rdf2marc/issues/51)
+ * [650 indicator](https://github.com/LD4P/rdf2marc/issues/53)
+
+# interim updates
 ### RDF-to-MARC conversion (18-Oct-2020 on all environments) ### 
  * Where possible, literals are now mapped to MARC instead of ignored
  * Creates fields 650 and 856
