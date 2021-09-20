@@ -12,7 +12,7 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
    * Tip: use a sheet like this to track tests when there are a lot: https://docs.google.com/spreadsheets/d/1wlJGBYcsglnB6kyZLtqxPa5buVrlwvuohK-_F4hPiC8/
    * Identify good examples to show in a demo while reviewing and testing features and fixes.
    * Report any bugs found.
-3. Write text for home page with release highlights. Tech lead will ask for home page text when completing release checklist.
+3. Write text for home page with release highlights. Tech lead will ask for home page text when completing release checklist. Or PO can do PR for this file: https://github.com/LD4P/sinopia_editor/blob/main/src/components/home/NewsItem.jsx
 4. Write release notes for this [wiki page](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next) including known issues. Move older release notes to the [earlier releases page](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes).
 5. Plan demo. It's helpful to write a demo script.
 6. Record demo using Zoom or other screen capture tool.
