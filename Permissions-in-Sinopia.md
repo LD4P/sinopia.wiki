@@ -1,0 +1,20 @@
+
+_This is a **draft** of the forthcoming permissions feature._
+
+## Actions permitted based on user's group and resource's group 
+_The T and R in parentheses refer to Template and Resource._
+
+| User's status | Preview (R) | Copy (T/R) | Edit existing (T/R)* | Open, fill, save (T) | Convert to MARC (R) | Change "owned by" (T/R) | Change "editable by" (T/R) | 
+| :------------- | :------------- | :------ | :---- |  :---- | :---- |  :---- |  :---- |  
+| in resource's "Owned by" group  | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** | 
+| in resource's "Editable by" group | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** | No | No | 
+| not in resource's "Owned by" or "Editable by" group, but in another group | **Yes** | **Yes** | No | **Yes** | **Yes** | No | No | 
+| not in any group |   **Yes** | No | No | No | **Yes** | No | No | 
+
+*_"Edit existing": for resource templates, "edit existing" means change a template's configuration. For resources, "edit existing:" means open an existing resource, change or add data, and save._
+
+The following actions do not depend on a resource's "owned by" or "editable by" group, and can be carried out by any user, as long as the user is in at least one group:
+* **Create new template**
+* **Load RDF**
+
+The **Transfer to ILS** action is permitted only if a user is in a group that has been given Transfer permission by the Sinopia administrator. If the user's group has Transfer permission, the user can Transfer any resource, regardless of the resource's group.
