@@ -61,7 +61,7 @@ Looking at each attribute in detail:
 * For repeatable fields, if you want Sinopia to retain the order of the repeated values, select the "ordered" attribute from the dropdown.
 * When the repeated values are saved, Sinopia will use the RDF "first" and "rest" syntax to order the entered values.
 * Although this attribute is nonsensical for a non-repeatable field, it is possible to configure a field as both "non-repeatable" and "ordered" without getting an error.
-* Note that there is currently not an easy way for te cataloger to **re**-order entered values.
+* Note that there is currently not an easy way for the cataloger to **re**-order entered values.
 
 # Property type
 * Sinopia supports several field types, and here's where you specify what type of field you want. In other words, what kind of object is expected by this property. The types are literal, nested resource, URI, and lookup.
