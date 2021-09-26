@@ -3,7 +3,6 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
 # Sprint-end and release tasks
 1. Review new features and bug fixes for this sprint/release. Ways to keep track of what to review:
    * As it happens, by watching tickets as they are completed during the sprint
-   * Look back at sprint ticket/goals (example: https://github.com/LD4P/sinopia/wiki/Sinopia-Work-Cycle-3)
    * Review issues / pull requests completed since previous sprint/release
    * Via Github or Zenhub search for closed tickets and sort by date
    * In Github, to search closed issues updated after a certain date, use a query like: is:issue is:closed sort:updated-desc updated:>=2020-09-15
