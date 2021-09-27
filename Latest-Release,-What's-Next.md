@@ -1,3 +1,18 @@
+# Release 3.7.2 (27-Sept-2021 on Stage)
+## Permissions implemented. See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia) for details. Features include:
+ * Upon save, user chooses which group the resource is "owned by" and has option to select additional groups the resource is "editable by"
+ * A user who is a member of a resource's "owned by" group can update the resource's permissions
+ * A resource's "owned by" group is now displayed on the Dashboard and Resource Templates tab
+ * "Filter by institution" is now "Filter by group" on the Search tab
+ * User is warned after logging in if they are not in a group and thus cannot edit or save.
+ * MARC button added to View Resource window so that even those users with view-only permission can still convert to MARC
+## RDF-to-MARC fixes
+ * [Contributor role added to 1xx and 7xx fields](https://github.com/LD4P/rdf2marc/issues/55)
+ * Fixed bug where diacritics caused conversion error
+ * [Get Agent label from id.loc.gov](https://github.com/LD4P/rdf2marc/issues/101)
+# Additional fix
+ * When changing default language for a field in template configuration, user can now save changes even if this is the only change
+
 # Release 3.7.1 (20-Sept-2021 on Stage)
 ## Bug fixes in template configuration
  * Templates with date in incorrect format are now displayed in list
@@ -8,6 +23,8 @@
  * [245 first indicator](https://github.com/LD4P/rdf2marc/issues/35)
  * [264 indicator](https://github.com/LD4P/rdf2marc/issues/51)
  * [650 indicator](https://github.com/LD4P/rdf2marc/issues/53)
+## Additional fix
+ * Validate JSON-LD when using Load RDF or API Put/Post.
 
 # interim updates
 ### RDF-to-MARC conversion (18-Oct-2020 on all environments) ### 
