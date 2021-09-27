@@ -7,6 +7,7 @@ See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in
  * "Filter by institution" is now "Filter by group" on the Search tab
  * User is warned after logging in if they are not in a group and thus cannot edit or save.
  * MARC button added to View Resource window so that even those users with view-only permission can still convert to MARC
+ * Known issue: Permissions button does not yet work as a view-only display of permissions on View Resource tab
 ## RDF-to-MARC fixes
  * [Contributor role added to 1xx and 7xx fields](https://github.com/LD4P/rdf2marc/issues/55)
  * Fixed bug where diacritics caused conversion error
