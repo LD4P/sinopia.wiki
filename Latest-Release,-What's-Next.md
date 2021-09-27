@@ -1,4 +1,4 @@
-# Release 3.7.2 (27-Sept-2021 on Stage)
+# Release 3.8.0 (27-Sept-2021 on Stage)
 ## Permissions implemented.
 See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia) for details. Features include:
  * Upon save, user chooses which group the resource is "owned by" and has option to select additional groups the resource is "editable by"
