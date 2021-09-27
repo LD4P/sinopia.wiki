@@ -1,5 +1,6 @@
-
-_This is a **draft** of the forthcoming permissions feature._
+Permissions in Sinopia are based on groups.
+* A user can be in any number of groups.
+* A resource (including resource templates) is "owned by" one and only one group, and can optionally be made "editable by" any number of additional groups.
 
 ## Actions permitted based on user's group and resource's group 
 _The T and R in parentheses refer to Template and Resource._
