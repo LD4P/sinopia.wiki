@@ -1,5 +1,6 @@
 # Release 3.7.2 (27-Sept-2021 on Stage)
-## Permissions implemented. See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia) for details. Features include:
+## Permissions implemented.
+See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia) for details. Features include:
  * Upon save, user chooses which group the resource is "owned by" and has option to select additional groups the resource is "editable by"
  * A user who is a member of a resource's "owned by" group can update the resource's permissions
  * A resource's "owned by" group is now displayed on the Dashboard and Resource Templates tab
@@ -10,7 +11,7 @@
  * [Contributor role added to 1xx and 7xx fields](https://github.com/LD4P/rdf2marc/issues/55)
  * Fixed bug where diacritics caused conversion error
  * [Get Agent label from id.loc.gov](https://github.com/LD4P/rdf2marc/issues/101)
-# Additional fix
+## Additional fix
  * When changing default language for a field in template configuration, user can now save changes even if this is the only change
 
 # Release 3.7.1 (20-Sept-2021 on Stage)
