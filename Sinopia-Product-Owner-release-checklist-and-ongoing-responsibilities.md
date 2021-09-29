@@ -23,7 +23,9 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
 * Keep the Help menu in the Sinopia application up to date. To edit the menu, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
 * With technical lead, manage the product backlog, including creating epics and prioritizing tickets. We are using ZenHub, and the current board is: https://app.zenhub.com/workspaces/sinopia-fall-2021-61099a83af54cc000f437879/
 * Facilitate the [Sinopia User Group](https://docs.google.com/document/d/1-veUbkfJ-1YUfeXv5E6efBSY7iucyajamLl239MCnPo/), or act as resource for the facilitator.
+* Send welcome email to new users. (Notification of user registrations comes to PO email; check if user is newly registered or just resetting password; send welcome if new.)
 * Monitor Sinopia communication channels and answer questions.
   * sinopia_admin@stanford.edu email (This is a shared Stanford email and the recipients are managed via Stanford's account management page)
   * #sinopia channel in [LD4 Slack workspace](ld4.slack.com)
   * sinopia-users@googlegroups.com mailing list
+* Generate Sinopia usage statistics. Number of users is visible on AWS Cognito. Development team can generate list of email addresses if more analysis is needed of email domains.
