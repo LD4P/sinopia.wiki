@@ -18,4 +18,4 @@ The following actions do not depend on a resource's "owned by" or "editable by" 
 * **Create new template**
 * **Load RDF**
 
-The **Transfer to ILS** action is permitted only if a user is in a group that has been given Transfer permission by the Sinopia administrator. If the user's group has Transfer permission, the user can Transfer any resource, regardless of the resource's group.
+The **Export to Catalog** action is permitted only if a user is in a group that has been given Export-to-Catalog permission by the Sinopia administrator. If the user's group has Export-to-Catalog permission, the user can Export-to-Catalog any resource, regardless of the resource's group.
