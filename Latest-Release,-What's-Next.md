@@ -12,6 +12,7 @@ The user experience for interacting with fields (literal, lookup, dropdown list,
 ## Other fixes and improvements
  * Cleaner "View Resource" preview: fields with no data are not displayed
  * RDF-to-MARC now creates 758 field (https://github.com/LD4P/rdf2marc/issues/34)
+ * Right-to-left language now displayed in proper direction in MARC display
 
 # Release 3.8.0 (27-Sept-2021 on Stage)
 ## Permissions implemented
