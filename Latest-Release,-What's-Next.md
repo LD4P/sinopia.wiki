@@ -1,5 +1,5 @@
 # Release 3.9.0 (30-Sept-2021 on Stage)
-## Input user experience improvements
+## Input improvements
 The user experience for interacting with fields (literal, lookup, dropdown list, URI) is now consistent within the application and with other web applications. Things you'll notice:
  * Data is "entered" as soon as you do any other action after typing in a field (tabbing, clicking somewhere else, hitting enter)
  * Lookup and URI fields now include the ability (and the requirement) to add a label when entering your own URI (vs doing a lookup and selecting a result)
