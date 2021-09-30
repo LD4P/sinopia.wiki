@@ -1,5 +1,20 @@
+# Release 3.9.0 (30-Sept-2021 on Stage)
+## Input user experience improvements
+The user experience for interacting with fields (literal, lookup, dropdown list, URI) is now consistent within the application and with other web applications. Things you'll notice:
+ * Data is "entered" as soon as you do any other action after typing in a field (tabbing, clicking somewhere else, hitting enter)
+ * Lookup and URI fields now include the ability (and the requirement) to add a label when entering your own URI (vs doing a lookup and selecting a result)
+ * When entering a URI in a lookup or URI field, the URI is validated upon saving the resource (previously it was validated upon entry)
+ * For fields that are repeatable, use "+Add another" to add another "row"
+ * In lookup fields, the name of the authorities to be searched is displayed before you search
+ * In lookup fields, a "Enter your own URI and label" toggle lets you manually enter a URI and label
+ * When configuring a template, note that the Class field and Property fields expect a URI, and now that we require a label along with a URI, these fields will also be asking for a label. That label is **not** used anywhere, but you must enter something in order to Save.
+
+## Other fixes and improvements
+ * Cleaner "View Resource" preview: fields with no data are not displayed
+ * RDF-to-MARC now creates 758 field (https://github.com/LD4P/rdf2marc/issues/34)
+
 # Release 3.8.0 (27-Sept-2021 on Stage)
-## Permissions implemented.
+## Permissions implemented
 See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia) for details. Features include:
  * Upon save, user chooses which group the resource is "owned by" and has option to select additional groups the resource is "editable by"
  * A user who is a member of a resource's "owned by" group can update the resource's permissions
