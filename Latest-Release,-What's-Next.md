@@ -14,6 +14,9 @@ The user experience for interacting with fields (literal, lookup, dropdown list,
  * RDF-to-MARC now creates 758 field (https://github.com/LD4P/rdf2marc/issues/34)
  * Right-to-left language now displayed in proper direction in MARC display
 
+## Known issues
+ * Sinopia doesn't recognize default labels as present (https://github.com/LD4P/sinopia_editor/issues/3089 and https://github.com/LD4P/sinopia_editor/issues/3088)
+
 # Release 3.8.0 (27-Sept-2021 on Stage)
 ## Permissions implemented
 See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia) for details. Features include:
