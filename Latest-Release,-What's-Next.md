@@ -16,7 +16,9 @@ The user experience for interacting with fields (literal, lookup, dropdown list,
  * Right-to-left language now displayed in proper direction in MARC display
 
 ## Known issues
- * Sinopia doesn't recognize default labels as present (https://github.com/LD4P/sinopia_editor/issues/3089 and https://github.com/LD4P/sinopia_editor/issues/3088). Labels indexed inconsistently for display (https://github.com/LD4P/sinopia_indexing_pipeline/issues/321).
+ * Sinopia doesn't recognize default labels as present (https://github.com/LD4P/sinopia_editor/issues/3089 and https://github.com/LD4P/sinopia_editor/issues/3088)
+* Labels indexed inconsistently for display (https://github.com/LD4P/sinopia_indexing_pipeline/issues/321)
+* Permissions link on View Resource display not working. (https://github.com/LD4P/sinopia_editor/issues/3099)
 
 # Release 3.8.0 (27-Sept-2021 on Stage)
 ## Permissions implemented
