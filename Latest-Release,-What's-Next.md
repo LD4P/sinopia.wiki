@@ -35,6 +35,7 @@ See [Permissions in Sinopia](https://github.com/LD4P/sinopia/wiki/Permissions-in
  * When changing default language for a field in template configuration, user can now save changes even if this is the only change
 
 # Release 3.7.1 (20-Sept-2021 on Stage)
+##[Sinopia demo](https://youtu.be/_jJOcePJRUk) | [Sinolio demo](https://youtu.be/jExMclNGm_A)
 ## Bug fixes in template configuration
  * Templates with date in incorrect format are now displayed in list
  * Ability to save changes after re-ordering fields but not making any other changes
