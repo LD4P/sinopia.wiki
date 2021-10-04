@@ -1,4 +1,5 @@
 # Release 3.9.0 (30-Sept-2021 on Stage)
+## [Demo link](https://youtu.be/Wo3xKKzFkbg)
 ## Input improvements
 The user experience for interacting with fields (literal, lookup, dropdown list, URI) is now consistent within the application and with other web applications. Things you'll notice:
  * Data is "entered" as soon as you do any other action after typing in a field (tabbing, clicking somewhere else, hitting enter)
