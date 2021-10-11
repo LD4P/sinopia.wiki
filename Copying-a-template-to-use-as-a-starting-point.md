@@ -1,3 +1,5 @@
+_Note: this page will be updated soon to match the latest interface changes_
+
 Instead of creating a template from scratch using the **New template** button, you can copy an existing template and then edit it.
 1. In the Resource Templates tab (or from the Dashboard), find the template you want to copy.
 2. Click the copy icon.
