@@ -31,6 +31,7 @@
 - [RDF to MARC conversion](https://github.com/LD4P/sinopia/wiki/RDF-to-MARC-Conversion)
 - [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
 - [Permissions](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia)
+- [Actions](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
 
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
