@@ -27,6 +27,9 @@ Also note that this feature did appear in 3.9.0 but had a known issue of indexin
 ## Permission-related improvements
 * On **Resource Templates** tab, templates can now be searched by "owned by" group. Known issue: you must search by the group name, which may differ from the group label, which is displayed in the Group column. For example, the group "University of Texas, Austin, Harry Ransom Center" has group name "hrc", so is not found by typing `harry`.
 
+## RDF-to-MARC conversion
+* FAST events mapped to 647 (https://github.com/LD4P/rdf2marc/issues/120)
+
 ## Bug fixes
 * Sinopia now recognizes default literal values as present (https://github.com/LD4P/sinopia_editor/issues/3089)
 
