@@ -28,7 +28,7 @@ Also note that this feature did appear in 3.9.0 but had a known issue of indexin
 * On **Resource Templates** tab, templates can now be searched by "owned by" group. Known issue: you must search by the group name, which may differ from the group label, which is displayed in the Group column. For example, the group "University of Texas, Austin, Harry Ransom Center" has group name "hrc", so is not found by typing `harry`.
 
 ## Bug fixes
-* Sinopia now recognizes default literal values as present (https://github.com/LD4P/sinopia_editor/issues/3088)
+* Sinopia now recognizes default literal values as present (https://github.com/LD4P/sinopia_editor/issues/3089)
 
 ## Known issues (persisting from 3.9.0)
 * Permissions link on View Resource display not working. (https://github.com/LD4P/sinopia_editor/issues/3099)
@@ -51,7 +51,7 @@ The user experience for interacting with fields (literal, lookup, dropdown list,
  * Right-to-left language now displayed in proper direction in MARC display
 
 ## Known issues
-* Sinopia doesn't recognize default literal values as present (https://github.com/LD4P/sinopia_editor/issues/3088)
+* Sinopia doesn't recognize default literal values as present (https://github.com/LD4P/sinopia_editor/issues/3089)
 * Labels indexed inconsistently for display (https://github.com/LD4P/sinopia_indexing_pipeline/issues/321)
 * Permissions link on View Resource display not working. (https://github.com/LD4P/sinopia_editor/issues/3099)
 
