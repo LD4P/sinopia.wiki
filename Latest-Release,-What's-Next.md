@@ -1,3 +1,39 @@
+# Release 3.10.0 (11-Oct-2021 on Stage)
+
+## Accessibility improvements
+Multiple accessibility improvements including
+* Accessible color scheme
+* Better placement of labels on Load RDF page
+
+## Visual Design improvements
+* Consistent use of icons for actions on resources. See [Template and Resource actions](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions) for complete information. Note that to "open a template for cataloging" you no longer click the template name itself but instead use the "fill" button.
+* Redesigned navigation in top right corner
+* Redesigned left navigation when editing a resource: a dot to the right of the field name indicates whether content has been entered (vs former checkmark on left)
+* Load RDF and Export (to download export file of Sinopia resources) are now under Actions menu.
+
+## New authorities enabled
+* Several vocabularies from the Library of Congress have been added to the list of available authorities, including Script. (The [help with lookups page]((https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) describes how to see all available authorities.)
+
+## Resource labels
+A new feature allows any template to be set up to include a "label" field (a literal field with property `http://www.w3.org/2000/01/rdf-schema#label`. When a value is entered into this label field at editing time, this becomes the label of the resource, which is then used in the following places:
+1) On the Search tab and Dashboard (Recent resources section), as the label in search results
+2) On the Edit tab, at the top of a form when editing that resource
+3) On the Edit tab, as the name of the tab when editing that resource
+4) lookups to Sinopia resources
+This label is especially useful for those resources that don't have a 'title' as currently recognized by Sinopia. (See [Searching in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia) for properties we index as 'titles'.)
+Note that templates themselves already have a "label": the "Template Label" (see [Template Metadata](https://github.com/LD4P/sinopia/wiki/Template-Metadata) for more information.)
+Also note that this feature did appear in 3.9.0 but had a known issue of indexing the wrong label; this has been fixed.
+
+## Permission-related improvements
+* On **Resource Templates** tab, templates can now be searched by "owned by" group. Known issue: you must search by the group name, which may differ from the group label, which is displayed in the Group column. For example, the group "University of Texas, Austin, Harry Ransom Center" has group name "hrc", so is not found by typing `harry`.
+
+## Bug fixes
+* Sinopia now recognizes default literal values as present (https://github.com/LD4P/sinopia_editor/issues/3088)
+
+## Known issues (persisting from 3.9.0)
+* Permissions link on View Resource display not working. (https://github.com/LD4P/sinopia_editor/issues/3099)
+* Sinopia doesn't recognize default labels in URI fields as present (https://github.com/LD4P/sinopia_editor/issues/3089)
+
 # Release 3.9.0 (30-Sept-2021 on Stage)
 ## [Demo link](https://youtu.be/Wo3xKKzFkbg)
 ## Input improvements
@@ -16,7 +52,7 @@ The user experience for interacting with fields (literal, lookup, dropdown list,
  * Right-to-left language now displayed in proper direction in MARC display
 
 ## Known issues
- * Sinopia doesn't recognize default labels as present (https://github.com/LD4P/sinopia_editor/issues/3089 and https://github.com/LD4P/sinopia_editor/issues/3088)
+* Sinopia doesn't recognize default values as present (https://github.com/LD4P/sinopia_editor/issues/3089 and https://github.com/LD4P/sinopia_editor/issues/3088)
 * Labels indexed inconsistently for display (https://github.com/LD4P/sinopia_indexing_pipeline/issues/321)
 * Permissions link on View Resource display not working. (https://github.com/LD4P/sinopia_editor/issues/3099)
 
