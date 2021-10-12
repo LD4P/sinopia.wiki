@@ -32,7 +32,6 @@ Also note that this feature did appear in 3.9.0 but had a known issue of indexin
 
 ## Known issues (persisting from 3.9.0)
 * Permissions link on View Resource display not working. (https://github.com/LD4P/sinopia_editor/issues/3099)
-* Sinopia doesn't recognize default labels in URI fields as present (https://github.com/LD4P/sinopia_editor/issues/3089)
 
 # Release 3.9.0 (30-Sept-2021 on Stage)
 ## [Demo link](https://youtu.be/Wo3xKKzFkbg)
