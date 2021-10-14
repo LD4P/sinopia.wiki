@@ -4,11 +4,11 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
 1. Review new features and bug fixes for this sprint/release. Ways to keep track of what to review:
    * As it happens, by watching tickets as they are completed during the sprint
    * Review issues / pull requests completed since previous sprint/release
-   * Via Github or Zenhub search for closed tickets and sort by date
+   * Via Github or Zenhub look for latest closed tickets
    * In Github, to search closed issues updated after a certain date, use a query like: is:issue is:closed sort:updated-desc updated:>=2020-09-15
 2. Test new features and verify fixes
    * Identify what to test. Ideally do this during sprint, or use the suggested tips above.
-   * Tip: use a sheet like this to track tests when there are a lot: https://docs.google.com/spreadsheets/d/1wlJGBYcsglnB6kyZLtqxPa5buVrlwvuohK-_F4hPiC8/
+   * Tip: use a sheet like this to track tests when there are a lot: https://docs.google.com/spreadsheets/d/1A_RiSJDTF40i_SdZNcYivED2G93iuh97fH-ex0e0gnc/
    * Identify good examples to show in a demo while reviewing and testing features and fixes.
    * Report any bugs found.
 3. Write text for home page with release highlights. Tech lead will ask for home page text when completing release checklist. Or PO can do PR for this file: https://github.com/LD4P/sinopia_editor/blob/main/src/components/home/NewsItem.jsx
@@ -28,4 +28,4 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
   * sinopia_admin@stanford.edu email (This is a shared Stanford email and the recipients are managed via Stanford's account management page)
   * #sinopia channel in [LD4 Slack workspace](ld4.slack.com)
   * sinopia-users@googlegroups.com mailing list
-* Generate Sinopia usage statistics. Number of users is visible on AWS Cognito. Development team can generate list of email addresses if more analysis is needed of email domains.
+* Generate Sinopia usage statistics. Number of users is visible on AWS Cognito: load all users onto the screen, copy and paste into Excel for easy analysis
