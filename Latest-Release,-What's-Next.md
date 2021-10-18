@@ -1,4 +1,39 @@
-# Release 3.10.0 (11-Oct-2021 on Stage)
+# Release 3.11.0 (forthcoming)
+
+## Sinopia integration with ILS
+- "Export to catalog" button displayed for resources of type BIBFRAME Instance, when user is in a group that has "export to catalog" permission. The Export process itself is still in development.
+
+## Design changes
+- Environment name (Stage / DEV) is displayed on homepage
+- Version number moved to the footer (previously at top)
+- The logo links to the homepage (previously from version number at top)
+
+## Search and lookup improvements
+- Search for Resources has been moved to the top, where it is always available; previously a separate tab. (Search of templates remains on its own tab.)
+- "Filter by" dropdowns now have a Select/deselect all option
+- Brief context now shown for lookups to Sinopia resources
+- Fixed known issue with searching Templates by group (https://github.com/LD4P/sinopia_indexing_pipeline/issues/327)
+
+## Preview improvements
+- Preview icon from Search and from Dashboard / "Recent resources" displays Permission information for the resource, so that users without edit permission can see Permissions for a resource
+- Preview icon from Search and from Dashboard / "Recent resources" offers RDF previews in addition to "Form" view; and Preview icon from Editor offers "Form" view in addition to previously available RDF previews
+
+## Resource Editing improvement
+- Collapsible left navigation
+
+## Template creation and editing improvements
+- When creating a new template and attempting to use a duplicate template ID, Editor displays warning and remains on the template creation page so you can fix the ID; previously the template you were working on disappeared
+- When editing a previously created template the ID field is now unchangeable, to prevent attempting to change it and getting unexpected results
+
+## Bug fixes
+- Fixed bug where unloaded field became uneditable when loading RDF into a template
+- Fixed bug where Save was not enabled on a new resource that had default values but into which user had not entered any new or changed values
+
+## Known issues
+- Alignment issues with login window on homepage and with top and left navigation when making browser narrower or zooming in
+- Permission error when attempting to save a copy of a resource without making any changes
+
+# Release 3.10.0 (11-Oct-2021 on Stage; 12-Oct-2021 on Production)
 
 ## Accessibility improvements
 Multiple accessibility improvements including
