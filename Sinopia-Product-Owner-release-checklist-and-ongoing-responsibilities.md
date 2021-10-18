@@ -2,7 +2,7 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
 
 # Sprint-end and release tasks
 1. Review new features and bug fixes for this sprint/release. Ways to keep track of what to review:
-   * As it happens, by watching tickets as they are completed during the sprint
+   * As it happens, by watching tickets as they are completed during the sprint. (To see if a PR has been deployed to DEV: https://app.circleci.com/pipelines/github/LD4P/sinopia_editor)
    * Review issues / pull requests completed since previous sprint/release
    * Via Github or Zenhub look for latest closed tickets
    * In Github, to search closed issues updated after a certain date, use a query like: is:issue is:closed sort:updated-desc updated:>=2020-09-15
