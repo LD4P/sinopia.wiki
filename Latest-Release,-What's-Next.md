@@ -1,4 +1,4 @@
-# Release 3.11.0 (forthcoming)
+# Release 3.11.0 (18-Oct-2021 on Stage and Production)
 
 ## Sinopia integration with ILS
 - "Export to catalog" button displayed for resources of type BIBFRAME Instance, when user is in a group that has "export to catalog" permission. The Export process itself is still in development.
