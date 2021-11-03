@@ -1,4 +1,4 @@
-# Release 3.12.0 (to be released 3-November-2021 to Stage and Production)
+# Release 3.12.0 (3-November-2021 on Stage and Production)
 
 ## New features for working with resources
 * Every resource (including templates) has a shareable URL, which, when opened, will take you directly to editing that resource if you have edit permission, or will take you to preview if you do not have edit permission.
