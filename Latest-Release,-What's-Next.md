@@ -1,3 +1,44 @@
+# Release 3.12.0 (to be released 3-November-2021 to Stage and Production)
+
+## New features for working with resources
+* Every resource (including templates) has a shareable URL, which, when opened, will take you directly to editing that resource if you have edit permission, or will take you to preview if you do not have edit permission.
+  * To get the URL, see your browser's address line
+  * This URL is distinct from the resource's **URI**, which is still displayed in the Editor window, and which takes you to the Sinopia API's presentation of the resource JSON.
+  * See for templates and resources, see [issue 2990](https://github.com/LD4P/sinopia_editor/issues/2990) for complete details. 
+  * Note that if you already have tabs open, and you then put a direct your browser to a Sinopia URL, your browser will reload Sinopia to show you that resource, and your no longer see your open tabs.
+- Sinopia tracks changes to a Resource and displays versions and differences between versions
+  * This is displayed on a new tab in the left navigation, called Versions
+- Sinopia displays BIBFRAME relationships among Works, Instances, and Items
+  * These are displayed on a new tab in the left navigation, called Relationships
+  * The Relationships tab does not appear unless there are relationships in the resource
+  * Related Work relationships are not displayed
+
+## Editor layout improvements
+- Tabs are improved with new focus color, better alignment of the close button, and parametric width
+- The label of the resource you're editing remains visible at the top of the page when you scroll down to bottom of longer templates
+- The "+Add another" button includes the name of the field it applies to
+- Language choices on dropdown for tagging literals displayed in alphabetical order
+
+## Preview improvements
+- Cleaner display of permissions on Form view from Search results
+- Empty fields hidden from Form view
+
+## Search improvements
+- In the Search dropdown, option to narrow to Sinopia Works, Instances, or Items
+- Old SHAREVDE datasets removed from Search dropdown
+
+## Template configuration improvements
+- Remarks (Tooltips)
+  * Both Remark **and** Remark URL can be configured for any field. If both are configured, the Editor displays both the "i" icon for the Remark, and the link icon for the URL.
+  * The label of the Remark URL is displayed when user hovers over the link.
+  * If you put a URL in the Remark, Sinopia displays the text of the URL as a link within the Remark.
+- A literal field can be configured to expect a particular datatype and/or a regular expression.
+  * Note that only the template setting is available at this time; later in the work cycle we will complete the work to (a) validate hte entered literal against the configured type or expression; and (b) display help text to the user to show what the literal field expects 
+
+## Other enhancements
+- Missing properties and classes added to Sinopia vocabulary documentation
+- A spinner shows that Sinopia is working after an Action icon is clicked
+
 # Release 3.11.0 (18-Oct-2021 on Stage and Production)
 
 ## Sinopia integration with ILS
