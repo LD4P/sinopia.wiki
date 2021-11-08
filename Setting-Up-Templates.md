@@ -1,3 +1,6 @@
+# New: video on creating templates
+In addition to the documentation on this site, a video tutorial from the [2021 LD4 Conference](https://sites.google.com/stanford.edu/2021ld4conf/home) goes over creating templates in Sinopia: [How to use Sinopia to create ANY kind of linked data](https://youtu.be/CZGbwADim9I)
+
 # Why does Sinopia need templates?
 
 Sinopia is a form-based cataloging tool. To catalog something (a “resource”)--to create RDF statements about a resource--a Sinopia user will fill in a form. Sinopia can have many different forms, since cataloging requirements will vary for different formats, standards, and communities. 
