@@ -11,6 +11,7 @@
 
 # Training
 - [PCC's Sinopia Training Modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
+- [Template creation tutorial](https://youtu.be/CZGbwADim9I)
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
