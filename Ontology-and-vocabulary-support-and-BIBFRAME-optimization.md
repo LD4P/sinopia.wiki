@@ -14,3 +14,4 @@ Sinopia is optimized for the BIBFRAME ontology in the following ways:
 * The Relationships tab displays BIBFRAME relationships among Works, Instances, and Items.
 * Sinopia Search will show a result's related resources, for certain BIBFRAME relationships. (in progress; see [issue #3268](https://github.com/LD4P/sinopia_editor/issues/3268))
 * The name of a resource will be prefixed with its BIBFRAME class in the Editor. (in progress; see [issue #3126](https://github.com/LD4P/sinopia_editor/issues/3126).
+* The Export to Catalog function only works with resources of class BIBFRAME Instance.
