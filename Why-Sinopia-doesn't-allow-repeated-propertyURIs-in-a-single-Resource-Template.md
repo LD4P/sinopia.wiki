@@ -1,3 +1,5 @@
+**This page needs updating, as Sinopia recently added a feature allowing repeated property URIs for nested templates, if the nested templates have different classes**
+
 ## What's the problem?
 If you create a Resource Template with two different fields with the same property URI, then you end up with two statements like <Work> <hasThing> <thing1> and <Work> <hasThing> <thing2>, one statement from each field. When you save that as RDF and then try later to open that RDF in a Sinopia Resource Template, Sinopia has no way of knowing which statement came from which field. (See Examples below.)
 
