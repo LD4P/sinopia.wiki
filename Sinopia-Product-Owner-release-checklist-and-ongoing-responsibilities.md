@@ -29,4 +29,4 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
   * sinopia_admin@stanford.edu email (This is a shared Stanford email and the recipients are managed via Stanford's account management page)
   * #sinopia channel in [LD4 Slack workspace](ld4.slack.com)
   * sinopia-users@googlegroups.com mailing list
-* Generate Sinopia usage statistics. Number of users is visible on AWS Cognito: load all users onto the screen, copy and paste into Excel for easy analysis
+* Generate Sinopia usage statistics. Estimated number of users is visible on AWS Cognito: load all users onto the screen, copy and paste into Excel for analysis. Also some better metrics are in progress in late fall 2021 work cycle
