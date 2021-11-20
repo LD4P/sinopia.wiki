@@ -1,4 +1,4 @@
-This page includes a release checklist for the Sinopia Product Owner plus documentation on other Product Owner responsibilities.
+This page includes a release checklist for the Sinopia Product Owner plus documentation on ongoing Product Owner responsibilities.
 
 # Sprint-end and release tasks
 1. Review new features and bug fixes for this sprint/release. Ways to keep track of what to review:
@@ -20,6 +20,7 @@ This page includes a release checklist for the Sinopia Product Owner plus docume
 9. When appropriate (Work Cycle end for example) send summary to internal groups.
 
 # Product Owner ongoing responsibilities
+* Manage users and groups: respond to request from users to be added to a group in order to have edit permission; add new groups and assign users to those groups upon request
 * Keep the Help menu in the Sinopia application up to date. To edit the menu, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
 * With technical lead, manage the product backlog, including creating epics and prioritizing tickets. We are using ZenHub, and the current board is: https://app.zenhub.com/workspaces/sinopia-fall-2021-61099a83af54cc000f437879/
 * Facilitate the [Sinopia User Group](https://docs.google.com/document/d/1-veUbkfJ-1YUfeXv5E6efBSY7iucyajamLl239MCnPo/), or act as resource for the facilitator.
