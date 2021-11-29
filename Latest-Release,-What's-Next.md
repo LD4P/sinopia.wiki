@@ -20,7 +20,10 @@
 ## Metrics
 * Several Sinopia metrics are available via API and in the app itself under Actions / Metrics
 
-## UX improvements
+## Search improvement
+* For BIBFRAME Works, Instances and Items in search results, the "Relationships" button expands to show related resources, which can then be acted on just like other search results.
+
+## UX improvement
 * In the Edit window, the "stickiness" of the header elements was adjusted to balance the amount of screen real estate avaialble for editing, and the ability to see which resource you're working on, and what actions are available to you.
 
 ## Bug fixes
