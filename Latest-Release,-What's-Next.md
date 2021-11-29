@@ -15,7 +15,7 @@
 ## Language tagging enhancements
 * Sinopia uses IANA registry codes to tag the language of literal values.
 * Literal values can be tagged with script and transliteration scheme in addition to language, using IANA registry codes for script and a selection of the most common transliteration scheme codes.
-* When selecting a language tag, user has option of making it the default tag for the rest of the resource's literal fields.
+* When selecting language, script and transliteration tags, user has option of making them the default tags for the rest of the resource's literal fields.
 
 ## Metrics
 * Several Sinopia metrics are available via API and in the app itself under Actions / Metrics
