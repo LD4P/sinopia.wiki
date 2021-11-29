@@ -1,3 +1,31 @@
+# Release 3.13.0 (29-November-2021 on Stage and Production)
+
+## Template configuration improvements
+* Templates are permitted to have more than one field of the same property, provided the fields are of type nested resource and provided the nested resources are of different classes
+* A field (property template) can be configured with more than one property URI, thus giving the user a choice of properties at editing time.
+* A template can be configured with an optional choice of class, so that at editing time, the user can choose an additional class.
+* A literal field can be configured to suppress (not display) the language tag button, for fields where a language tag is not appropriate.
+* The names of the authorities for FAST direct and FAST cache are consistent.
+* A spinner indicates Sinopia is working when the "New Template" button is clicked.
+
+## Literal validation improvements
+* An additional validation option for literals allows a literal field to be configured to expect an EDTF value.
+* Help text lets the user know that a literal field is subject to validation, and what datatype or regex is expected by the field.
+
+## Language tagging enhancements
+* Sinopia uses IANA registry codes to tag the language of literal values.
+* Literal values can be tagged with script and transliteration scheme in addition to language, using IANA registry codes for script and a selection of the most common transliteration scheme codes.
+
+## Metrics
+* Several Sinopia metrics are available via API and in the app itself under Actions / Metrics
+
+## UX improvements
+* In the Edit window, the "stickiness" of the header elements was adjusted to balance the amount of screen real estate avaialble for editing, and the ability to see which resource you're working on, and what actions are available to you.
+
+## Bug fixes
+* Fixed wrong helptext on Copy icon.
+* Removed extra close icon on Help menu.
+
 # Release 3.12.0 (3-November-2021 on Stage and Production)
 
 ## New features for working with resources
