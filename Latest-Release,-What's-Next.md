@@ -37,6 +37,9 @@
 * Removed extra close icon on Help menu.
 * Fixed bug involving literals entered in lookup fields (https://github.com/LD4P/sinopia_editor/issues/3259)
 
+## Known issues
+- Due to a change in how literal datatypes are expressed in Sinopia, if you added some datatypes to a template between 3-November-2021 and 18-November-2021, you will need to delete and the validation attribute and add it again. You'll know you need to do this if you see that your specified datatypes aren't being validated on the Editor side. (Regex validation does not have this issue.)
+
 # Release 3.12.0 (3-November-2021 on Stage and Production)
 
 ## New features for working with resources
