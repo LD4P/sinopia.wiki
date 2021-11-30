@@ -32,7 +32,7 @@
 * In the Edit window, the "stickiness" of the header elements was adjusted to balance the amount of screen real estate avaialble for editing, and the ability to see which resource you're working on, and what actions are available to you.
 
 ## Bug fixes
-* Fixed wrong helptext on Copy icon.
+* Fixed wrong tooltip text on Copy icon.
 * Removed extra close icon on Help menu.
 * Fixed bug involving literals entered in lookup fields (https://github.com/LD4P/sinopia_editor/issues/3259)
 
