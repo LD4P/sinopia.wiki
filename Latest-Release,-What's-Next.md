@@ -9,6 +9,7 @@
 * A spinner indicates Sinopia is working when the "New Template" button is clicked.
 
 ## Literal validation improvements
+* Literals configured with datatype or regex are now validated upon save when editing.
 * An additional validation option for literals allows a literal field to be configured to expect an EDTF value.
 * Help text lets the user know that a literal field is subject to validation, and what datatype or regex is expected by the field.
 
