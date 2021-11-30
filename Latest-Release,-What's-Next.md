@@ -43,7 +43,7 @@
 * Every resource (including templates) has a shareable URL, which, when opened, will take you directly to editing that resource if you have edit permission, or will take you to preview if you do not have edit permission.
   * To get the URL, see your browser's address line
   * This URL is distinct from the resource's **URI**, which is still displayed in the Editor window, and which takes you to the Sinopia API's presentation of the resource JSON.
-  * See for templates and resources, see [issue 2990](https://github.com/LD4P/sinopia_editor/issues/2990) for complete details. 
+  * See [issue 2990](https://github.com/LD4P/sinopia_editor/issues/2990) for complete details. 
   * Note that if you already have tabs open, and you then put a direct your browser to a Sinopia URL, your browser will reload Sinopia to show you that resource, and your no longer see your open tabs.
 - Sinopia tracks changes to a Resource and displays versions and differences between versions
   * This is displayed on a new tab in the left navigation, called Versions
