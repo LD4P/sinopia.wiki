@@ -23,6 +23,11 @@
 ## Search improvement
 * For BIBFRAME Works, Instances and Items in search results, the "Relationships" button expands to show related resources, which can then be acted on just like other search results.
 
+## RDF-to-MARC fixes
+* Fixed 264 field first indicator (https://github.com/LD4P/rdf2marc/issues/136)
+* Fixed n status in header (https://github.com/LD4P/rdf2marc/pull/145)
+* Fixed 33x fields (https://github.com/LD4P/rdf2marc/issues/148)
+
 ## UX improvement
 * In the Edit window, the "stickiness" of the header elements was adjusted to balance the amount of screen real estate avaialble for editing, and the ability to see which resource you're working on, and what actions are available to you.
 
