@@ -77,7 +77,7 @@
 - A spinner shows that Sinopia is working after an Action icon is clicked
 
 # Release 3.11.0 (18-Oct-2021 on Stage and Production)
-
+## [Demo link for 3.10 and 3.11](https://youtu.be/vCmZfHMkBas)
 ## Sinopia integration with ILS
 - "Export to catalog" button displayed for resources of type BIBFRAME Instance, when user is in a group that has "export to catalog" permission. The Export process itself is still in development.
 
