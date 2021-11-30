@@ -34,6 +34,7 @@
 ## Bug fixes
 * Fixed wrong helptext on Copy icon.
 * Removed extra close icon on Help menu.
+* Fixed bug involving literals entered in lookup fields (https://github.com/LD4P/sinopia_editor/issues/3259)
 
 # Release 3.12.0 (3-November-2021 on Stage and Production)
 
