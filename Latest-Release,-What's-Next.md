@@ -47,8 +47,9 @@ _release notes in progress_
 # Release 3.12.0 (3-November-2021 on Stage and Production)
 
 ## New features for working with resources
-* Every resource (including templates) has a URL you can use to bookmark or to share with other users to point them to a resource or template.
-  * To get the URL, see your browser's address line
+* Resource URLs point directly to a resource or template, opening a template for cataloging, or opening a resource (including templates) for editing.
+  * The URLs are of the form `/editor/<template id>` or `/editor/resource/<resource id>`. `/editor/<template id>` opens the template as a blank form for cataloging/filling. `/editor/resource/<resource id>` opens the resource or template for editing/changing, provided you have permission.
+  * To get the URL for a resource you currently have open, you can copy the URL from your browser's address line.
   * These URLs are distinct from a resource's **URI**, which is still displayed in the Editor window, and which takes you to the Sinopia API's presentation of the resource JSON.
   * See [issue 2990](https://github.com/LD4P/sinopia_editor/issues/2990) for complete details. 
   * Note that if you already have tabs open, and you then put a direct your browser to a Sinopia URL, your browser will reload Sinopia to show you that resource, and your no longer see your open tabs.
