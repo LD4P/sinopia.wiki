@@ -1,5 +1,15 @@
+## [Demo for releases 3.12-3.14](https://youtu.be/I2BFyQVeYnc)
+
 # Release 3.14.0 (01-December-2021 on Stage and Production)
-_release notes in progress_
+## Bug fixes
+* Help text displayed for literal fields with EDTF datatype validation.
+* Fixed typo in ALA transliteration tag.
+* Consistent wording on Search dropdown.
+* Fixed problem with displaying Versions.
+
+## Improvements
+* Additional metrics available.
+* Changes are saved as soon as they're entered in a field, instead of requiring you to click elsewhere.
 
 # Release 3.13.0 (29-November-2021 on Stage and Production)
 
