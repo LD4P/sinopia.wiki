@@ -35,7 +35,7 @@
 * Several Sinopia metrics are available via API and in the app itself under Actions / Metrics
 
 ## Search improvement
-* For BIBFRAME Works, Instances and Items in search results, the "Relationships" button expands to show related resources, which can then be acted on just like other search results.
+* For BIBFRAME Works, Instances and Items in search results, the "Relationships" button expands to show related resources, which can then be acted on just like other search results. (Sinopia creates some of these relationships automatically, by creating inverse relationships for relationships that are entered during cataloging. See https://github.com/LD4P/sinopia_api/issues/192 for details.)
 
 ## RDF-to-MARC fixes
 * Fixed 264 field first indicator (https://github.com/LD4P/rdf2marc/issues/136)
