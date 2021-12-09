@@ -145,7 +145,7 @@ Multiple accessibility improvements including
 * Load RDF and Export (to download export file of Sinopia resources) are now under Actions menu.
 
 ## New authorities enabled
-* Several vocabularies from the Library of Congress have been added to the list of available authorities, including Script. (The [help with lookups page]((https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) describes how to see all available authorities.)
+* Several vocabularies from the Library of Congress have been added to the list of available authorities, including Script. (The [help with lookups page](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia) describes how to see all available authorities.)
 
 ## Resource labels
 A new feature allows any template to be set up to include a "label" field (a literal field with property `http://www.w3.org/2000/01/rdf-schema#label`. When a value is entered into this label field at editing time, this becomes the label of the resource, which is then used in the following places:
