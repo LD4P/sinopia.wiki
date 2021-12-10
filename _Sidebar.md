@@ -38,7 +38,7 @@
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
 - [Architecture](https://ld4p.github.io/sinopia/)
-- [Product Owner How-To](https://github.com/LD4P/sinopia/wiki/Sinopia-Product-Owner-release-checklist-and-ongoing-responsibilities)
+- [Product Owner How-To](https://github.com/LD4P/sinopia/wiki/Sinopia-Product-Owner-responsibilities)
 
 # Outdated Docs
 - [Sinopia for LC BFE users](https://github.com/LD4P/sinopia/wiki/Sinopia-for-LC-BFE-users)
