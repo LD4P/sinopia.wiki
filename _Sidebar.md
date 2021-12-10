@@ -34,6 +34,7 @@
 - [Permissions](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia)
 - [Template and Resource Action icons](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
 - [Export](https://github.com/LD4P/sinopia/wiki/Export)
+- [Metrics](https://github.com/LD4P/sinopia/wiki/Metrics-in-Sinopia)
 
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
