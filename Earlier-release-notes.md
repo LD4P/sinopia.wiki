@@ -1,3 +1,5 @@
+_See the [Latest Release page](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next) for the most current release notes._
+
 # Release 3.11.0 (18-Oct-2021 on Stage and Production)
 ## [Demo link for 3.10 and 3.11](https://youtu.be/vCmZfHMkBas)
 ## Sinopia integration with ILS
