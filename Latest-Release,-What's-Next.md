@@ -1,3 +1,43 @@
+# Release 3.15.0 (09-December-2021 on Stage and Production)
+## Sinopia-Symphony integration
+* For Stanford users, the Export to Catalog button launches a process that converts a resource to MARC, exports it to Stanford's Symphony system, and writes the Symphony record ID back to a new administrative metadata resource in Sinopia. More information about this feature will be shared in a separate video demo.
+
+## Editor improvements
+* Sinopia detects language of literal and suggests a language tag; a language is only suggested if the detection service's likelihood of correctness is over a certain threshhold.
+* For resources of class BIBFRAME Work, Instance, or Item, the Editor header and tab name include a badge labelling the BIBFRAME class.
+* A clipboard icon copies all text from Turtle, N-Triples, and JSON-LD previews and from the View MARC preview.
+
+## Search improvements
+* A search of Sinopia now looks for matching templates, as well as cataloged resources. Template label and ID are searched. If matching templates are found, a "Template results" heading is displayed; expand it to see the template results. (To find templates by Resource URI, Author, Group, or Guiding statement, in addition to Label and ID, continue to use the Resource Templates tab.)
+* A preview icon is available for templates in search results, Dashboard, and Resource Templates tab.
+* The display of Relationships in search results is clearer, with a background color and a dividing line.
+
+## Template configuration improvements
+* A literal field can be configured to use either current date or user ID as a default value.
+* Defaults for URI and lookup fields are now modeled as URI fields, with URI / label values pairs. This replaces previous modeling where the default URI and default label pair were modeled as two separate fields in a blank node. The result is a cleaner template creation experience, but this change does require that pre-existing templates with default URIs or lookup values be fixed so that the default URI and label are in the correct place. See https://github.com/LD4P/sinopia_editor/issues/3414 for full details, including a list of affected templates in all 3 Sinopia environments.
+
+## RDF-to-MARC conversion additions
+* Table of contents maps to 505 (https://github.com/LD4P/rdf2marc/issues/154)
+* Illustrative content maps to 300 (https://github.com/LD4P/rdf2marc/issues/158)
+* Transliterated title maps to 246 (https://github.com/LD4P/rdf2marc/issues/160)
+* Provision activity maps to 500 (https://github.com/LD4P/rdf2marc/issues/156)
+
+## RDF-to-MARC conversion fixes
+* Fixed the order of mapping to 245 (https://github.com/LD4P/rdf2marc/issues/157)
+* If 150 is not present in linked authority, use 180 (https://github.com/LD4P/rdf2marc/pull/164)
+* Remove 003 (https://github.com/LD4P/rdf2marc/issues/137)
+* Use a literal when a URI can't be resolved (https://github.com/LD4P/rdf2marc/pull/134)
+* Use "n" as default for status in leader (https://github.com/LD4P/rdf2marc/pull/145)
+
+## Bug fixes
+* Search dropdown choice is retained after launching a search or switching to another part of the application.
+* When filtering metrics by date range, the "To" date is now included in the range; previously the range stopped on the day before.
+ 
+## SHAREVDE data
+* An initial SHAREVDE PCC dataset (Share-VDE version 2) has been added as a QA authority for lookups, and is now searchable from Sinopia search. In both places, there is a choice of an Opus dataset, a Work dataset, and an Instance dataset. These datasets include data from Stanford only, as this is an early release in the longer process of creating and releasing a PCC Data Pool dataset. In template configuration, the authorities are called SHAREVDE PCC... Please note that when searching one of these datasets, the only action you can take on a result is to copy the resource. You will be prompted to select a template into which to copy the data. Sinopia will display unmatched triples when trying to copy a SHAREVDE record into a Sinopia template. Generally there will be many unmatched triples, since the SHAREVDE's implementation of BIBFRAME may differ from the implementation in Sinopia's current templates. The inclusion of SHAREVDE data in Sinopia is for exploratory purposes; it is hoped that having a place to view and compare this data will assist the Sinopia and SHAREVDE communities in making progress on harmonizing data and templates.
+
+***
+
 ## [Demo for releases 3.12-3.14](https://youtu.be/I2BFyQVeYnc)
 
 # Release 3.14.0 (01-December-2021 on Stage and Production)
