@@ -1,0 +1,3 @@
+Under the **Actions** menu is the Export feature, which takes you to a page where you can download an automatically generated .zip of the RDF of all resources in Sinopia. The export .zip is generated weekly, and contains one file of resource statements per Sinopia group.
+
+To export all resource statements, or to filter to a subset of resources, please use the [Sinopia API](https://ld4p.github.io/sinopia_api/).
