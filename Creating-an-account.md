@@ -1,3 +1,5 @@
+If you're exploring Sinopia, we recommend you create an account in the Stage environment. For more information see [Sinopia environments](https://github.com/LD4P/sinopia/wiki/Sinopia-environments).
+
 On the homepage, click Request Account, or from the user login box, click Sign Up.
 ![](https://github.com/LD4P/sinopia/blob/master/assets/img/AccountRequest.png)
 
