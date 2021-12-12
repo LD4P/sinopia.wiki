@@ -1,6 +1,6 @@
 Welcome to the Help pages for Sinopia, the [LD4P](http://ld4p.org) Linked Data Cataloging Tool.
 
-# How to get help
+# How to get help with things that aren't working as expected
 There are several ways to get help or report an issue. Use the one that works best for you:
 - Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](http://bit.ly/joinld4slack))
 - Send an email to sinopia-users@googlegroups.com, the [Sinopia User Group mailing list](https://groups.google.com/g/sinopia-users) 
@@ -11,6 +11,6 @@ There are several ways to get help or report an issue. Use the one that works be
 - For help related specifically to lookups in Sinopia, see [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 - For issues related to specific LD4P templates and how they are configured (for example, to request a new field), see [Enhancement requests and Issues with LD4P profiles and resource templates](https://github.com/LD4P/ld4ptemplates/projects/1)
 
-# To learn about Sinopia
+# For questions about how something works
 * See the help topics in the menu on the right side of this page.
 * If you don't see the topic you're looking for, you might also try opening the Release Notes ([Latest](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next) / [Earlier](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)) and searching there, as features and fixes are often documented first in the release notes.
