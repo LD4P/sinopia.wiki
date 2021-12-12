@@ -1,0 +1,1 @@
+Sinopia is a linked data cataloging tool developed by the [LD4P](http://ld4p.org) initiative. For information about Sinopia's goals and the name Sinopia, please see the [LD4P3 Project Plan slide deck](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/edit#slide=id.g49ce2eb15a_2_0)
