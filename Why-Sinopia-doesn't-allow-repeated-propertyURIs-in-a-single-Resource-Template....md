@@ -1,4 +1,4 @@
-**This page needs updating, as Sinopia recently added a feature allowing repeated property URIs for nested templates, if the nested templates have different classes**
+Sinopia doesn't allow repeated propertyURIs in a single Resource Template...unless the property URIs are all for fields of type nested resource, **and** the nested resources are each of a different class from each other.
 
 ## What's the problem?
 If you create a Resource Template with two different fields with the same property URI, then you end up with two statements like <Work> <hasThing> <thing1> and <Work> <hasThing> <thing2>, one statement from each field. When you save that as RDF and then try later to open that RDF in a Sinopia Resource Template, Sinopia has no way of knowing which statement came from which field. (See Examples below.)
@@ -9,7 +9,6 @@ If you try to open a Resource Template like this in Sinopia you'll get an error 
 ## Strategies for fixing
 * Have a single repeatable field. The cataloger can then enter multiple values.
 * Have a single repeatable field of type resource that refers to a Resource Template that itself contains multiple fields. For example, you might have a Note Resource Template that includes a field for the note text and another field for the note type. The cataloger can then add multiple repetitions of that "node".
-* Have a single field of type resource that refers to more than one Resource Template. 
 
 ## Things to consider / disadvantages of not allowing repeated propertyURIs
 Here are some things to consider when revising your template. Without the ability to have multiple fields for the same propertyURI, you cannot:
