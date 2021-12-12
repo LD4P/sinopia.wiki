@@ -27,14 +27,15 @@
 * [Working with templates outside of Sinopia](https://github.com/LD4P/sinopia/wiki/Working-with-templates-outside-of-Sinopia)
 
 # More How-To's
-- [How to create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
-- [How to search](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
+- [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
+- [Search](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
 - [RDF to MARC conversion](https://github.com/LD4P/sinopia/wiki/RDF-to-MARC-Conversion)
 - [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
 - [Permissions](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia)
-- [Template and Resource Action icons](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
+- [Action icons](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
 - [Export](https://github.com/LD4P/sinopia/wiki/Export)
 - [Metrics](https://github.com/LD4P/sinopia/wiki/Metrics-in-Sinopia)
+- [Load or import](https://github.com/LD4P/sinopia/wiki/Load-or-import)
 
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
