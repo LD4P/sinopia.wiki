@@ -76,7 +76,7 @@ Looking at each property type in detail:
 * Note that you can nest a template that has another template nested within it. So you could nest template B in template A, while template B itself nests template C.
 
 ## URI or Lookup
-* Select "uri or Lookup" for either of two situations: (1) the object of your field should be a URI entered by the cataloger; or (2) the field should be displayed as a lookup for the cataloger to select a URI and label from an external source of URIs (via the Questioning Authority service) or from a search of resources already cataloged in Sinopia.
+* Select "uri or Lookup" for either of two situations: (1) the object of your field should be a URI entered by the cataloger; or (2) the field should be displayed as a lookup for the cataloger to select a URI and label from an external source of URIs (via the Questioning Authority service), or from a search of resources already cataloged in Sinopia. Note that some lookups will be displayed as dropdown lists, as opposed to a searchable authority. The setting of whether an authority is displayed as a dropdown or a search box is made on the backend in Sinopia when a QA authority is added to Sinopia.
 
 The rest of the template configuration involves specifying attributes for the type of property you selected. Note that Sinopia doesn't enforce that you specify the appropriate attributes for your property type. You could fill in URI attributes on a literal property, but you will end up with unexpected results.
 
