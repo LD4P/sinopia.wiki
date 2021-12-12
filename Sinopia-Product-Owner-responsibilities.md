@@ -11,9 +11,9 @@
 3. Write text for home page with release highlights. Tech lead will ask for home page text when completing release checklist. Or PO can do PR for this file: https://github.com/LD4P/sinopia_editor/blob/main/src/components/home/NewsItem.jsx
 4. Write release notes for this [wiki page](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next) including known issues. Move older release notes to the [earlier releases page](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes).
 5. Produce demo of features and fixes as often as appropriate.
-  * Plan the demo. It's helpful to write a demo script.
-  * Record demo using Zoom or other screen capture tool.
-  * Publish demo video to [Sinopia playlist on Stanford YouTube channel](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn). Add demo video link to release notes page.
+   * Plan the demo. It's helpful to write a demo script.
+   * Record demo using Zoom or other screen capture tool.
+   * Publish demo video to [Sinopia playlist on Stanford YouTube channel](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn). Add demo video link to release notes page.
 6. Keep users informed about new releases and invite feedback, on #sinopia Slack channel (LD4 Workspace) and user email list (sinopia-users Google group).
 7. When appropriate (Work Cycle end for example) send summary to internal groups.
 8. Write or revise [help pages](http://help.sinopia.io) to describe new and improved features.
