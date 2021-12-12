@@ -19,12 +19,12 @@
 8. Write or revise [help pages](http://help.sinopia.io) to describe new and improved features.
 
 # Ongoing responsibilities
-* Manage user permissions: respond to requests from users to be added to a group in order to have edit permission; respond to requests from users to add new groups and to assign users to those groups. Can also proactively add new users to the "Other" group upon receiving Cognito notification of new user registration (see Send welcome email, below)
+* Manage user permissions: respond to requests from users to be added to a group in order to have edit permission; respond to requests from users to add new groups and to assign users to those groups. Can also proactively add new users to the "Other" group upon receiving Cognito notification of new user registration.
+  * Send welcome email to new users and/or users newly added to a group. (Notification of user registrations comes to PO email; check if user is newly registered or just resetting password; send welcome if new.)
   * Note that the Product Owner cannot create new users; new users can only be created through the account signup page in the Sinopia application, and require email confirmation by the registrant.
 * Keep the Help menu in the Sinopia application up to date. To edit the menu, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
 * Monitor new issues in the repo https://github.com/LD4P/sinopia_editor/issues and escalate to first responder when there's a bug that needs fixing before the next work cycle. Respond to other bugs and feature requests as appropriate, asking for additional details, offering workarounds, prioritizing and categorizing for the next work cycle, letting the author know that the issue will be considered for the next work cycle.
 * Facilitate the [Sinopia User Group](https://docs.google.com/document/d/1-veUbkfJ-1YUfeXv5E6efBSY7iucyajamLl239MCnPo/), or act as resource for the facilitator.
-* Send welcome email to new users. (Notification of user registrations comes to PO email; check if user is newly registered or just resetting password; send welcome if new.)
 * Monitor Sinopia communication channels and answer questions.
   * sinopia_admin@stanford.edu email (This is a shared Stanford email and the recipients are managed via Stanford's account management page)
   * #sinopia channel in [LD4 Slack workspace](ld4.slack.com)
