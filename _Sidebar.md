@@ -9,6 +9,10 @@
 - [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 
+# About Sinopia
+- [Sinopia background](https://github.com/LD4P/sinopia/wiki/What-is-Sinopia%3F)
+- [Sinopia environments](https://github.com/LD4P/sinopia/wiki/Sinopia-environments)
+
 # Training
 - [PCC's Sinopia Training Modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
 - [Template creation tutorial](https://youtu.be/CZGbwADim9I)
