@@ -10,3 +10,7 @@ There are several ways to get help or report an issue. Use the one that works be
 - To see all open bugs and feature requests, visit the [project backlog](https://app.zenhub.com/workspaces/sinopia-fall-2021-61099a83af54cc000f437879/board?repos=149367347,170939153,198909803,135361069,261758507,285903993). You are welcome to comment on existing tickets; it helps the development team understand which things to prioritize.
 - For help related specifically to lookups in Sinopia, see [Get help with lookups](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
 - For issues related to specific LD4P templates and how they are configured (for example, to request a new field), see [Enhancement requests and Issues with LD4P profiles and resource templates](https://github.com/LD4P/ld4ptemplates/projects/1)
+
+# To learn about Sinopia
+* See the help topics in the menu on the right side of this page.
+* If you don't see the topic you're looking for, you might also try opening the Release Notes ([Latest](https://github.com/LD4P/sinopia/wiki/Latest-Release,-What's-Next) / [Earlier](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)) and searching there, as features and fixes are often documented first in the release notes.
