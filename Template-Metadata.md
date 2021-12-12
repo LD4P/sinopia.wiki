@@ -2,10 +2,12 @@ When you create a template, you have to add some data about the template itself:
 
 * Template ID
 * Class
+* Optional classes
 * Template Label
 * Author
 * Remark
 * Date
+* Resource attributes
 
 Below are tips on filling in each metadata field.
 
@@ -23,6 +25,10 @@ Below are tips on filling in each metadata field.
 * Sinopia does enforce that this value has to be a URI.
 * You can use any class from any ontology. Actually you can put any URI at all here. Sinopia does not check that it's actually a class from an ontology.
 * The Class you put here will end up as the object of this RDF statement when the template is used for cataloging: `<> http://www.w3.org/1999/02/22-rdf-syntax-ns#type <your_class>` where `<>` is the URI Sinopia will mint for the "thing" that is cataloged.
+
+## Optional classes
+* A template can be configured with an optional choice of additional classes, so that at editing time, the user can choose an additional class or classes for the resource.
+* Any additional class selected by the user at cataloging time will result in another statement like `<> http://www.w3.org/1999/02/22-rdf-syntax-ns#type <optional_class>`
 
 ## Template Label
 * Enter a label that describes the template.
@@ -45,5 +51,8 @@ Below are tips on filling in each metadata field.
 * Enter the date the template was created (or last modified--see [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)).
 * Date is not required.
 * Use format yyyy-mm-dd. Sinopia doesn't enforce this format, but it's the only format that will enable the date to be displayed on the Resource Templates tab in the Date column.
+
+## Resource attributes
+* The only available resource attribute is `suppressible`, and this attribute is only relevant for templates that you plan to "nest" inside other templates as nested resources. When a `suppressible` template is nested inside another template, Sinopia will not create a blank node for the nested template. Note that a template with the `suppressible` resource attribute must have one and only one property template.
 
 Next: [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
