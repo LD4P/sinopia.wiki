@@ -23,7 +23,7 @@ Major Sinopia develompent is on hiatus until late 2022. Bug fixes and dependency
 ## RDF-to-MARC conversion additions
 * Table of contents maps to 505 (https://github.com/LD4P/rdf2marc/issues/154)
 * Illustrative content maps to 300 (https://github.com/LD4P/rdf2marc/issues/158)
-* Transliterated title maps to 246 (https://github.com/LD4P/rdf2marc/issues/160)
+* Transliterated title maps to 242 (was to 246) (https://github.com/LD4P/rdf2marc/issues/160)
 * Provision activity maps to 500 (https://github.com/LD4P/rdf2marc/issues/156)
 
 ## RDF-to-MARC conversion fixes
