@@ -2,6 +2,7 @@
 Major Sinopia develompent is on hiatus until late 2022. Bug fixes and dependency updates will continue during this period.
 
 # Release 3.15.0 (09-December-2021 on Stage and Production)
+## [Demo of Sinopia features](https://youtu.be/IeiQ1b56Cqs) and [Demo of Sinopia-Symphony integration and Sinolio (Sinopia-FOLIO integration)](https://youtu.be/UD57tM3HRZM)
 ## Sinopia-Symphony integration
 * For Stanford users, the Export to Catalog button launches a process that converts a resource to MARC, exports it to Stanford's Symphony system, and writes the Symphony record ID back to a new administrative metadata resource in Sinopia. More information about this feature will be shared in a separate video demo.
 
