@@ -23,4 +23,4 @@ This doc lists the MARC fields that are converted (where data is available and i
 https://github.com/LD4P/rdf2marc/blob/master/lib/rdf2marc/model2marc/record.rb
 
 ### Other info
- * Where the converter expects a URI but finds a literal, the literal is ignored.
+ * Where the converter expects a URI but finds a literal, the converter will use whatever label is present.
