@@ -1,5 +1,5 @@
 Permissions in Sinopia are based on groups.
-* A user can be in any number of groups.
+* A user can be in any number of groups. (Creation of groups and assignment of users to groups is handled by Sinopia administrators. Please contact sinopia_admin@stanford.edu for assistance.)
 * A resource (including resource templates) is "owned by" one and only one group, and can optionally be made "editable by" any number of additional groups.
 
 ## Actions permitted based on user's group and resource's group 
