@@ -19,7 +19,8 @@
 8. Write or revise [help pages](http://help.sinopia.io) to describe new and improved features.
 
 # Ongoing responsibilities
-* Manage user permissions: respond to requests from users to be added to a group in order to have edit permission; respond to requests from users to add new groups and to assign users to those groups. Can also proactively add new users to the "Other" group upon receiving Cognito notification of new user registration.
+* Manage user permissions: respond to requests from users to be added to a group in order to have edit permission; respond to requests from users to add new groups and to assign users to those groups. Can also proactively add new users to the "Other" group upon receiving Cognito notification of new user registration. 
+  * User and group management is currently handled by Stanford staff (https://consul.stanford.edu/display/LD4P/Sinopia+Group+and+User+Management)
   * Send welcome email to new users and/or users newly added to a group. (Notification of user registrations comes to PO email; check if user is newly registered or just resetting password; send welcome if new.)
   * Note that the Product Owner cannot create new users; new users can only be created through the account signup page in the Sinopia application, and require email confirmation by the registrant.
 * Keep the Help menu in the Sinopia application up to date. To edit the menu, edit this page https://github.com/LD4P/sinopia/edit/master/help_and_resources/menu_content.html and submit pull request.
