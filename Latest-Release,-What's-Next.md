@@ -1,6 +1,14 @@
 # What's Next?
 Major Sinopia develompent is on hiatus until late 2022. Bug fixes and dependency updates will continue during this period.
 
+# Release 3.16.15 (04-April-2022)
+* Fixed bug where lookups to Sinopia resources were limited to 10 results; Sinopia now offers pagination for more than 10 results. (Known issue: QA lookup sources show only the top 8 results; pagination needed.)
+* Added new Questioning Authority sources for use in lookups:
+    * Homosaurus
+    * Bibbi (an integrated authority register for the authorities from Biblioteksentralen in Norway)
+    * Norwegian thesaurus on genre and form
+* Added new Sinopia resource subsets for lookup fields: Sinopia RDA monograph expression; Sinopia RDA monograph manifestation; Sinopia RDA monograph work. (Ticket open for adding these to the Sinopia Search dropdown as well.)
+
 # Release 3.15.0 (09-December-2021 on Stage and Production)
 ## [Demo of Sinopia features](https://youtu.be/IeiQ1b56Cqs) and [Demo of Sinopia-Symphony integration and Sinolio (Sinopia-FOLIO integration)](https://youtu.be/UD57tM3HRZM)
 ## Sinopia-Symphony integration
