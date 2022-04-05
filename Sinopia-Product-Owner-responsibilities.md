@@ -29,5 +29,5 @@
 * Monitor Sinopia communication channels and answer questions.
   * sinopia_admin@stanford.edu email (This is a shared Stanford email and the recipients are managed via Stanford's account management page)
   * #sinopia channel in [LD4 Slack workspace](ld4.slack.com)
-  * sinopia-users@googlegroups.com mailing list
+  * sinopia-users@googlegroups.com mailing list (This is the Sinopia User group mailing list.)
 * Monitor Sinopia usage statistics and create reports for project stakeholders as necessary, using the Actions / Metrics feature in Sinopia. Some earlier statistics are reported here on the [LD4P3 wiki](https://wiki.lyrasis.org/display/LD4P3/Sinopia+usage+statistics).
