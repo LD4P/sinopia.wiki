@@ -1,6 +1,9 @@
 # What's Next?
 Major Sinopia develompent is on hiatus until late 2022. Bug fixes and dependency updates will continue during this period.
 
+# Release 3.16.17 (24-April 2022)
+* Added support for and fixed bugs related to indexing several RDA properties as titles (so that the values of those properties show up as labels in search results). Details on the [Searching in Sinopia](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia) page.
+
 # Release 3.16.15 (04-April-2022)
 * Fixed bug where lookups to Sinopia resources were limited to 10 results; Sinopia now offers pagination for more than 10 results. (Known issue: QA lookup sources show only the top 8 results; pagination needed.)
 * Added new Questioning Authority sources for use in lookups:
