@@ -7,6 +7,8 @@ Sinopia is a form-based cataloging tool. To catalog something (a “resource”)
 
 The “recipe” Sinopia uses to create a form is called a **resource template**, or simply a **template**. Just like a cooking recipe specifies which ingredients to use and how to combine them, a Sinopia template specifies which fields to display and what RDF statements to create from data entered in those fields. Another way to think of a template is that a template is an application profile. Here's a nice definition of application profile courtesy of [DCMI](https://www.dublincore.org/blog/2020/dc_tabular_application_profiles/): "Application profiles provide the rules that govern the creation and reuse of metadata instances."
 
+(In fact, Sinopia has a "root template", which is the "recipe" for templates themselves. This recipe can't be edited and is not visible.)
+
 # Who is this "Setting Up Templates" documentation for?
 Sinopia already has some templates for your use, so it’s entirely possible and reasonable to catalog in Sinopia and not need to create or change any templates. Go to the Resource Templates tab to see the available templates and start cataloging!
 
