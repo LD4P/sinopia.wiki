@@ -1,5 +1,6 @@
 # During a Development Work Cycle
 1. With technical lead, manage the product backlog, including creating epics and prioritizing issues. We are using ZenHub, and the most recent board is: https://app.zenhub.com/workspaces/sinopia-fall-2021-61099a83af54cc000f437879/
+   * The Product Owner has also used this [Github Project](https://github.com/orgs/LD4P/projects/5) to categorize issues by product area. This is helpful for getting an overview of what all the issues are about.
 2. Test new features and bug fixes as they are deployed to the Development environment. 
    * To keep track of what to test:
      * Ideally, test things as soon as they are deployed by keeping an eye on PRs as they are merged, and issues as they are closed, via the issue board or subscribing to github notifications. (To see if a merged PR has been successfully deployed to DEV: https://app.circleci.com/pipelines/github/LD4P/sinopia_editor)
