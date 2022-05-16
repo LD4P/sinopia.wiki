@@ -1,4 +1,5 @@
 # During a Development Work Cycle
+1. Create work cycle "deck" to share context, goals, timeline, and priorities with project team. [Here's the latest deck](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/edit#slide=id.ge25c91d3b5_0_44), which serves as Sinopia project plan for the entire LD4P3 grant and includes details for each work cycle.
 1. With technical lead, manage the product backlog, including creating epics and prioritizing issues. The Product Owner represents the needs of the user community when it comes to planning priorities for the work cycle. We are using ZenHub to manage issues, and the most recent board is: https://app.zenhub.com/workspaces/sinopia-fall-2021-61099a83af54cc000f437879/
    * The Product Owner has also used this [Github Project](https://github.com/orgs/LD4P/projects/5) to categorize issues by product area. This is helpful for getting an overview of what all the issues are about.
 2. Test new features and bug fixes as they are deployed to the Development environment. 
