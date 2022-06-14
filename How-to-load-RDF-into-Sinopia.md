@@ -4,3 +4,4 @@ This page covers Sinopia's Load RDF feature, which can be used to load any resou
 * Load RDF accepts JSON-LD, Turtle, TriG, N-Triples, N-Quads, and Notation3 (N3).
 * If you don't specify a destination Resource Template in your data (by using the http://sinopia.io/vocabulary/hasResourceTemplate property), Sinopia prompts you to select a destination Resource Template from a list of available templates
 * Any loaded data that does not match the chosen Resource Template is displayed in a "remainder" box
+* Be sure to click Save after your data is loaded.
