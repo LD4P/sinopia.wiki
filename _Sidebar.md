@@ -12,6 +12,7 @@
 # About Sinopia
 - [Sinopia background](https://github.com/LD4P/sinopia/wiki/What-is-Sinopia%3F)
 - [Sinopia environments](https://github.com/LD4P/sinopia/wiki/Sinopia-environments)
+- [Ontology, vocabulary, BIBFRAME optimization](https://github.com/LD4P/sinopia/wiki/Ontology-and-vocabulary-support-and-BIBFRAME-optimization)
 
 # Training
 - [PCC's Sinopia Training Modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
