@@ -1,3 +1,5 @@
+*This document refers to work already completed and is maintained here for reference.*
+
 # Sinopia Work-Cycle 3 (August 17 to October 9 2020)
 Main tasks for this work-cycle include:
 * Highest priority UX requests based on user research conducted by Astrid
