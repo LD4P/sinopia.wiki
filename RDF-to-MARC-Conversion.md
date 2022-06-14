@@ -1,3 +1,5 @@
+*The RDF-to-MARC conversion component of Sinopia continues to be updated; latest changes may not yet be reflected in this document.*
+
 Sinopia has an RDF-to-MARC conversion module called rdf2marc, accessible from the MARC menu in the Editor.
 
 It is considered a basic converter, in other words, it does not produce a full MARC record, but a MARC record that meets these [requirements for an "operational" MARC record](https://docs.google.com/spreadsheets/d/1Cg0aXgh4fqFTLkxw0D9xeiHrYFqHPI3xgt666CqZ-lY/edit#gid=556150058) that can support basic ILS functions.
