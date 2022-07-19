@@ -30,6 +30,7 @@
 * [Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
 * [Editing an existing template](https://github.com/LD4P/sinopia/wiki/Editing-an-existing-template)
 * [Working with templates outside of Sinopia](https://github.com/LD4P/sinopia/wiki/Working-with-templates-outside-of-Sinopia)
+* [List of lookup vocabularies available for use in Sinopia]
 
 # More How-To's
 - [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
