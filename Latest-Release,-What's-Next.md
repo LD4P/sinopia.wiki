@@ -1,5 +1,5 @@
 # What's Next?
-Major Sinopia develompent is on hiatus until late 2022. Bug fixes and dependency updates will continue during this period.
+Major Sinopia develompent is on hiatus until late 2023. Bug fixes and dependency updates will continue during this period.
 
 # Release 3.17.XX (November 2022)
 * updates for BF2MARC conversion
