@@ -1,5 +1,11 @@
-# What's Next?
-Major Sinopia develompent is on hiatus until late 2023. Bug fixes and dependency updates will continue during this period.
+# Release 3.17.81 (December 2023)
+* Fixed bug where variant, transliterated, and parallel titles appended to the main title with a comma in Work and Instance descriptions
+* Updates to BF2MARC conversion
+* Cached-lookups replaced with provider APIs for Questioning Authority Service
+* New autofill for Work title when creating a Work from an Instance
+* New vocabularies added for relationship, note type, and serial publication type
+* When editing a template, cursor retains position and page no longer automatically scrolls to top
+* New button to scroll to the top of the page appears in editing areas
 
 # Release 3.17.XX (November 2022)
 * updates for BF2MARC conversion
