@@ -1,4 +1,4 @@
-# Release 3.17.81 (December 2023)
+# Release 3.17.83 (March 2024)
 * Fixed bug where variant, transliterated, and parallel titles appended to the main title with a comma in Work and Instance descriptions
 * Updates to BF2MARC conversion
 * Cached-lookups replaced with provider APIs for Questioning Authority Service
