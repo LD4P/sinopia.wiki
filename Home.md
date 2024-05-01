@@ -2,7 +2,7 @@ Welcome to the Help pages for Sinopia, the [LD4P](http://ld4p.org) Linked Data C
 
 # How to get help with things that aren't working as expected
 There are several ways to get help or report an issue. Use the one that works best for you:
-- Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](https://join.slack.com/t/ld4/shared_invite/zt-29s0uekhg-GaN1vYIK1Aq0rs7FKVIzgQ))
+- Post on the #sinopia Slack channel in the LD4 workspace ([join the workspace](https://join.slack.com/t/ld4/shared_invite/zt-2ia843o6o-0tjbNCUNjgnG6_oz4ERWGA))
 - To ask your question privately, email sinopia_admin@stanford.edu
 - To report an issue directly to the development team, fill out a [bug report](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+bug&template=bug_report.md&title=)
 - To request a new feature, fill out a [feature request](https://github.com/LD4P/sinopia_editor/issues/new?assignees=&labels=BFF%2C+enhancement&template=feature_request.md&title=)
