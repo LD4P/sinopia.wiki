@@ -7,7 +7,7 @@ A Sinopia integration is a connection between Sinopia and a local Library Servic
 **Alma**: The Sinopia to Alma integration brings BIBFRAME Works and Instances into the Alma LSP Sandbox and Production environments. Ex Libris customers must also notify Ex Libris Support and request an API key for configuring access. We recommend reviewing the Ex Libris [Knowledge Center article](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/Metadata_Management/005Introduction_to_Metadata_Management/BIBFRAME_Support#:~:text=Alma%20is%20a%20multi-format%20system%20that%20supports%20BIBFRAME) on BIBFRAME support in Alma before getting started.
 
 
-**FOLIO**: The Sinopia to FOLIO integration maps BIBFRAME Work and Instance data to a single FOLIO Inventory record. 
+**FOLIO**: The Sinopia to FOLIO integration maps BIBFRAME Work and Instance data to a single FOLIO Inventory record. The current integration utilizes the Sinopia Stage environment.
 
 **For other LSPs/ILSs**: [Please contact us](mailto:sinopia_admin@stanford.edu).
 ## What is the Sinopia ILS Middleware?
