@@ -25,7 +25,7 @@ First, [open a GitHub issue to request a new Sinopia integration](https://github
 ## Is the Sinopia integration right for me?
 Setting up a Sinopia integration assumes a basic understanding of the Sinopia editor and BIBFRAME cataloging using the PCC templates available in Sinopia Stage and Development environments. For support using Sinopia or for help getting started, [please reach out for assistance](mailto:sinopia_admin@stanford.edu).
 
-### Please also find resources and helpful links below:
+### Resources:
 [PCC Sinopia training, Catalogers Learning Workshop](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
 
 [PCC Sinopia Cataloging LD4 Affinity Group](https://wiki.lyrasis.org/display/PFCCP/PCC+Sinopia+Cataloging+Affinity+Group)
