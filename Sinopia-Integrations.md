@@ -1,4 +1,4 @@
-# Sinopia Integrations: Connecting Sinopia with your Local System
+## Sinopia Integrations: Connecting Sinopia with your Local System
 
 ## What is a Sinopia integration?
 A Sinopia integration is a connection between Sinopia and a local Library Services Platform, or LSP. The integration allows data to be transferred from the Sinopia database to a local catalog based on your institution’s user group. The integration does not provide synching between Sinopia and the local LSP, but offers a way to bring a description cataloged with the Sinopia editor and using PCC BIBFRAME templates to a local library system. The integration is currently enabled in Sinopia Stage and Development environments. Regardless of the LSP used by the library, the ILS Middleware, using Apache Airflow, provides the means for the integration. For more information on the ILS Middleware, please see further sections below.
