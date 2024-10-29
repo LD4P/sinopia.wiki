@@ -9,7 +9,7 @@ A Sinopia integration is a connection between Sinopia and a local Library Servic
 
 **FOLIO**: The Sinopia to FOLIO integration maps BIBFRAME Work and Instance data to a single FOLIO Inventory record. 
 
-For other LSPs/ILSs, [please contact us](mailto:sinopia_admin@stanford.edu).
+**For other LSPs/ILSs**: [Please contact us](mailto:sinopia_admin@stanford.edu).
 ## What is the Sinopia ILS Middleware?
 The ILS Middleware is a minimal viable product (MVP) for using Apache Airflow to manage Sinopia workflows that interact with institutional LSPs or Integrated Library Systems (ILSs). Currently there are Directed Acyclic Graphs (DAGs) for FOLIO Sinopia-to-LSP workflows. Alma users with the Linked Data API enabled can use the Alma DAG for connecting Sinopia to Alma. Learn more about the ILS Middleware on [GitHub](https://github.com/LD4P/ils-middleware).
 
