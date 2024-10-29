@@ -42,6 +42,7 @@
 - [Export](https://github.com/LD4P/sinopia/wiki/Export)
 - [Metrics](https://github.com/LD4P/sinopia/wiki/Metrics-in-Sinopia)
 - [Load or import](https://github.com/LD4P/sinopia/wiki/Load-or-import)
+- [Sinopia Integrations](https://github.com/LD4P/sinopia/wiki/Sinopia-Integrations)
 
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
