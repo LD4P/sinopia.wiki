@@ -14,7 +14,7 @@ Libraries looking to experiment with BIBFRAME cataloging in test or production e
 
 **For other LSPs/ILSs**: [Please contact us](mailto:sinopia_admin@stanford.edu).
 ## What is the Sinopia ILS Middleware?
-The ILS Middleware is a minimal viable product (MVP) for using Apache Airflow to manage Sinopia workflows that interact with institutional LSPs or Integrated Library Systems (ILSs). Currently there are Directed Acyclic Graphs (DAGs) for FOLIO Sinopia-to-LSP workflows. Alma users with the Linked Data API enabled can use the Alma DAG for connecting Sinopia to Alma. Learn more about the ILS Middleware on [GitHub](https://github.com/LD4P/ils-middleware).
+The ILS Middleware is a minimal viable product (MVP) for using [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/index.html) to manage Sinopia workflows that interact with institutional LSPs or Integrated Library Systems (ILSs). Currently there are Directed Acyclic Graphs (DAGs) for FOLIO Sinopia-to-LSP workflows. Alma users with the Linked Data API enabled can use the Alma DAG for connecting Sinopia to Alma. Learn more about the ILS Middleware on [GitHub](https://github.com/LD4P/ils-middleware).
 
 ## What is needed to set up a Sinopia integration?
 In order to set up a Sinopia integration with your LSP, we need to confirm that your library meets a few prerequisites. 
