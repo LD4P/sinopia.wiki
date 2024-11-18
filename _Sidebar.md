@@ -1,4 +1,5 @@
 # About Sinopia
+- [Home - How To Get Help](https://github.com/LD4P/sinopia/wiki)
 - [Sinopia background](https://github.com/LD4P/sinopia/wiki/What-is-Sinopia%3F)
 - [Sinopia environments](https://github.com/LD4P/sinopia/wiki/Sinopia-environments)
 - [Ontology, vocabulary, BIBFRAME optimization](https://github.com/LD4P/sinopia/wiki/Ontology-and-vocabulary-support-and-BIBFRAME-optimization)
