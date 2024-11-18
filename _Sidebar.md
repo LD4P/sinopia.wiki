@@ -2,7 +2,11 @@
 - [Home - How To Get Help](https://github.com/LD4P/sinopia/wiki)
 - [Sinopia background](https://github.com/LD4P/sinopia/wiki/What-is-Sinopia%3F)
 - [Sinopia environments](https://github.com/LD4P/sinopia/wiki/Sinopia-environments)
+- [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers)
 - [Ontology, vocabulary, BIBFRAME optimization](https://github.com/LD4P/sinopia/wiki/Ontology-and-vocabulary-support-and-BIBFRAME-optimization)
+- [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release)
+- [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
+- [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
 
 # Getting Started
 - [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
@@ -37,11 +41,6 @@
 # Help and Release Notes
 - [How to get help](https://github.com/LD4P/sinopia/wiki)
 - [Lookups / QA help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
-- [Latest project plan](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/)
-- [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release)
-- [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
-- [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
-- [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers)
 - [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
 - [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 
@@ -50,6 +49,7 @@
 - [Product Owner How-To](https://github.com/LD4P/sinopia/wiki/Sinopia-Product-Owner-responsibilities)
 
 # Outdated Docs
+- [Latest project plan](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/)
 - [Sinopia for LC BFE users](https://github.com/LD4P/sinopia/wiki/OLD--Sinopia-for-LC-BFE-users)
 - [Create, Edit, and Manage Profiles and Resource Templates](https://github.com/LD4P/sinopia/wiki/OLD--Create,-Edit,-and-Manage-Profiles-and-Resource-Templates)
 - [How to turn a Resource Template into an importable Profile](https://github.com/LD4P/sinopia/wiki/OLD--How-to-turn-a-Resource-Template-into-an-importable-Profile)
