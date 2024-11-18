@@ -1,20 +1,17 @@
-# Help and Release Notes
-- [How to get help](https://github.com/LD4P/sinopia/wiki)
-- [Lookups / QA help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
-- [Latest project plan](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/)
-- [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release)
-- [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
-- [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
-- [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers)
-- [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
-- [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
-
 # About Sinopia
 - [Sinopia background](https://github.com/LD4P/sinopia/wiki/What-is-Sinopia%3F)
 - [Sinopia environments](https://github.com/LD4P/sinopia/wiki/Sinopia-environments)
 - [Ontology, vocabulary, BIBFRAME optimization](https://github.com/LD4P/sinopia/wiki/Ontology-and-vocabulary-support-and-BIBFRAME-optimization)
 
-# Training
+# Getting Started
+- [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
+- [Search](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
+- [RDF to MARC conversion](https://github.com/LD4P/sinopia/wiki/RDF-to-MARC-Conversion)
+- [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
+- [Permissions](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia)
+- [Action icons](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
+
+# Sinopia Training
 - [PCC's Sinopia Training Modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
 - [Template creation tutorial](https://drive.google.com/file/d/1KHBWkOJG3anii1L7LVD0fawXjmWx6k61/view?usp=drive_link)
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
@@ -33,16 +30,21 @@
 * [List of lookup vocabularies available for use in Sinopia](https://docs.google.com/spreadsheets/d/1wzIcseA0DlDDC_lptf7yl0Ib91gBD6pA/edit?usp=sharing&ouid=101726996437279708478&rtpof=true&sd=true)
 
 # More How-To's
-- [Create an account](https://github.com/LD4P/sinopia/wiki/Creating-an-account)
-- [Search](https://github.com/LD4P/sinopia/wiki/Searching-in-Sinopia)
-- [RDF to MARC conversion](https://github.com/LD4P/sinopia/wiki/RDF-to-MARC-Conversion)
-- [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
-- [Permissions](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia)
-- [Action icons](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
 - [Export](https://github.com/LD4P/sinopia/wiki/Export)
 - [Metrics](https://github.com/LD4P/sinopia/wiki/Metrics-in-Sinopia)
 - [Load or import](https://github.com/LD4P/sinopia/wiki/Load-or-import)
 - [Sinopia Integrations](https://github.com/LD4P/sinopia/wiki/Sinopia-Integrations)
+
+# Help and Release Notes
+- [How to get help](https://github.com/LD4P/sinopia/wiki)
+- [Lookups / QA help](https://github.com/LD4P/qa_server/wiki/Authority-Lookup-Support-Plan-for-Sinopia)
+- [Latest project plan](https://docs.google.com/presentation/d/1GFNXBZj-YTyxr8An-590kbieHzI8jvPoZp-I_gBR_iY/)
+- [Latest release / What's next](https://github.com/LD4P/sinopia/wiki/Latest-Release)
+- [Earlier releases](https://github.com/LD4P/sinopia/wiki/Earlier-release-notes)
+- [Demo playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJcBux29ezxZju9FgcifJ2pn)
+- [Supported browsers](https://github.com/LD4P/sinopia/wiki/Supported-browsers)
+- [Known issues](https://github.com/LD4P/sinopia/wiki/Sinopia-Known-Issues)
+- [Troubleshooting](https://github.com/LD4P/sinopia/wiki/Troubleshooting-in-the-Linked-Data-Editor-and-Profile-Editor)
 
 # Technical Docs
 - [Sinopia API](https://ld4p.github.io/sinopia_api/)
