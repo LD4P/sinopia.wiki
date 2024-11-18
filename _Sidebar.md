@@ -18,10 +18,9 @@
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
 # Templates
-* [Setting up Templates](https://github.com/LD4P/sinopia/wiki/Setting-Up-Templates)
+* [Creating and Modifying Templates in Sinopia](https://drive.google.com/file/d/1KHBWkOJG3anii1L7LVD0fawXjmWx6k61/view?usp=drive_link)
 * [From template to RDF: how do templates work?](https://github.com/LD4P/sinopia/wiki/From-template-to-RDF:-how-do-templates-work%3F)
 * [A simple example template](https://github.com/LD4P/sinopia/wiki/A-simple-example-template)
-* [Creating a new template](https://github.com/LD4P/sinopia/wiki/Creating-a-new-template)
 * [Template metadata](https://github.com/LD4P/sinopia/wiki/Template-Metadata)
 * [Property Templates: Types of fields and options for each](https://github.com/LD4P/sinopia/wiki/Property-Templates:-Types-of-fields-and-options-for-each)
 * [Copying a template to use as a starting point](https://github.com/LD4P/sinopia/wiki/Copying-a-template-to-use-as-a-starting-point)
