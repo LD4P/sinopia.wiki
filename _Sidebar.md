@@ -23,7 +23,7 @@
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
 # Templates
-* [Creating and Modifying Templates in Sinopia](https://drive.google.com/file/d/1KHBWkOJG3anii1L7LVD0fawXjmWx6k61/view?usp=drive_link)
+* [Creating and Modifying Templates](https://drive.google.com/file/d/1KHBWkOJG3anii1L7LVD0fawXjmWx6k61/view?usp=drive_link)
 * [From template to RDF: how do templates work?](https://github.com/LD4P/sinopia/wiki/From-template-to-RDF:-how-do-templates-work%3F)
 * [A simple example template](https://github.com/LD4P/sinopia/wiki/A-simple-example-template)
 * [Template metadata](https://github.com/LD4P/sinopia/wiki/Template-Metadata)
