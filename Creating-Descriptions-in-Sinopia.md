@@ -1,5 +1,5 @@
 ## Background
-Begin by reviewing the [PCC Sinopia Training modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html). These modules provide a strong foundation for understanding BIBFRAME linked data and the Sinopia editor. The steps below incorporate PCC Task Group on Metadata Application Profiles templates, which provide a common ground for creating BIBFRAME data according to shared cataloging norms. The following templates may be of interest:
+Begin by reviewing the [PCC Sinopia Training modules](https://www.loc.gov/catworkshop/Sinopia-Training/index.html). These modules provide a strong foundation for understanding BIBFRAME linked data and the Sinopia editor. Module 10, [Cataloging Workflow](https://www.loc.gov/catworkshop/Sinopia-Training/Module-10-Cataloging-Workflow.pptx), provides thorough and clear instructions for how to begin BIBFRAME cataloging in Sinopia.  The steps below incorporate PCC Task Group on Metadata Application Profiles templates, which provide a common ground for creating BIBFRAME data according to shared cataloging norms. The following templates may be of interest:
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-b3d3ff9e-7fff-aa6d-dffa-37c936fa2616"><div dir="ltr" style="margin-left:0pt;" align="left">
 Template Label | Template ID
