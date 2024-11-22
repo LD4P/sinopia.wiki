@@ -15,10 +15,10 @@
 - [Diacritics and character sets](https://github.com/LD4P/sinopia/wiki/Diacritics-and-character-sets)
 - [Permissions](https://github.com/LD4P/sinopia/wiki/Permissions-in-Sinopia)
 - [Action icons](https://github.com/LD4P/sinopia/wiki/Template-and-Resource-Actions)
+- [QuickStart in creating a description](https://github.com/LD4P/sinopia/wiki/Creating-Descriptions-in-Sinopia)
 
 # Sinopia Training
 - [PCC Sinopia Training](https://www.loc.gov/catworkshop/Sinopia-Training/index.html)
-- [Creating descriptions](https://github.com/LD4P/sinopia/wiki/Creating-Descriptions-in-Sinopia)
 - [LC Training videos](https://github.com/LD4P/sinopia/wiki/Training-Videos-based-on-Library-of-Congress-tools)
 - [Share-VDE webinar](https://www.youtube.com/watch?v=CO-Z24PL2jg)
 
