@@ -1,6 +1,6 @@
 There are two kinds of data you can search for in Sinopia:
 1. data created in Sinopia (data entered in a Resource Template and saved in Sinopia)
-2. external data accessible via the Questioning Authority service, searchable for purposes of copying the data to start a new description in Sinopia
+2. external data accessible via the BCL-UP service, searchable for purposes of using existing URIs from value vocabularies within properties
 
 The two kinds of searches behave differently because they use different services.
 
@@ -25,6 +25,3 @@ The Sinopia search uses Elasticsearch. Below are some basics on how the search b
   - Example: `french history` finds `French history pamphlets` and `Pamphlets from the French Revolution, a history` but `"french history"` finds `French history pamphlets` and not `Pamphlets from the French Revolution, a history`
 
 For more details on the Elasticsearch service we are using see [Elasticsearch Reference [7.4] » Query DSL » Full text queries » Simple Query String Query] (https://www.elastic.co/guide/en/elasticsearch/reference/7.4/query-dsl-simple-query-string-query.html). Sinopia uses the default settings, except for the default operator, which in Sinopia is AND (not OR).
-
-## Searching for external data via Questioning Authority
-_coming soon_
